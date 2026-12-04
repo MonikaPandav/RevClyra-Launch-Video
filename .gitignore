@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+.cache/
+**/.cache/
+.remotion/
+**/.remotion/
+.env
+.env.*
+!.env.example
+dist/
+build/
+*.log
+__pycache__/
+.venv/

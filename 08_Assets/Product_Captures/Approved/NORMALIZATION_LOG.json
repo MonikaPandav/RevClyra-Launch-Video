@@ -1,0 +1,30 @@
+{
+  "generatedBy": "11_Remotion/scripts/normalize-product-captures.py",
+  "assets": [
+    {
+      "assetId": "AST-UI-IMG-SOURCES-01",
+      "sourceFile": "08_Assets/Product_Captures/Scholar/scholar_citations_modal.png.png",
+      "sourceSha256": "b6ceda3b7fe23ffedf20f3f565b984fa7f1bbec7c25d5ef3773dedb2c1235f28",
+      "file": "08_Assets/Product_Captures/Approved/AST-UI-IMG-SOURCES-01_Sources_Modal_v1.png",
+      "sha256": "4c83b8454726a5b0a845fbf42a017aec9c49b33da2b5128a032832d518b10e47",
+      "dimensions": "1152x1056",
+      "corrections": [
+        "cropped to the CitationModal (blurred background with legacy branding excluded)",
+        "two document filenames obscured",
+        "two verbatim retrieved passages obscured"
+      ]
+    },
+    {
+      "assetId": "AST-UI-IMG-BRIM-01",
+      "sourceFile": "08_Assets/Product_Captures/Knowledge_Folders/admin_brim_folders.png.png",
+      "sourceSha256": "e4e6db1ce8d149b6751d6dd9139d0477b6d4d0c67ca78ca976ea27e007711dbb",
+      "file": "08_Assets/Product_Captures/Approved/AST-UI-IMG-BRIM-01_BRIM_Knowledge_v1.png",
+      "sha256": "482f500804a3db5e597d06bb6168b4b967c45e5487009288abb1f2263302a052",
+      "dimensions": "1920x1482",
+      "corrections": [
+        "legacy Clyptus logo replaced by plain \"RevClyra\" sidebar wordmark (video post-production only; application unchanged)",
+        "personal email address removed from the profile footer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="420" viewBox="0 0 340 420">
+  <!-- v2.0.0 Signature Multicolor override (2026-11-25). S01 off-white with lavender and sky accents. -->
+  <rect x="2" y="2" width="336" height="416" rx="20" fill="#FFFFFF" stroke="#DADAE0" stroke-width="2"/>
+  <rect x="28" y="32" width="120" height="28" rx="14" fill="#E9DFFF"/>
+  <rect x="28" y="88" width="240" height="16" rx="8" fill="#232323" opacity="0.85"/>
+  <rect x="28" y="120" width="284" height="12" rx="6" fill="#66666D" opacity="0.35"/>
+  <rect x="28" y="146" width="260" height="12" rx="6" fill="#66666D" opacity="0.35"/>
+  <rect x="28" y="172" width="210" height="12" rx="6" fill="#66666D" opacity="0.35"/>
+  <rect x="28" y="220" width="284" height="104" rx="14" fill="#F0F8FF" stroke="#A9D7FA" stroke-width="1.5"/>
+  <path d="M28 368 Q170 348 312 368" fill="none" stroke="#A18AE8" stroke-width="3" stroke-linecap="round"/>
+</svg>

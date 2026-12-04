@@ -1,0 +1,16 @@
+{
+ "finalHold_3450_3599_maxAbsDiff": 5,
+ "sceneCutMeanAbsDiff": {
+  "T-01": 0.281,
+  "T-02": 0.06,
+  "T-03": 0.009,
+  "T-04": 0.215,
+  "T-05": 0.12,
+  "T-06": 0.248,
+  "T-07": 0.594,
+  "T-08": 0.101,
+  "T-09": 0.0
+ },
+ "maxPerFrameMeanStep": 10.29,
+ "maxStepFrame": 475
+}

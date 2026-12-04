@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="320" viewBox="0 0 400 320">
+  <rect x="3" y="3" width="394" height="314" rx="22" fill="#FFFFFF" stroke="#A9D7FA" stroke-width="3"/>
+  <rect x="28" y="28" width="120" height="36" rx="18" fill="#A9D7FA"/>
+  <text x="88" y="52" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#073B3A">FI-CA</text>
+  <rect x="28" y="96" width="280" height="16" rx="8" fill="#073B3A"/>
+  <rect x="28" y="130" width="320" height="12" rx="6" fill="#2D5453" opacity="0.4"/>
+  <rect x="28" y="156" width="260" height="12" rx="6" fill="#2D5453" opacity="0.4"/>
+  <rect x="28" y="246" width="344" height="12" rx="6" fill="#E5F3FE"/>
+  <rect x="28" y="246" width="250" height="12" rx="6" fill="#A9D7FA"/>
+</svg>

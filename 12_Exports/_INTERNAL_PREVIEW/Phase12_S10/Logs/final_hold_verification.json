@@ -1,0 +1,29 @@
+{
+ "RevClyraMainFilm": {
+  "frames_checked": 150,
+  "decoded_identical_to_f3450": 150,
+  "unique_png_hashes": 1
+ },
+ "RevClyraSilentExhibition": {
+  "frames_checked": 150,
+  "decoded_identical_to_f3450": 150,
+  "unique_png_hashes": 1
+ },
+ "main_equals_silent_f3450_f3599": true,
+ "h264_preview_encode_note": {
+  "S10_mp4_default_crf": {
+   "hold_identical_decoded": 29,
+   "max_abs": 9,
+   "mean_consecutive_delta_max": 0.004
+  },
+  "combined_mp4_default_crf": {
+   "hold_identical_decoded": 1,
+   "max_abs": 8
+  },
+  "S10_test_crf1": {
+   "hold_identical_decoded": 34,
+   "max_abs": 2
+  },
+  "cause": "H.264 B/P-frame residuals at glyph edges; lossless source frames are bit-identical"
+ }
+}

@@ -1,0 +1,576 @@
+{
+ "metadata": {
+  "documentId": "REVCLYRA-VIDEO-UI-MAPPING-2026-11-28",
+  "productName": "RevClyra",
+  "frontendReferenceRepo": "D:\\Clyptus\\BRIM_Deployment- (commit 6a6c48b, branch main)",
+  "timelineSource": "06_Storyboard/REVCLYRA_MASTER_TIMELINE.json",
+  "manifestVersion": "1.3.0-phase14c-asset-infrastructure",
+  "note": "Authoritative mapping between RevClyra 3,600-frame timeline shots and UI reference specifications UI-01..UI-13. No unnecessary screenshots are requested for scenes/shots that rely on pure editorial typography or conceptual graphics.",
+  "phase14d": {
+   "date": "2026-11-28",
+   "manifestVersion": "1.4.0-phase14d-conceptual-ui-integration",
+   "note": "phase14dConceptualAssets lists the CONCEPTUAL_DESIGN_MOCKUP assets used in DESIGN_PREVIEW. They do not resolve missingAssetId; runtime capture is still required for FINAL_RELEASE."
+  }
+ },
+ "terminologyReconciliations": [
+  {
+   "topic": "Mode selector label",
+   "actualFrontend": "ModeToggle.tsx displays 'High' with Zap icon for ChatMode='sprint' (and defaults to 'scholar', which welcomeContent.ts describes as 'RAG Pipeline' while sprint is 'Direct LLM').",
+   "launchFilmImpact": "S03 and S05 scripts/storyboards use 'Scholar' and 'Sprint' with Model-Only (Unverified). Either update frontend label/demo build before live capture OR record an explicit owner decision reconciling film copy vs 'High' UI label."
+  },
+  {
+   "topic": "FI-CA label",
+   "actualFrontend": "brimFormat.ts:13 uses 'FI-CA: Contract Accounts Receivable & Payable'.",
+   "launchFilmImpact": "S06 uses 'Contract Accounting' visually/verbally; retain technical note so generated UI mockups match actual BRIM_Deployment- folder name."
+  },
+  {
+   "topic": "Knowledge Hub sharing flow",
+   "actualFrontend": "One-click 'Org' action in ChatMessage.tsx or 'Share to Knowledge Hub' in SharePromptModal.tsx; NO category dropdown on initial share (topic reclassification happens inside KnowledgeAnswerDrawer.tsx).",
+   "launchFilmImpact": "S08-SH01 conceptual modal currently shows a category dropdown ('CATEGORY · CHOSEN BY YOU'); generated UI-11 mockup and updated S08-SH01 must reflect one-click share or updated product UI."
+  },
+  {
+   "topic": "Citations & Grounding visibility",
+   "actualFrontend": "CitationModal, Sources(N) button, GroundingScoreBadge, SourceTypeBadge, and streamingStage text are gated to Super Admin (user?.is_admin === true) in ChatMessage.tsx.",
+   "launchFilmImpact": "S04/S07 admin-provenance captures must be taken from an authorized admin demo account (or clearly scoped as admin/verified provenance view)."
+  }
+ ],
+ "scenes": [
+  {
+   "sceneId": "S01",
+   "title": "The Complexity",
+   "masterRange": [
+    0,
+    359
+   ],
+   "requiresUiScreenshot": false,
+   "shots": [
+    {
+     "shotId": "S01-SH01",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Pure typography + diagonal spectrum plane motion; no UI screenshot required.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    },
+    {
+     "shotId": "S01-SH02",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Uses staged SVG graphics AST-GFX-001/002; no UI screenshot required.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    },
+    {
+     "shotId": "S01-SH03",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Uses staged SVG graphics AST-GFX-003..006; no UI screenshot required.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    }
+   ]
+  },
+  {
+   "sceneId": "S02",
+   "title": "Introducing RevClyra",
+   "masterRange": [
+    360,
+    749
+   ],
+   "requiresUiScreenshot": true,
+   "shots": [
+    {
+     "shotId": "S02-SH01",
+     "requiredScreenshot": null,
+     "requiredInteractionState": "Brand reveal (RevClyra logo only)",
+     "missingAssetId": "AST-MIS-LOGO-01",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "note": "Requires owner-supplied official RevClyra light logo lockup (AST-MIS-LOGO-01; AST-MIS-LOGO-03 optional). No UI screenshot needed.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S02-SH02",
+     "requiredScreenshot": "UI-01",
+     "requiredInteractionState": "Initial landing / new-chat workspace silhouette (white #FFFFFF canvas, light #F9F9F9 sidebar, welcome header, centered composer)",
+     "importantContent": "Clean chat workspace shell without fabricated chat messages; sidebar collapsed or visible cleanly",
+     "importantVisualElement": "Bottom-anchored / centered composer container and clean white workspace chrome",
+     "expectedCinematicCrop": "Wide desktop 16:9 workspace framing matching 1480x620 window inset",
+     "requiredTextReadability": "High contrast #0F172A headline and composer placeholder legible at 1080p",
+     "missingAssetId": "AST-MIS-UI-CHAT",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "note": "UI-01 may use a conceptual design mockup ONLY in DESIGN_PREVIEW; FINAL_RELEASE requires live isolated capture.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S02-SH03",
+     "requiredScreenshot": "UI-01",
+     "requiredInteractionState": "Axial push focus on empty composer toolbar (+ attachment, mode toggle, mic, orange Send button)",
+     "importantContent": "Focused composer box ready for question entry",
+     "importantVisualElement": "Orange focus ring (#FF6600), textarea caret, mode selector pill, disabled send button",
+     "expectedCinematicCrop": "Medium close-up centered on ChatInput form (approx 896px wide)",
+     "requiredTextReadability": "Placeholder text and mode pill crisp and unclipped",
+     "missingAssetId": "AST-MIS-UI-CHAT",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-01"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    }
+   ]
+  },
+  {
+   "sceneId": "S03",
+   "title": "The Question",
+   "masterRange": [
+    750,
+    989
+   ],
+   "requiresUiScreenshot": true,
+   "shots": [
+    {
+     "shotId": "S03-SH01",
+     "requiredScreenshot": "UI-05",
+     "requiredInteractionState": "Mode selector confirming RAG Pipeline / Scholar default active state (and showing actual ModeToggle behavior)",
+     "importantContent": "Mode selection state before submitting question",
+     "importantVisualElement": "Mode toggle pill & cursor click feedback",
+     "expectedCinematicCrop": "Close focus on composer toolbar + mode selector",
+     "requiredTextReadability": "Mode label 100% legible without clipping",
+     "missingAssetId": "AST-MIS-UI-CHAT",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-01"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S03-SH02",
+     "requiredScreenshot": "UI-02",
+     "requiredInteractionState": "Composer populated with proposed Q-01 ('How do SOM, CC and CI connect in SAP BRIM?') before submission",
+     "importantContent": "Exact typed Q-01 text inside textarea with active orange Send button",
+     "importantVisualElement": "Multi-line or single-line clear question text, enabled orange gradient Send button",
+     "expectedCinematicCrop": "Centered close-up on composer box with full question readable",
+     "requiredTextReadability": "Full Q-01 question readable for 90+ frames",
+     "missingAssetId": "AST-MIS-UI-CHAT",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-01"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S03-SH03",
+     "requiredScreenshot": "UI-02",
+     "requiredInteractionState": "Send click -> submitted right-aligned soft-peach user bubble (#FBFBF9 row / bg-orange-50/80 bubble) + initial Thinking indicator",
+     "importantContent": "User prompt submitted cleanly; composer cleared and docked at bottom",
+     "importantVisualElement": "Orange Send click ripple, transition to user message bubble",
+     "expectedCinematicCrop": "Full chat column (896px max-w-4xl) showing submitted question",
+     "requiredTextReadability": "Submitted prompt and bottom composer crisp",
+     "missingAssetId": "AST-MIS-UI-CHAT",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-01"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    }
+   ]
+  },
+  {
+   "sceneId": "S04",
+   "title": "Intelligence in Action",
+   "masterRange": [
+    990,
+    1439
+   ],
+   "requiresUiScreenshot": true,
+   "shots": [
+    {
+     "shotId": "S04-SH01",
+     "requiredScreenshot": "UI-03",
+     "requiredInteractionState": "RAG-grounded answer streaming (admin view or captured verified output) responding to Q-01",
+     "importantContent": "Verified answer A-01 streaming cleanly in .prose-sap formatting with cursor bar",
+     "importantVisualElement": "Assistant orange avatar, streaming Markdown headings/lists, TokenMeterBadge",
+     "expectedCinematicCrop": "Full conversation thread framing user bubble + upper assistant response",
+     "requiredTextReadability": "Answer headings and first paragraph legible during stream & 4.0s hold",
+     "missingAssetId": "AST-MIS-UI-SCHOLAR",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-03"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S04-SH02",
+     "requiredScreenshot": "UI-03",
+     "requiredInteractionState": "Static 4.0s reading hold of completed answer A-01",
+     "importantContent": "Completed structured SAP BRIM explanation (A-01) with action bar (Copy, Like, Dislike, Share, Org, Sources)",
+     "importantVisualElement": "Clear typography (.prose-sap), GroundingScoreBadge (admin), Sources(N) pill",
+     "expectedCinematicCrop": "Centered 1920x1080 capture holding answer cleanly above fold",
+     "requiredTextReadability": "Body answer text and headings crisp at 14px–18px scaled display",
+     "missingAssetId": "AST-MIS-UI-SCHOLAR",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-03"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S04-SH03",
+     "requiredScreenshot": "UI-04",
+     "requiredInteractionState": "Verified Citations & Sources modal open (or extracted citation cards from CitationModal.tsx)",
+     "importantContent": "Actual KB document titles, page numbers, sections, and verbatim grounding chunks (CITE-01/02)",
+     "importantVisualElement": "CitationModal cards with Page badge, Match %, monospace snippet box, and Optional SAP Web source card",
+     "expectedCinematicCrop": "Modal / source card framing isolating 1–2 verified source cards",
+     "requiredTextReadability": "Document filename, Page badge, and snippet headline readable",
+     "missingAssetId": "AST-MIS-UI-SCHOLAR",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-04"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S04-SH04",
+     "requiredScreenshot": "UI-04",
+     "requiredInteractionState": "GroundingScoreBadge tooltip / verification summary highlighted alongside source provenance",
+     "importantContent": "Grounding percentage + non-guarantee grounding explanation ('Evidence Verification')",
+     "importantVisualElement": "Emerald/Orange GroundingScoreBadge + tooltip popover + Sources button",
+     "expectedCinematicCrop": "Detail crop on answer header badges + Sources modal summary",
+     "requiredTextReadability": "Grounding label and verification disclaimer legible",
+     "missingAssetId": "AST-MIS-UI-SCHOLAR",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-04"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    }
+   ]
+  },
+  {
+   "sceneId": "S05",
+   "title": "Scholar and Sprint",
+   "masterRange": [
+    1440,
+    1709
+   ],
+   "requiresUiScreenshot": true,
+   "shots": [
+    {
+     "shotId": "S05-SH01",
+     "requiredScreenshot": "UI-05",
+     "secondaryScreenshot": "UI-06",
+     "requiredInteractionState": "ModeToggle inactive (RAG Pipeline/Scholar default) transitioning to active ('High' / Direct LLM / Sprint)",
+     "importantContent": "Side-by-side comparison of default RAG mode vs Direct LLM ('High'/Sprint) toggle state",
+     "importantVisualElement": "ModeToggle pill (#FFFFFF default vs #FF6600 border + #FFF4EB fill active) + mandatory 'Model-Only (Unverified)' qualification",
+     "expectedCinematicCrop": "Close focus on mode selector control + WelcomeScreen mode description",
+     "requiredTextReadability": "Toggle text and 'Model-Only (Unverified)' badge crystal clear",
+     "missingAssetId": "AST-MIS-UI-MODES",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-05",
+      "AST-CONCEPT-UI-06"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S05-SH02",
+     "requiredScreenshot": "UI-06",
+     "requiredInteractionState": "Welcome screen or response header in Direct LLM / High (sprint) mode showing 'Direct LLM Answer' SourceTypeBadge and zero KB citations",
+     "importantContent": "Clear contrast: RAG researched & verified vs Direct LLM fast model-only without document grounding",
+     "importantVisualElement": "WelcomeScreen Direct LLM detail + SourceTypeBadge ('Direct LLM Answer') + permanent 'Model-Only (Unverified)' qualification",
+     "expectedCinematicCrop": "Split conceptual comparison backed by UI-05 and UI-06",
+     "requiredTextReadability": "Mode descriptions and qualification badges legible",
+     "missingAssetId": "AST-MIS-UI-MODES",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-05",
+      "AST-CONCEPT-UI-06"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S05-SH03",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Abstract synthesis card ('Different approaches. One conversational experience.') with permanent Model-Only badge; no additional UI screenshot needed.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    }
+   ]
+  },
+  {
+   "sceneId": "S06",
+   "title": "SAP BRIM Knowledge Domains",
+   "masterRange": [
+    1710,
+    2009
+   ],
+   "requiresUiScreenshot": false,
+   "shots": [
+    {
+     "shotId": "S06-SH01",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Editorial BRIM intro ('Built for SAP BRIM.'); no screenshot needed.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    },
+    {
+     "shotId": "S06-SH02",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Uses staged SVG domain cards AST-GFX-003..006 (UI-09 folder names inform terminology check).",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    },
+    {
+     "shotId": "S06-SH03",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Abstract domain pathway convergence graphic; no screenshot needed.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    }
+   ]
+  },
+  {
+   "sceneId": "S07",
+   "title": "Behind the Intelligence",
+   "masterRange": [
+    2010,
+    2459
+   ],
+   "requiresUiScreenshot": true,
+   "shots": [
+    {
+     "shotId": "S07-SH01",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Uses staged SVG AST-GFX-002 (Indexed Knowledge Documents plane).",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    },
+    {
+     "shotId": "S07-SH02",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Uses staged SVGs AST-GFX-007 & AST-GFX-008 (Retrieval & Grounding conceptual planes).",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    },
+    {
+     "shotId": "S07-SH03",
+     "requiredScreenshot": "UI-04",
+     "missingAssetId": "AST-MIS-UI-SCHOLAR",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": true,
+     "note": "Conceptual citations plane uses AST-GFX-009 + CITE-01/02 evidence slots once captured.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S07-SH04",
+     "requiredScreenshot": "UI-10",
+     "secondaryScreenshot": "UI-09",
+     "optionalContextScreenshot": "UI-08",
+     "requiredInteractionState": "Admin Document Upload & Ingestion progress panel (UI-10) paired with BRIM Knowledge Folders & Preliminary Topic Coverage (UI-09)",
+     "importantContent": "Synthetic upload / ingestion progress + 8 BRIM folders with 'Preliminary Topic Coverage' ('Keyword evidence, not verified knowledge')",
+     "importantVisualElement": "Documents & ingestion table/dropzone + BRIM segmented coverage bar + folder list (SOM, CC, CI, FI-CA, CM, RAR, Cross-Module Integration, Unclassified Documents)",
+     "expectedCinematicCrop": "Side-by-side or composite framing showing ingestion controls and BRIM folders cleanly",
+     "requiredTextReadability": "Folder headings and 'Preliminary Keyword Topic Evidence' qualification legible",
+     "missingAssetId": "AST-MIS-UI-ADMIN",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-10",
+      "AST-CONCEPT-UI-09"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    }
+   ]
+  },
+  {
+   "sceneId": "S08",
+   "title": "Knowledge, Connected",
+   "masterRange": [
+    2460,
+    2909
+   ],
+   "requiresUiScreenshot": true,
+   "shots": [
+    {
+     "shotId": "S08-SH01",
+     "requiredScreenshot": "UI-11",
+     "requiredInteractionState": "One-click 'Org' share button in ChatMessage OR SharePromptModal showing 'Share to Knowledge Hub' button",
+     "importantContent": "User-initiated optional sharing action ('Share to Knowledge Hub') with NO automatic publication and NO invented category dropdown",
+     "importantVisualElement": "Soft peach OrganisationShare block inside SharePromptModal (#FFF4EB bg, orange 'Share to Knowledge Hub' CTA with #0F172A text) or ChatMessage 'Org' button",
+     "expectedCinematicCrop": "Medium shot framing SharePromptModal / answer footer + cursor click",
+     "requiredTextReadability": "'Share to Knowledge Hub' button and 'Separate Team Action' qualification legible",
+     "missingAssetId": "AST-MIS-UI-HUB",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-03",
+      "AST-CONCEPT-UI-11"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S08-SH02",
+     "requiredScreenshot": "UI-12",
+     "requiredInteractionState": "Organisation Knowledge Hub (/app/organisation) displaying shared answer cards, search bar, and topic navigation",
+     "importantContent": "Org header, left Topics rail (All topics + derived topics), search bar, Shared Answer cards with author initials, topic pill, Like & Comment counts",
+     "importantVisualElement": "Clean white/light-neutral Hub grid with soft-peach active topic bar and shared answer card",
+     "expectedCinematicCrop": "Full 1920x1080 Knowledge Hub view docking shared card into top list",
+     "requiredTextReadability": "Card question title, topic pill, and author metadata legible",
+     "missingAssetId": "AST-MIS-UI-HUB",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [
+      "AST-CONCEPT-UI-12"
+     ],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S08-SH03",
+     "requiredScreenshot": "UI-13",
+     "requiredInteractionState": "KnowledgeAnswerDrawer open (720px right drawer) showing full shared answer, Liked by row, team Discussion comments, and Topic management",
+     "importantContent": "Teammate review, likes, comments, and Topic reclassification controls in slide-over drawer",
+     "importantVisualElement": "Right-hand 720px KnowledgeAnswerDrawer with AnswerMarkdown body, Liked by pills, Discussion list + 'Add a comment for your team…'",
+     "expectedCinematicCrop": "Right-aligned drawer framing over dimmed Knowledge Hub backdrop",
+     "requiredTextReadability": "Drawer heading, Liked by, and comment controls legible",
+     "missingAssetId": "AST-MIS-UI-HUB",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": true
+    }
+   ]
+  },
+  {
+   "sceneId": "S09",
+   "title": "Collective Understanding",
+   "masterRange": [
+    2910,
+    3149
+   ],
+   "requiresUiScreenshot": false,
+   "shots": [
+    {
+     "shotId": "S09-SH01",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Conceptual Question -> Evidence -> Team Hub triad summary cards; inherits S08 shared card motif.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    },
+    {
+     "shotId": "S09-SH02",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Uses staged SVG AST-GFX-012 convergence geometry; no UI screenshot needed.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    },
+    {
+     "shotId": "S09-SH03",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Horizon arc transition clearing to off-white clarity; no UI screenshot needed.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    }
+   ]
+  },
+  {
+   "sceneId": "S10",
+   "title": "The Clarity Moment",
+   "masterRange": [
+    3150,
+    3599
+   ],
+   "requiresUiScreenshot": false,
+   "shots": [
+    {
+     "shotId": "S10-SH01",
+     "requiredScreenshot": null,
+     "missingAssetId": null,
+     "actualEvidenceMandatory": false,
+     "illustrativeGraphicSufficient": true,
+     "note": "Closing editorial copy only; no UI screenshot needed.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": false
+    },
+    {
+     "shotId": "S10-SH02",
+     "requiredScreenshot": null,
+     "missingAssetId": "AST-MIS-LOGO-01",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "note": "Requires official RevClyra light logo lockup (AST-MIS-LOGO-01; AST-MIS-LOGO-03 optional); no UI screenshot needed.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": true
+    },
+    {
+     "shotId": "S10-SH03",
+     "requiredScreenshot": null,
+     "missingAssetId": "AST-MIS-LOGO-01",
+     "actualEvidenceMandatory": true,
+     "illustrativeGraphicSufficient": false,
+     "note": "150-frame static final hold of official RevClyra lockup + tagline.",
+     "phase14dConceptualAssets": [],
+     "phase14dRuntimeEvidenceStillRequired": true
+    }
+   ]
+  }
+ ],
+ "nonFilmAuditScreenshots": [
+  {
+   "screenshotId": "UI-07",
+   "screenName": "Conversation History & Projects Sidebar",
+   "usageNote": "Optional / secondary context for S02-SH02 or S03-SH01 if sidebar is shown expanded in chat workspace; not a standalone hero shot in the 32-shot timeline."
+  },
+  {
+   "screenshotId": "UI-08",
+   "screenName": "Super Admin Platform Overview Dashboard",
+   "usageNote": "Reference audit baseline for Super Admin chrome and navigation context; S07-SH04 prioritizes UI-09 (BRIM) and UI-10 (Documents & Ingestion) rather than platform overview."
+  }
+ ]
+}

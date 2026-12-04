@@ -1,0 +1,1656 @@
+{
+  "metadata": {
+    "product": "RevClyra",
+    "version": "1.3.0-phase14c-asset-infrastructure",
+    "completionStatus": "PARTIAL_COMPLETION_MISSING_LOGOS_AND_DEMO_CAPTURES",
+    "totalStagedFilesInAssets": 41,
+    "totalUnresolvedPlaceholders": 7,
+    "totalObsoleteAssetDependencies": 1,
+    "totalRejectedAssets": 3,
+    "activeAvailableAssets": 25,
+    "totalSupersededAssets": 16,
+    "supportedAssetClasses": [
+      "FONT",
+      "GRAPHIC",
+      "OFFICIAL_BRAND_ARTWORK",
+      "PRODUCT_SCREENSHOT",
+      "PRODUCT_SCREEN_RECORDING",
+      "CONCEPTUAL_DESIGN_MOCKUP",
+      "NARRATION",
+      "MUSIC",
+      "SOUND_EFFECT"
+    ],
+    "renderModes": [
+      "INTERNAL_PREVIEW",
+      "DESIGN_PREVIEW",
+      "FINAL_RELEASE"
+    ],
+    "colorOverride": {
+      "ref": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_VIDEO_OVERRIDE.md",
+      "date": "2026-11-25",
+      "note": "AST-GFX-001..015 now point to v2 recolors; v1 files preserved under supersededAssets. Official logo (AST-BRD-001) untouched."
+    }
+  },
+  "availableAssets": [
+    {
+      "assetId": "AST-BRD-001",
+      "filename": "RevClyra Brand Identity_ Flat and 3D.png",
+      "relativePath": "08_Assets/Brand/Brand_References/RevClyra Brand Identity_ Flat and 3D.png",
+      "category": "Brand Reference",
+      "format": "PNG",
+      "dimensions": "1774x887",
+      "fileSizeBytes": 2287925,
+      "sha256": "c5c6ca7a30d00b6217c07cd56675a90adcbfc91fe011972893bbfd0a218f8222",
+      "source": "Owner-supplied workspace root",
+      "license": "Owner-supplied",
+      "usageRights": "Internal reference confirmed; public broadcast rights pending",
+      "approvalStatus": "REFERENCE_APPROVED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "ORIGINAL_SUPPLIED_REFERENCE",
+      "intendedScenes": [
+        "S02",
+        "S10"
+      ],
+      "intendedShots": [
+        "S02-SH01",
+        "S10-SH02",
+        "S10-SH03"
+      ],
+      "replacementDependencies": [
+        "AST-MIS-LOGO-01..05"
+      ],
+      "version": "1.0.0",
+      "notes": "Unmodified composite sheet; isolated vectors still required."
+    },
+    {
+      "assetId": "AST-FNT-001A",
+      "filename": "manrope-normal-latin-22.woff2",
+      "relativePath": "08_Assets/Fonts/Manrope/manrope-normal-latin-22.woff2",
+      "category": "Typography",
+      "format": "WOFF2",
+      "dimensions": "N/A",
+      "fileSizeBytes": 24532,
+      "sha256": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+      "source": "SAP_BRIM_AI_Frontend/frontend/public/fonts",
+      "license": "SIL OFL 1.1",
+      "usageRights": "Commercial embedding permitted with OFL notice",
+      "approvalStatus": "OFL_CLEARED_PENDING_STYLE_APPROVAL",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "PROPOSED_ASSET",
+      "intendedScenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "intendedShots": [
+        "ALL"
+      ],
+      "replacementDependencies": [
+        "Owner typography approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Covers weights 400-800 latin."
+    },
+    {
+      "assetId": "AST-FNT-001B",
+      "filename": "manrope-normal-latin-ext-21.woff2",
+      "relativePath": "08_Assets/Fonts/Manrope/manrope-normal-latin-ext-21.woff2",
+      "category": "Typography",
+      "format": "WOFF2",
+      "dimensions": "N/A",
+      "fileSizeBytes": 15160,
+      "sha256": "2f7335119075b2079f1d882530bbc18728461612bf90743203d73a74a48f4d9b",
+      "source": "SAP_BRIM_AI_Frontend/frontend/public/fonts",
+      "license": "SIL OFL 1.1",
+      "usageRights": "Commercial embedding permitted with OFL notice",
+      "approvalStatus": "OFL_CLEARED_PENDING_STYLE_APPROVAL",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "PROPOSED_ASSET",
+      "intendedScenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "intendedShots": [
+        "ALL"
+      ],
+      "replacementDependencies": [
+        "Owner typography approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Latin-ext subset."
+    },
+    {
+      "assetId": "AST-FNT-002A",
+      "filename": "dm-sans-normal-latin-3.woff2",
+      "relativePath": "08_Assets/Fonts/DM_Sans/dm-sans-normal-latin-3.woff2",
+      "category": "Typography",
+      "format": "WOFF2",
+      "dimensions": "N/A",
+      "fileSizeBytes": 62724,
+      "sha256": "ca72d2bcea8f4daa783dbdfa2d9b46068c3ce38168e05918fb867aa453b4f890",
+      "source": "SAP_BRIM_AI_Frontend/frontend/public/fonts",
+      "license": "SIL OFL 1.1",
+      "usageRights": "Commercial embedding permitted with OFL notice",
+      "approvalStatus": "OFL_CLEARED_PENDING_STYLE_APPROVAL",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "PROPOSED_ASSET",
+      "intendedScenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "intendedShots": [
+        "ALL"
+      ],
+      "replacementDependencies": [
+        "Owner typography approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Variable weight 100-1000 latin normal."
+    },
+    {
+      "assetId": "AST-FNT-002B",
+      "filename": "dm-sans-normal-latin-ext-2.woff2",
+      "relativePath": "08_Assets/Fonts/DM_Sans/dm-sans-normal-latin-ext-2.woff2",
+      "category": "Typography",
+      "format": "WOFF2",
+      "dimensions": "N/A",
+      "fileSizeBytes": 31292,
+      "sha256": "5d18d31d23ada61ebee1d589b11d5da30db9e158f589d5e35221ba2b1a45de54",
+      "source": "SAP_BRIM_AI_Frontend/frontend/public/fonts",
+      "license": "SIL OFL 1.1",
+      "usageRights": "Commercial embedding permitted with OFL notice",
+      "approvalStatus": "OFL_CLEARED_PENDING_STYLE_APPROVAL",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "PROPOSED_ASSET",
+      "intendedScenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "intendedShots": [
+        "ALL"
+      ],
+      "replacementDependencies": [
+        "Owner typography approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Latin-ext normal."
+    },
+    {
+      "assetId": "AST-FNT-002C",
+      "filename": "dm-sans-italic-latin-1.woff2",
+      "relativePath": "08_Assets/Fonts/DM_Sans/dm-sans-italic-latin-1.woff2",
+      "category": "Typography",
+      "format": "WOFF2",
+      "dimensions": "N/A",
+      "fileSizeBytes": 76248,
+      "sha256": "d5c53a50536536971ea27318a590dbf723a190dd2f608e7a92929a021cc0ebaa",
+      "source": "SAP_BRIM_AI_Frontend/frontend/public/fonts",
+      "license": "SIL OFL 1.1",
+      "usageRights": "Commercial embedding permitted with OFL notice",
+      "approvalStatus": "OFL_CLEARED_PENDING_STYLE_APPROVAL",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "PROPOSED_ASSET",
+      "intendedScenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "intendedShots": [
+        "ALL"
+      ],
+      "replacementDependencies": [
+        "Owner typography approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Latin italic."
+    },
+    {
+      "assetId": "AST-FNT-002D",
+      "filename": "dm-sans-italic-latin-ext-0.woff2",
+      "relativePath": "08_Assets/Fonts/DM_Sans/dm-sans-italic-latin-ext-0.woff2",
+      "category": "Typography",
+      "format": "WOFF2",
+      "dimensions": "N/A",
+      "fileSizeBytes": 40840,
+      "sha256": "b72f7226650dcbc66e1e6ccdc9e53dc8c66107357eeac2d2a4ca18942c42f360",
+      "source": "SAP_BRIM_AI_Frontend/frontend/public/fonts",
+      "license": "SIL OFL 1.1",
+      "usageRights": "Commercial embedding permitted with OFL notice",
+      "approvalStatus": "OFL_CLEARED_PENDING_STYLE_APPROVAL",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "PROPOSED_ASSET",
+      "intendedScenes": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "intendedShots": [
+        "ALL"
+      ],
+      "replacementDependencies": [
+        "Owner typography approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Latin-ext italic."
+    },
+    {
+      "assetId": "AST-FNT-003A",
+      "filename": "jetbrains-mono-normal-latin-16.woff2",
+      "relativePath": "08_Assets/Fonts/JetBrains_Mono/jetbrains-mono-normal-latin-16.woff2",
+      "category": "Typography",
+      "format": "WOFF2",
+      "dimensions": "N/A",
+      "fileSizeBytes": 31432,
+      "sha256": "83c005d49d8a6a50474c73a5a36ac0468076e9c4a29da7bdb14995d80560a5be",
+      "source": "SAP_BRIM_AI_Frontend/frontend/public/fonts",
+      "license": "SIL OFL 1.1",
+      "usageRights": "Commercial embedding permitted with OFL notice",
+      "approvalStatus": "OFL_CLEARED_PENDING_STYLE_APPROVAL",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "PROPOSED_ASSET",
+      "intendedScenes": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "intendedShots": [
+        "S03-SH01",
+        "S04-SH03",
+        "S04-SH04",
+        "S05-SH02",
+        "S06-SH02",
+        "S07-SH04",
+        "S08-SH01"
+      ],
+      "replacementDependencies": [
+        "Owner typography approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Weights 400-600 latin."
+    },
+    {
+      "assetId": "AST-FNT-003B",
+      "filename": "jetbrains-mono-normal-latin-ext-15.woff2",
+      "relativePath": "08_Assets/Fonts/JetBrains_Mono/jetbrains-mono-normal-latin-ext-15.woff2",
+      "category": "Typography",
+      "format": "WOFF2",
+      "dimensions": "N/A",
+      "fileSizeBytes": 11624,
+      "sha256": "db5ff4db83e580426280e9337a58dc57d3a83784a1b03ad80914651594441d52",
+      "source": "SAP_BRIM_AI_Frontend/frontend/public/fonts",
+      "license": "SIL OFL 1.1",
+      "usageRights": "Commercial embedding permitted with OFL notice",
+      "approvalStatus": "OFL_CLEARED_PENDING_STYLE_APPROVAL",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "PROPOSED_ASSET",
+      "intendedScenes": [
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "intendedShots": [
+        "S03-SH01",
+        "S04-SH03",
+        "S04-SH04",
+        "S05-SH02",
+        "S06-SH02",
+        "S07-SH04",
+        "S08-SH01"
+      ],
+      "replacementDependencies": [
+        "Owner typography approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Latin-ext subset."
+    },
+    {
+      "assetId": "AST-GFX-001",
+      "filename": "doc_abstract_layer_v2.svg",
+      "relativePath": "08_Assets/Graphics/Documents/doc_abstract_layer_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "340x420",
+      "fileSizeBytes": 937,
+      "sha256": "1a23a9858c8dc722bc1a7401396281da22bca890d5d70b327180c0efd042b2b0",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01"
+      ],
+      "intendedShots": [
+        "S01-SH02",
+        "S01-SH03"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Abstract BRIM doc layer. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Documents/doc_abstract_layer.svg",
+        "sha256": "4a1afbc98fef83b1eb8a7d0709f6964f64791d6a74f0e3176faed59096686c10"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-002",
+      "filename": "knowledge_doc_card_v2.svg",
+      "relativePath": "08_Assets/Graphics/Documents/knowledge_doc_card_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "420x260",
+      "fileSizeBytes": 832,
+      "sha256": "7818c9f98af21bd0662818c292ea629bc5a426236ce3fea615cb7325adaf6e8c",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S07"
+      ],
+      "intendedShots": [
+        "S07-SH01"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Indexed knowledge corpus plane. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Documents/knowledge_doc_card.svg",
+        "sha256": "b715a4112fa0f191396a37e3222e843e5cdc3a469bf2dbd6f4a917750eee1ed2"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-003",
+      "filename": "module_som_card_v2.svg",
+      "relativePath": "08_Assets/Graphics/BRIM_Modules/module_som_card_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "400x320",
+      "fileSizeBytes": 907,
+      "sha256": "5fbab7fa71d15ff140add79ee72f14264268366897030a025b312f76720fa9bb",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S06"
+      ],
+      "intendedShots": [
+        "S01-SH01",
+        "S06-SH02"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Lavender SOM card. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/BRIM_Modules/module_som_card.svg",
+        "sha256": "bf90ba1d5e13df38989a724eb0910f0da2222d22dcd50cef0f1a7c9aa9b1c54f"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-004",
+      "filename": "module_cc_card_v2.svg",
+      "relativePath": "08_Assets/Graphics/BRIM_Modules/module_cc_card_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "400x320",
+      "fileSizeBytes": 906,
+      "sha256": "26dd028efd2051eca7631734b5644c7f1e4bf3e88dc96e991c858b095879a80c",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S06"
+      ],
+      "intendedShots": [
+        "S01-SH01",
+        "S06-SH02"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Lime CC card. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/BRIM_Modules/module_cc_card.svg",
+        "sha256": "68359ac7aab41a2c010e5c485ba4515a103fc789d16c2b7ca74840be37ea0367"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-005",
+      "filename": "module_ci_card_v2.svg",
+      "relativePath": "08_Assets/Graphics/BRIM_Modules/module_ci_card_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "400x320",
+      "fileSizeBytes": 906,
+      "sha256": "9e461a633580dc74afd70047cc17236aa9d40e6a11e244fc539ad5914656b234",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S06"
+      ],
+      "intendedShots": [
+        "S01-SH01",
+        "S06-SH02"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Apricot CI card. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/BRIM_Modules/module_ci_card.svg",
+        "sha256": "32ff4dc46d4588e3933fffece50590e19430456525a146bacd1acac038aa63b6"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-006",
+      "filename": "module_fica_card_v2.svg",
+      "relativePath": "08_Assets/Graphics/BRIM_Modules/module_fica_card_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "400x320",
+      "fileSizeBytes": 909,
+      "sha256": "f38deded51d649a3885aede33cc3376ded6652dba48a3c1c084701aaa9169858",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S06"
+      ],
+      "intendedShots": [
+        "S01-SH01",
+        "S06-SH02"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Sky Blue FI-CA card. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/BRIM_Modules/module_fica_card.svg",
+        "sha256": "7e5fe77f58f94523dfac59388281008702bd72e6f02ee3a65c2dbb16196120c9"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-007",
+      "filename": "knowledge_retrieval_plane_v2.svg",
+      "relativePath": "08_Assets/Graphics/Architecture/knowledge_retrieval_plane_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "420x260",
+      "fileSizeBytes": 911,
+      "sha256": "e27d5a549e12e8409b6ef262102c97a6642148aa10be492e732d18d136bdcd61",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S07"
+      ],
+      "intendedShots": [
+        "S07-SH02"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Hybrid retrieval layer (no pyramid). (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Architecture/knowledge_retrieval_plane.svg",
+        "sha256": "03e6137bdad5f5b6b2cbd00acd88df4f758f0258f30bb9d0a225b4ba589b1871"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-008",
+      "filename": "grounding_check_plane_v2.svg",
+      "relativePath": "08_Assets/Graphics/Architecture/grounding_check_plane_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "420x260",
+      "fileSizeBytes": 648,
+      "sha256": "408db61a2b713d8628fcd31be13f394990213ef09069caed1c16e1b9a2800eb1",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S07"
+      ],
+      "intendedShots": [
+        "S07-SH02"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Grounding verification plane. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Architecture/grounding_check_plane.svg",
+        "sha256": "db71eb0f4bfad709aef3ee269127fcdb2fc94fd408289a1dda00309c9038efcf"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-009",
+      "filename": "citation_connection_paths_v2.svg",
+      "relativePath": "08_Assets/Graphics/Architecture/citation_connection_paths_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "600x180",
+      "fileSizeBytes": 656,
+      "sha256": "18fe9a3da4a0e104c18fe880a8c7bb4bf2bc7ea07bd70ad29b794ea158a6962d",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S04",
+        "S07"
+      ],
+      "intendedShots": [
+        "S04-SH03",
+        "S07-SH03"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Citation flow connectors. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Architecture/citation_connection_paths.svg",
+        "sha256": "b6ee61ba461ace81951c214426dd9667a35ca569fb67b801d20f4527f7e70bd0"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-010",
+      "filename": "org_knowledge_connection_v2.svg",
+      "relativePath": "08_Assets/Graphics/Architecture/org_knowledge_connection_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "640x220",
+      "fileSizeBytes": 903,
+      "sha256": "79ce7cc6546b85bde78eb318b85847e7cbe73faafcf9d2cf083c984dd13f1824",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S08",
+        "S09"
+      ],
+      "intendedShots": [
+        "S08-SH02",
+        "S09-SH01"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Team knowledge connection paths. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Architecture/org_knowledge_connection.svg",
+        "sha256": "4a17d41a1ee814882372c4faa56cd97a5dceb6f3bbcb17edfdd96909afb914b7"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-011",
+      "filename": "diagonal_mask_45_v2.svg",
+      "relativePath": "08_Assets/Graphics/Shapes/diagonal_mask_45_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "1920x1080",
+      "fileSizeBytes": 363,
+      "sha256": "8bcc036457f78d1cb5b0b2dbcc0df5e4de090fd275951d21b27d3d95847ad5b7",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S02",
+        "S10"
+      ],
+      "intendedShots": [
+        "S01-SH03",
+        "S02-SH01",
+        "S10-SH02"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "45-deg logo-inspired diagonal mask. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Shapes/diagonal_mask_45.svg",
+        "sha256": "dfe7dae68df159a50754f4787f4058d89155142e89ef11c40dd70dd585304387"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-012",
+      "filename": "horizon_arc_geometry_v2.svg",
+      "relativePath": "08_Assets/Graphics/Shapes/horizon_arc_geometry_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "900x160",
+      "fileSizeBytes": 698,
+      "sha256": "caebb5dfa01897f604b31ba868b703151a0e8e53402ce314f9fd7bedb50f16fb",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S09",
+        "S10"
+      ],
+      "intendedShots": [
+        "S09-SH03",
+        "S10-SH02",
+        "S10-SH03"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Original horizon arc motif. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Shapes/horizon_arc_geometry.svg",
+        "sha256": "39af10369cf8b9586fac13409dfdf4d1c27eea8a3a5d2cfd21090c700756ba12"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-013",
+      "filename": "revclyra_ui_icons_v2.svg",
+      "relativePath": "08_Assets/Graphics/Icons/revclyra_ui_icons_v2.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "240x80",
+      "fileSizeBytes": 1117,
+      "sha256": "45129ff6e3a3d115c40dc5c7895f8e9dbed053ebc0bd364890c70ca7fe76177f",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S03",
+        "S04",
+        "S08"
+      ],
+      "intendedShots": [
+        "S03-SH03",
+        "S04-SH03",
+        "S08-SH01"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Geometric search, check & hub icons. (v2 Signature Multicolor.)",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Icons/revclyra_ui_icons.svg",
+        "sha256": "8f146f0e7cfa42cb168aafdf74fa12ff65bf77d7d94ac9e7495e63f28dd6c91a"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-014",
+      "filename": "light_offwhite_gradient_v2.svg",
+      "relativePath": "08_Assets/Graphics/Backgrounds/light_offwhite_gradient_v2.svg",
+      "category": "Background",
+      "format": "SVG",
+      "dimensions": "1920x1080",
+      "fileSizeBytes": 535,
+      "sha256": "823d17fd85b73e306b5b2fbf41c77de4b2bf07a078b9fb3915c20df663c50384",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S05",
+        "S06",
+        "S10"
+      ],
+      "intendedShots": [
+        "S01-SH01..03",
+        "S05-SH01..03",
+        "S06-SH01..03",
+        "S10-SH01..03"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Off-white sweep stage (env.offWhiteClarity).",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Backgrounds/light_pearl_gradient.svg",
+        "sha256": "294b7a9696dc0f9df9f7e7dc2cc18bafa44d3ef5d88127b767041fc53f7aa59c"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-GFX-015",
+      "filename": "dark_ambient_graphite_glow_v2.svg",
+      "relativePath": "08_Assets/Graphics/Backgrounds/dark_ambient_graphite_glow_v2.svg",
+      "category": "Background",
+      "format": "SVG",
+      "dimensions": "1920x1080",
+      "fileSizeBytes": 552,
+      "sha256": "0b408141edf339ad877c39aa0eeabea02c0b6a42ced5274d87df3d5d868c6b5c",
+      "source": "Signature Multicolor v2 recolor of original Phase 8 SVG (geometry unchanged)",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "OWNER_CONFIRMED_PALETTE_PENDING_VISUAL_REVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S07"
+      ],
+      "intendedShots": [
+        "S07-SH01..04"
+      ],
+      "replacementDependencies": [
+        "Owner visual review of v2 recolor"
+      ],
+      "version": "2.0.0",
+      "notes": "Graphite studio radial bloom with lavender-dark core (env.graphiteCinematic, S07 only).",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Graphics/Backgrounds/dark_ambient_teal_glow.svg",
+        "sha256": "3911a72ede874c59dd098494709739ecb642ac5e8ceae455941ab456e11c97c0"
+      },
+      "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json"
+    },
+    {
+      "assetId": "AST-PRV-001",
+      "filename": "REVCLYRA_GRAPHICS_PREVIEW_SHEET_v2.png",
+      "relativePath": "08_Assets/Asset_Previews/REVCLYRA_GRAPHICS_PREVIEW_SHEET_v2.png",
+      "category": "Preview",
+      "format": "PNG",
+      "dimensions": "2400x1560",
+      "fileSizeBytes": 476195,
+      "sha256": "ce16bc9c93c636985a4fd2e8f4e0c189b3d8280bbd30dd14a8a8ffa4081c980f",
+      "source": "Rendered by 11_Remotion RevClyraGraphicsPreviewSheet Still (Phase 11, 2026-11-25) from the 15 active v2 SVGs",
+      "license": "Internal QA only",
+      "usageRights": "Internal review only",
+      "approvalStatus": "INTERNAL_PREVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "PROPOSED_ASSET",
+      "intendedScenes": [],
+      "intendedShots": [],
+      "replacementDependencies": [],
+      "version": "2.0.0",
+      "notes": "Internal QA sheet of the 15 active v2 Signature Multicolor SVGs, each on its intended scene canvas with SVG bounds outlined. Internal QA only; never rendered into the film.",
+      "previousVersion": {
+        "version": "1.0.0",
+        "relativePath": "08_Assets/Asset_Previews/REVCLYRA_GRAPHICS_PREVIEW_SHEET.png",
+        "sha256": "f057795b7e6f2f7ad8a4ecac8c136dd7946f0bc24c473ba20cfb347d55cbb677"
+      }
+    }
+  ],
+  "unresolvedPlaceholders": [
+    {
+      "assetId": "AST-MIS-LOGO-01",
+      "name": "RevClyra Vector Full Lockup (Light BG)",
+      "relativePath": null,
+      "status": "MISSING",
+      "classification": "UNRESOLVED_PLACEHOLDER",
+      "intendedScenes": [
+        "S02",
+        "S10"
+      ],
+      "intendedShots": [
+        "S02-SH01",
+        "S10-SH02",
+        "S10-SH03"
+      ],
+      "blocker": "Brand owner must supply SVG/AI/EPS or approved high-res transparent PNG full lockup. Satisfies S02 and S10 when isolated RC/wordmark split animation is unnecessary."
+    },
+    {
+      "assetId": "AST-MIS-LOGO-03",
+      "name": "RevClyra Transparent PNG Exports & Isolated RC / Wordmark (Optional Split Animation)",
+      "relativePath": null,
+      "status": "MISSING",
+      "classification": "UNRESOLVED_PLACEHOLDER",
+      "optionalWhenFullLockupApproved": true,
+      "intendedScenes": [
+        "S02",
+        "S10"
+      ],
+      "intendedShots": [
+        "S02-SH01",
+        "S10-SH02",
+        "S10-SH03"
+      ],
+      "blocker": "Required only if split RC monogram and wordmark animation is used instead of a single approved full lockup (AST-MIS-LOGO-01)."
+    },
+    {
+      "assetId": "AST-MIS-UI-CHAT",
+      "name": "Live Chat Composer & Q-01 Submission Capture",
+      "relativePath": null,
+      "status": "MISSING",
+      "classification": "UNRESOLVED_PLACEHOLDER",
+      "intendedScenes": [
+        "S02",
+        "S03"
+      ],
+      "intendedShots": [
+        "S02-SH02",
+        "S02-SH03",
+        "S03-SH01",
+        "S03-SH02",
+        "S03-SH03"
+      ],
+      "blocker": "No authorized isolated demo environment available."
+    },
+    {
+      "assetId": "AST-MIS-UI-SCHOLAR",
+      "name": "Verified Scholar Stream A-01 & Citations CITE-01/02",
+      "relativePath": null,
+      "status": "MISSING",
+      "classification": "UNRESOLVED_PLACEHOLDER",
+      "intendedScenes": [
+        "S04"
+      ],
+      "intendedShots": [
+        "S04-SH01",
+        "S04-SH02",
+        "S04-SH03",
+        "S04-SH04"
+      ],
+      "blocker": "No live Scholar run or cleared sample corpus available."
+    },
+    {
+      "assetId": "AST-MIS-UI-MODES",
+      "name": "Live Mode Toggle (Scholar vs Sprint) Capture",
+      "relativePath": null,
+      "status": "MISSING",
+      "classification": "UNRESOLVED_PLACEHOLDER",
+      "intendedScenes": [
+        "S05"
+      ],
+      "intendedShots": [
+        "S05-SH01",
+        "S05-SH02"
+      ],
+      "blocker": "Requires owner Sprint approval & live UI capture."
+    },
+    {
+      "assetId": "AST-MIS-UI-ADMIN",
+      "name": "Synthetic Admin Upload SSE & BRIM Folders (ADMIN-01)",
+      "relativePath": null,
+      "status": "MISSING",
+      "classification": "UNRESOLVED_PLACEHOLDER",
+      "intendedScenes": [
+        "S07"
+      ],
+      "intendedShots": [
+        "S07-SH04"
+      ],
+      "blocker": "Requires isolated admin demo tenant & synthetic doc."
+    },
+    {
+      "assetId": "AST-MIS-UI-HUB",
+      "name": "Two-User ShareModal & Org Knowledge Hub (SHARE-01, HUB-01)",
+      "relativePath": null,
+      "status": "MISSING",
+      "classification": "UNRESOLVED_PLACEHOLDER",
+      "intendedScenes": [
+        "S08"
+      ],
+      "intendedShots": [
+        "S08-SH01",
+        "S08-SH02",
+        "S08-SH03"
+      ],
+      "blocker": "Requires two authorized synthetic org demo accounts."
+    }
+  ],
+  "rejectedAssets": [
+    {
+      "assetId": "AST-REJ-001",
+      "name": "Legacy Clyptus.AI Logos (clyptusap-*.png, hero.png)",
+      "externalLocation": "D:/Clyptus/SAP_BRIM_Ai/frontend/src/assets/",
+      "classification": "REJECTED_ASSET",
+      "reason": "Superseded Clyptus.AI branding; unverified rights."
+    },
+    {
+      "assetId": "AST-REJ-002",
+      "name": "Historical 43 Spec Screenshots & Landing WebPs",
+      "externalLocation": "Phase 0 report / D:/Clyptus/Clyptus_Landing_Page/dist/product/",
+      "classification": "REJECTED_ASSET",
+      "reason": "Stale metrics, PII risk, legacy branding, 43 screenshots absent on disk."
+    },
+    {
+      "assetId": "AST-REJ-003",
+      "name": "Unlicensed Repo PDFs & NIVO Reference MP4 Frames",
+      "externalLocation": "knowledge_base/documents/ & 03_Reference_Analysis/",
+      "classification": "REJECTED_ASSET",
+      "reason": "Unresolved PDF licensing / proprietary NIVO reference restriction."
+    }
+  ],
+  "supersededAssets": [
+    {
+      "assetId": "AST-GFX-001",
+      "filename": "doc_abstract_layer.svg",
+      "relativePath": "08_Assets/Graphics/Documents/doc_abstract_layer.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "340x420",
+      "fileSizeBytes": 838,
+      "sha256": "4a1afbc98fef83b1eb8a7d0709f6964f64791d6a74f0e3176faed59096686c10",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01"
+      ],
+      "intendedShots": [
+        "S01-SH02",
+        "S01-SH03"
+      ],
+      "replacementDependencies": [
+        "Owner approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Abstract BRIM doc layer.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-001",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Documents/doc_abstract_layer_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-002",
+      "filename": "knowledge_doc_card.svg",
+      "relativePath": "08_Assets/Graphics/Documents/knowledge_doc_card.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "420x260",
+      "fileSizeBytes": 748,
+      "sha256": "b715a4112fa0f191396a37e3222e843e5cdc3a469bf2dbd6f4a917750eee1ed2",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S07"
+      ],
+      "intendedShots": [
+        "S07-SH01"
+      ],
+      "replacementDependencies": [
+        "Owner approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Indexed knowledge corpus plane.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-002",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Documents/knowledge_doc_card_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-003",
+      "filename": "module_som_card.svg",
+      "relativePath": "08_Assets/Graphics/BRIM_Modules/module_som_card.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "400x320",
+      "fileSizeBytes": 787,
+      "sha256": "bf90ba1d5e13df38989a724eb0910f0da2222d22dcd50cef0f1a7c9aa9b1c54f",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S06"
+      ],
+      "intendedShots": [
+        "S01-SH01",
+        "S06-SH02"
+      ],
+      "replacementDependencies": [
+        "Module color approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Lavender #C9B8FA SOM card.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-003",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/BRIM_Modules/module_som_card_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-004",
+      "filename": "module_cc_card.svg",
+      "relativePath": "08_Assets/Graphics/BRIM_Modules/module_cc_card.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "400x320",
+      "fileSizeBytes": 786,
+      "sha256": "68359ac7aab41a2c010e5c485ba4515a103fc789d16c2b7ca74840be37ea0367",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S06"
+      ],
+      "intendedShots": [
+        "S01-SH01",
+        "S06-SH02"
+      ],
+      "replacementDependencies": [
+        "Module color approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Lime #C9E96D CC card.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-004",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/BRIM_Modules/module_cc_card_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-005",
+      "filename": "module_ci_card.svg",
+      "relativePath": "08_Assets/Graphics/BRIM_Modules/module_ci_card.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "400x320",
+      "fileSizeBytes": 786,
+      "sha256": "32ff4dc46d4588e3933fffece50590e19430456525a146bacd1acac038aa63b6",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S06"
+      ],
+      "intendedShots": [
+        "S01-SH01",
+        "S06-SH02"
+      ],
+      "replacementDependencies": [
+        "Module color approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Apricot #FFB88B CI card.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-005",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/BRIM_Modules/module_ci_card_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-006",
+      "filename": "module_fica_card.svg",
+      "relativePath": "08_Assets/Graphics/BRIM_Modules/module_fica_card.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "400x320",
+      "fileSizeBytes": 789,
+      "sha256": "7e5fe77f58f94523dfac59388281008702bd72e6f02ee3a65c2dbb16196120c9",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S06"
+      ],
+      "intendedShots": [
+        "S01-SH01",
+        "S06-SH02"
+      ],
+      "replacementDependencies": [
+        "Module color approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Sky Blue #A9D7FA FI-CA card.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-006",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/BRIM_Modules/module_fica_card_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-007",
+      "filename": "knowledge_retrieval_plane.svg",
+      "relativePath": "08_Assets/Graphics/Architecture/knowledge_retrieval_plane.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "420x260",
+      "fileSizeBytes": 778,
+      "sha256": "03e6137bdad5f5b6b2cbd00acd88df4f758f0258f30bb9d0a225b4ba589b1871",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S07"
+      ],
+      "intendedShots": [
+        "S07-SH02"
+      ],
+      "replacementDependencies": [
+        "Owner approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Hybrid retrieval layer (no pyramid).",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-007",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Architecture/knowledge_retrieval_plane_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-008",
+      "filename": "grounding_check_plane.svg",
+      "relativePath": "08_Assets/Graphics/Architecture/grounding_check_plane.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "420x260",
+      "fileSizeBytes": 527,
+      "sha256": "db71eb0f4bfad709aef3ee269127fcdb2fc94fd408289a1dda00309c9038efcf",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S07"
+      ],
+      "intendedShots": [
+        "S07-SH02"
+      ],
+      "replacementDependencies": [
+        "Owner approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Grounding verification plane.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-008",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Architecture/grounding_check_plane_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-009",
+      "filename": "citation_connection_paths.svg",
+      "relativePath": "08_Assets/Graphics/Architecture/citation_connection_paths.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "600x180",
+      "fileSizeBytes": 502,
+      "sha256": "b6ee61ba461ace81951c214426dd9667a35ca569fb67b801d20f4527f7e70bd0",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S04",
+        "S07"
+      ],
+      "intendedShots": [
+        "S04-SH03",
+        "S07-SH03"
+      ],
+      "replacementDependencies": [
+        "Owner approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Citation flow connectors.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-009",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Architecture/citation_connection_paths_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-010",
+      "filename": "org_knowledge_connection.svg",
+      "relativePath": "08_Assets/Graphics/Architecture/org_knowledge_connection.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "640x220",
+      "fileSizeBytes": 790,
+      "sha256": "4a17d41a1ee814882372c4faa56cd97a5dceb6f3bbcb17edfdd96909afb914b7",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S08",
+        "S09"
+      ],
+      "intendedShots": [
+        "S08-SH02",
+        "S09-SH01"
+      ],
+      "replacementDependencies": [
+        "Owner approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Team knowledge connection paths.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-010",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Architecture/org_knowledge_connection_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-011",
+      "filename": "diagonal_mask_45.svg",
+      "relativePath": "08_Assets/Graphics/Shapes/diagonal_mask_45.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "1920x1080",
+      "fileSizeBytes": 251,
+      "sha256": "dfe7dae68df159a50754f4787f4058d89155142e89ef11c40dd70dd585304387",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S02",
+        "S10"
+      ],
+      "intendedShots": [
+        "S01-SH03",
+        "S02-SH01",
+        "S10-SH02"
+      ],
+      "replacementDependencies": [
+        "Owner approval"
+      ],
+      "version": "1.0.0",
+      "notes": "45-deg logo-inspired diagonal mask.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-011",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Shapes/diagonal_mask_45_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-012",
+      "filename": "horizon_arc_geometry.svg",
+      "relativePath": "08_Assets/Graphics/Shapes/horizon_arc_geometry.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "900x160",
+      "fileSizeBytes": 316,
+      "sha256": "39af10369cf8b9586fac13409dfdf4d1c27eea8a3a5d2cfd21090c700756ba12",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S09",
+        "S10"
+      ],
+      "intendedShots": [
+        "S09-SH03",
+        "S10-SH02",
+        "S10-SH03"
+      ],
+      "replacementDependencies": [
+        "Owner approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Original horizon arc motif.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-012",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Shapes/horizon_arc_geometry_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-013",
+      "filename": "revclyra_ui_icons.svg",
+      "relativePath": "08_Assets/Graphics/Icons/revclyra_ui_icons.svg",
+      "category": "Graphic",
+      "format": "SVG",
+      "dimensions": "240x80",
+      "fileSizeBytes": 1046,
+      "sha256": "8f146f0e7cfa42cb168aafdf74fa12ff65bf77d7d94ac9e7495e63f28dd6c91a",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S03",
+        "S04",
+        "S08"
+      ],
+      "intendedShots": [
+        "S03-SH03",
+        "S04-SH03",
+        "S08-SH01"
+      ],
+      "replacementDependencies": [
+        "Owner approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Geometric search, check & hub icons.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-013",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Icons/revclyra_ui_icons_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-014",
+      "filename": "light_pearl_gradient.svg",
+      "relativePath": "08_Assets/Graphics/Backgrounds/light_pearl_gradient.svg",
+      "category": "Background",
+      "format": "SVG",
+      "dimensions": "1920x1080",
+      "fileSizeBytes": 416,
+      "sha256": "294b7a9696dc0f9df9f7e7dc2cc18bafa44d3ef5d88127b767041fc53f7aa59c",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S01",
+        "S05",
+        "S06",
+        "S08",
+        "S09"
+      ],
+      "intendedShots": [
+        "S01-SH01..03",
+        "S05-SH01..03",
+        "S06-SH01..03",
+        "S08-SH01..03",
+        "S09-SH01..03"
+      ],
+      "replacementDependencies": [
+        "Palette approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Warm Pearl gradient stage.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-014",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Backgrounds/light_offwhite_gradient_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-GFX-015",
+      "filename": "dark_ambient_teal_glow.svg",
+      "relativePath": "08_Assets/Graphics/Backgrounds/dark_ambient_teal_glow.svg",
+      "category": "Background",
+      "format": "SVG",
+      "dimensions": "1920x1080",
+      "fileSizeBytes": 408,
+      "sha256": "3911a72ede874c59dd098494709739ecb642ac5e8ceae455941ab456e11c97c0",
+      "source": "Original Phase 8 SVG",
+      "license": "Project-authored",
+      "usageRights": "Full production rights",
+      "approvalStatus": "PROPOSED",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "CONCEPTUAL_CINEMATIC_ILLUSTRATION",
+      "intendedScenes": [
+        "S02",
+        "S03",
+        "S04",
+        "S07",
+        "S10"
+      ],
+      "intendedShots": [
+        "S02-SH01..03",
+        "S03-SH01..03",
+        "S04-SH01..04",
+        "S07-SH01..04",
+        "S10-SH01..03"
+      ],
+      "replacementDependencies": [
+        "Palette approval"
+      ],
+      "version": "1.0.0",
+      "notes": "Cinematic Teal studio radial bloom.",
+      "status": "SUPERSEDED_BY_SIGNATURE_MULTICOLOR_OVERRIDE",
+      "supersededBy": {
+        "assetId": "AST-GFX-015",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Graphics/Backgrounds/dark_ambient_graphite_glow_v2.svg"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified as historical record; do not render in film."
+    },
+    {
+      "assetId": "AST-PRV-001",
+      "filename": "REVCLYRA_GRAPHICS_PREVIEW_SHEET.png",
+      "relativePath": "08_Assets/Asset_Previews/REVCLYRA_GRAPHICS_PREVIEW_SHEET.png",
+      "category": "Preview",
+      "format": "PNG",
+      "dimensions": "1920x1080",
+      "fileSizeBytes": 124066,
+      "sha256": "f057795b7e6f2f7ad8a4ecac8c136dd7946f0bc24c473ba20cfb347d55cbb677",
+      "source": "Phase 8 preview generator",
+      "license": "Internal QA only",
+      "usageRights": "Internal review only",
+      "approvalStatus": "INTERNAL_PREVIEW",
+      "privacyReviewStatus": "CLEAR",
+      "classification": "PROPOSED_ASSET",
+      "intendedScenes": [],
+      "intendedShots": [],
+      "replacementDependencies": [],
+      "version": "1.0.0",
+      "notes": "Visual index of 15 static SVG graphics. STALE: depicts superseded v1 (teal-era) SVG colors; regenerate from v2 SVGs before any review use.",
+      "status": "SUPERSEDED_BY_V2_PREVIEW_SHEET",
+      "supersededBy": {
+        "assetId": "AST-PRV-001",
+        "version": "2.0.0",
+        "relativePath": "08_Assets/Asset_Previews/REVCLYRA_GRAPHICS_PREVIEW_SHEET_v2.png"
+      },
+      "supersededDate": "2026-11-25",
+      "preservation": "File retained unmodified; depicts superseded v1 (teal-era) SVGs."
+    }
+  ],
+  "obsoleteAssetDependencies": [
+    {
+      "assetId": "AST-MIS-LOGO-02",
+      "name": "RevClyra Vector Full Lockup (Dark BG)",
+      "status": "OBSOLETE_NOT_REQUIRED",
+      "classification": "OBSOLETE_DEPENDENCY",
+      "intendedScenes": [],
+      "reason": "Phase 10/12 Signature Multicolor scenes S02 (lavenderReveal) and S10 (offWhiteClarity) both render on light canvases; S07 (graphiteCinematic) does not display a logo. Dark-background logo lockup is no longer required unless a dark logo end-card is explicitly re-introduced."
+    }
+  ]
+}

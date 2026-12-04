@@ -1,0 +1,116 @@
+{
+ "finalHold_3450_3599": {
+  "maxAbsDiffVsF3450_decoded": 2,
+  "framesAbove8": 0
+ },
+ "transitions": {
+  "T-01": {
+   "range": [
+    336,
+    383
+   ],
+   "sceneCut": [
+    359,
+    360
+   ],
+   "meanAbsDiffAtCut": 0.281,
+   "maxStepMeanDiff": 6.483
+  },
+  "T-02": {
+   "range": [
+    720,
+    765
+   ],
+   "sceneCut": [
+    749,
+    750
+   ],
+   "meanAbsDiffAtCut": 0.054,
+   "maxStepMeanDiff": 2.109
+  },
+  "T-03": {
+   "range": [
+    960,
+    1005
+   ],
+   "sceneCut": [
+    989,
+    990
+   ],
+   "meanAbsDiffAtCut": 0.021,
+   "maxStepMeanDiff": 6.716
+  },
+  "T-04": {
+   "range": [
+    1415,
+    1460
+   ],
+   "sceneCut": [
+    1439,
+    1440
+   ],
+   "meanAbsDiffAtCut": 0.091,
+   "maxStepMeanDiff": 1.521
+  },
+  "T-05": {
+   "range": [
+    1685,
+    1730
+   ],
+   "sceneCut": [
+    1709,
+    1710
+   ],
+   "meanAbsDiffAtCut": 0.168,
+   "maxStepMeanDiff": 4.641
+  },
+  "T-06": {
+   "range": [
+    1985,
+    2030
+   ],
+   "sceneCut": [
+    2009,
+    2010
+   ],
+   "meanAbsDiffAtCut": 0.248,
+   "maxStepMeanDiff": 7.225
+  },
+  "T-07": {
+   "range": [
+    2435,
+    2480
+   ],
+   "sceneCut": [
+    2459,
+    2460
+   ],
+   "meanAbsDiffAtCut": 0.594,
+   "maxStepMeanDiff": 5.962
+  },
+  "T-08": {
+   "range": [
+    2885,
+    2930
+   ],
+   "sceneCut": [
+    2909,
+    2910
+   ],
+   "meanAbsDiffAtCut": 0.1,
+   "maxStepMeanDiff": 2.787
+  },
+  "T-09": {
+   "range": [
+    3120,
+    3165
+   ],
+   "sceneCut": [
+    3149,
+    3150
+   ],
+   "meanAbsDiffAtCut": 0.0,
+   "maxStepMeanDiff": 1.857
+  }
+ }
+}

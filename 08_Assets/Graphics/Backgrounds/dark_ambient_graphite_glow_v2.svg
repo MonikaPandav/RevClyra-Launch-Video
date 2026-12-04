@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!-- v2.0.0 Signature Multicolor override (2026-11-25). Replaces dark_ambient_teal_glow.svg; graphite studio with lavender-dark bloom (S07 only). -->
+  <defs>
+    <radialGradient id="studio" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#302746"/>
+      <stop offset="55%" stop-color="#232328"/>
+      <stop offset="100%" stop-color="#19191D"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#studio)"/>
+</svg>

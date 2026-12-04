@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!-- v2.0.0 Signature Multicolor override (2026-11-25). Replaces light_pearl_gradient.svg; offWhiteSweep gradient. -->
+  <defs>
+    <linearGradient id="offwhite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCFCFD"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F2FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#offwhite)"/>
+</svg>

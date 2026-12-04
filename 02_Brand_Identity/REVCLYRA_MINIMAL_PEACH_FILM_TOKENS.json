@@ -1,0 +1,552 @@
+{
+  "metadata": {
+    "product": "RevClyra",
+    "tagline": "Revenue intelligence, made clear.",
+    "documentTitle": "RevClyra Minimal Premium Peach Film Color Tokens (Phase 14D unified cinematic theme)",
+    "version": "3.0.0-phase14d-minimal-premium-peach",
+    "approvalStatus": "OWNER_CONFIRMED_FILM_COLOR_OVERRIDE",
+    "confirmedBy": "Product Owner (Phase 14D written authorization: approved Minimal Premium Peach UI design and consistent warm-white / subtle peach cinematic environment)",
+    "confirmedDate": "2026-11-28",
+    "decision": "DEC-16",
+    "scope": "All film environments, editorial typography colour, cinematic UI reconstructions, qualification badges, transitions.",
+    "sourcePalette": "Audited frontend palette (13_Quality_Assurance/REVCLYRA_FRONTEND_DESIGN_TOKENS.json): #FFFFFF, #F8FAFC, #F9F9F9, #FFF4EB, #FFE6D1, #FF6600, #B34700, #0F172A, #334155, #64748B, #E2E8F0.",
+    "derivedValues": [
+      "#FFFBF7 warm white (REVCLYRA_MINIMAL_PEACH_THEME_PROPOSAL.md)",
+      "#FFC9A1 peach rim (frontend workflow highlight)",
+      "#CBD5E1 slate-300 composer border",
+      "functional lavender/lime/sky scales retained from DEC-10 at reduced saturation"
+    ],
+    "supersedes": {
+      "file": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json (2.0.0)",
+      "note": "Preserved unmodified as historical record. Schema is identical so loaders are unchanged."
+    },
+    "schemaContinuity": "Key names (environments.*, scales.apricot, dark.*) are retained for code continuity. scales.apricot now holds the peach/orange scale; 'dark' holds the LIGHT architecture-studio surfaces used by S07; environment ids keep historical names, labels describe the new treatment.",
+    "protectedOriginalColors": [
+      "Official RevClyra logo artwork (AST-BRD-001 and future AST-MIS-LOGO-01..03) keeps its original colors. Never recolor, tint, filter or blend the logo.",
+      "Authentic product captures (AST-MIS-UI-*) are never recolored to match these tokens.",
+      "Historical reference assets (Phase 0 archive, NIVO reference, superseded v1 SVGs) stay unmodified."
+    ],
+    "motionAndTimingImpact": "None. Frame allocations, easing, primitives, shot IDs, narration and audio cue timing are unchanged."
+  },
+  "core": {
+    "signatureLavender": "#C4B5FD",
+    "citrusLime": "#C9E96D",
+    "sunsetApricot": "#FFC9A1",
+    "clearSkyBlue": "#A9D4F5",
+    "pureWhite": "#FFFFFF",
+    "signatureInk": "#0F172A"
+  },
+  "scales": {
+    "lavender": {
+      "50": "#F7F5FF",
+      "100": "#EDE9FE",
+      "300": "#C4B5FD",
+      "500": "#8B5CF6",
+      "700": "#6D28D9"
+    },
+    "lime": {
+      "50": "#F7FBEA",
+      "100": "#ECF6D0",
+      "300": "#C9E96D",
+      "500": "#A8CB42",
+      "700": "#4D6418"
+    },
+    "apricot": {
+      "50": "#FFF4EB",
+      "100": "#FFE6D1",
+      "300": "#FFC9A1",
+      "500": "#FF6600",
+      "700": "#B34700"
+    },
+    "sky": {
+      "50": "#F0F7FF",
+      "100": "#E0EFFE",
+      "300": "#A9D4F5",
+      "500": "#5AA6E8",
+      "700": "#1D5F96"
+    }
+  },
+  "neutral": {
+    "white": "#FFFFFF",
+    "offWhite": "#FFFBF7",
+    "softGray": "#F8FAFC",
+    "mistGray": "#F1F5F9",
+    "pearlGray": "#E2E8F0",
+    "border": "#E2E8F0",
+    "graphite": "#334155",
+    "muted": "#64748B",
+    "primaryInk": "#0F172A",
+    "sidebar": "#F9F9F9"
+  },
+  "dark": {
+    "mainCanvas": "#F8FAFC",
+    "secondarySurface": "#FFFFFF",
+    "raisedSurface": "#F9F9F9",
+    "hoverSurface": "#F1F5F9",
+    "border": "#E2E8F0",
+    "primaryText": "#0F172A",
+    "secondaryText": "#334155",
+    "lavenderSurface": "#FFF4EB",
+    "limeSurface": "#F7FBEA",
+    "apricotSurface": "#FFF4EB",
+    "skySurface": "#F0F7FF",
+    "usageRule": "Phase 14D: LIGHT architecture-studio surfaces (key name retained). The film no longer contains a dark scene."
+  },
+  "gradients": {
+    "lavenderDream": {
+      "stops": [
+        "#FFFFFF",
+        "#FFF4EB",
+        "#FFE6D1"
+      ],
+      "defaultAngleDeg": 135,
+      "note": "Reveal wash (S02)."
+    },
+    "citrusBloom": {
+      "stops": [
+        "#FFFFFF",
+        "#F7FBEA",
+        "#ECF6D0"
+      ],
+      "defaultAngleDeg": 135
+    },
+    "peachSunrise": {
+      "stops": [
+        "#FFFBF7",
+        "#FFF4EB",
+        "#FFE6D1"
+      ],
+      "defaultAngleDeg": 160
+    },
+    "skyHorizon": {
+      "stops": [
+        "#FFFFFF",
+        "#F0F7FF",
+        "#E0EFFE"
+      ],
+      "defaultAngleDeg": 180
+    },
+    "signatureSpectrum": {
+      "stops": [
+        "#FFF4EB",
+        "#FFFBF7",
+        "#FFE6D1"
+      ],
+      "defaultAngleDeg": 120
+    },
+    "freshIntelligence": {
+      "stops": [
+        "#F7FBEA",
+        "#FFFFFF",
+        "#F0F7FF"
+      ],
+      "defaultAngleDeg": 120
+    },
+    "cinematicDark": {
+      "stops": [
+        "#FFF4EB",
+        "#F8FAFC",
+        "#F8FAFC"
+      ],
+      "defaultAngleDeg": 160,
+      "note": "Name retained; light architecture studio bloom (S07)."
+    },
+    "offWhiteSweep": {
+      "stops": [
+        "#FFFBF7",
+        "#FFFFFF",
+        "#FFF4EB"
+      ],
+      "defaultAngleDeg": 135
+    },
+    "usageRule": "Peach is a restrained lighting wash; white / warm white stays dominant."
+  },
+  "colorDistribution": {
+    "status": "ARTISTIC_GUIDELINE_NOT_PIXEL_REQUIREMENT",
+    "whiteAndWarmWhitePct": 65,
+    "inkAndSlatePct": 12,
+    "peachAndOrangePct": 13,
+    "functionalAccentsPct": 10,
+    "rule": "Never an all-peach canvas; #FF6600 reserved for primary actions, cursor pulse and small accents."
+  },
+  "motionSemantics": {
+    "peach": "Warmth, clarity, collaboration, primary actions.",
+    "lavender": "Scholar / RAG Pipeline and SOM differentiation only.",
+    "lime": "Evidence slots and CC differentiation only (never Sprint / Model-Only).",
+    "skyBlue": "Information, grounding notes, FI-CA differentiation.",
+    "white": "Negative space and product presentation.",
+    "ink": "Headlines and statements."
+  },
+  "environments": {
+    "offWhiteClarity": {
+      "label": "Warm White Clarity",
+      "canvas": "#FFFBF7",
+      "gradient": "offWhiteSweep",
+      "surface": "#FFFFFF",
+      "textPrimary": "#0F172A",
+      "textSecondary": "#334155",
+      "textMuted": "#64748B",
+      "border": "#E2E8F0",
+      "accents": [
+        "#FFC9A1",
+        "#FF6600"
+      ]
+    },
+    "lavenderReveal": {
+      "label": "Warm White Peach Reveal (id retained)",
+      "canvas": "#FFFFFF",
+      "gradient": "lavenderDream",
+      "surface": "#FFFFFF",
+      "textPrimary": "#0F172A",
+      "textSecondary": "#334155",
+      "border": "#FFE6D1",
+      "accents": [
+        "#FF6600",
+        "#0F172A"
+      ]
+    },
+    "lavenderSoft": {
+      "label": "Soft Peach Question Stage (id retained)",
+      "canvas": "#FFFBF7",
+      "halo": "#FFF4EB",
+      "surface": "#FFFFFF",
+      "textPrimary": "#0F172A",
+      "textSecondary": "#334155",
+      "border": "#E2E8F0",
+      "accents": [
+        "#FFC9A1"
+      ]
+    },
+    "productNeutral": {
+      "label": "Paper Product Surface",
+      "canvas": "#F8FAFC",
+      "surface": "#FFFFFF",
+      "textPrimary": "#0F172A",
+      "textSecondary": "#334155",
+      "border": "#E2E8F0",
+      "accents": [
+        "#FFC9A1",
+        "#C9E96D",
+        "#A9D4F5"
+      ],
+      "accentRoles": {
+        "aiAccent": "#FF6600",
+        "evidenceHighlight": "#C9E96D",
+        "supportingInformation": "#A9D4F5"
+      }
+    },
+    "graphiteCinematic": {
+      "label": "Light Architecture Studio (id retained; formerly graphite)",
+      "canvas": "#F8FAFC",
+      "gradient": "cinematicDark",
+      "surface": "#FFFFFF",
+      "raised": "#F9F9F9",
+      "textPrimary": "#0F172A",
+      "textSecondary": "#334155",
+      "border": "#E2E8F0",
+      "pathways": [
+        "#FFC9A1",
+        "#C9E96D",
+        "#A9D4F5"
+      ]
+    },
+    "apricotCollab": {
+      "label": "Warm Peach Collaboration",
+      "canvas": "#FFFBF7",
+      "gradient": "peachSunrise",
+      "gradientUse": "Lighting wash only; keep >= 60% of frame at warm white / white.",
+      "surface": "#FFFFFF",
+      "textPrimary": "#0F172A",
+      "textSecondary": "#334155",
+      "border": "#FFE6D1",
+      "accents": [
+        "#FF6600",
+        "#FFC9A1"
+      ]
+    },
+    "spectrumConvergence": {
+      "label": "Warm Convergence",
+      "canvas": "#FFFBF7",
+      "gradient": "signatureSpectrum",
+      "surface": "#FFFFFF",
+      "textPrimary": "#0F172A",
+      "textSecondary": "#334155",
+      "accents": [
+        "#C4B5FD",
+        "#C9E96D",
+        "#FFC9A1",
+        "#A9D4F5"
+      ]
+    }
+  },
+  "sceneColorMapping": {
+    "S01": {
+      "title": "The Complexity",
+      "environment": "offWhiteClarity",
+      "accents": [
+        "lavender",
+        "sky"
+      ],
+      "shotBackgrounds": {
+        "S01-SH01": "env.offWhiteClarity",
+        "S01-SH02": "env.offWhiteClarity",
+        "S01-SH03": "env.offWhiteClarity -> env.lavenderReveal"
+      }
+    },
+    "S02": {
+      "title": "Introducing RevClyra",
+      "environment": "lavenderReveal",
+      "accents": [
+        "white",
+        "ink"
+      ],
+      "logoRule": "Official logo unchanged; place on white/off-white plate if lavender reduces logo legibility.",
+      "shotBackgrounds": {
+        "S02-SH01": "env.lavenderReveal",
+        "S02-SH02": "env.lavenderReveal",
+        "S02-SH03": "env.lavenderReveal"
+      }
+    },
+    "S03": {
+      "title": "The Question",
+      "environment": "lavenderSoft",
+      "accents": [
+        "white chatbot interface"
+      ],
+      "shotBackgrounds": {
+        "S03-SH01": "env.lavenderSoft",
+        "S03-SH02": "env.lavenderSoft",
+        "S03-SH03": "env.lavenderSoft"
+      }
+    },
+    "S04": {
+      "title": "Intelligence in Action",
+      "environment": "productNeutral",
+      "accents": [
+        "lavender AI",
+        "lime evidence",
+        "sky supporting info"
+      ],
+      "shotBackgrounds": {
+        "S04-SH01": "env.productNeutral",
+        "S04-SH02": "env.productNeutral",
+        "S04-SH03": "env.productNeutral",
+        "S04-SH04": "env.productNeutral"
+      }
+    },
+    "S05": {
+      "title": "Scholar and Sprint",
+      "environment": "offWhiteClarity",
+      "accents": [
+        "lavender Scholar card",
+        "lime Sprint card"
+      ],
+      "mandatoryQualifications": [
+        "Model-Only (Unverified)"
+      ],
+      "shotBackgrounds": {
+        "S05-SH01": "env.productNeutral -> env.offWhiteClarity",
+        "S05-SH02": "env.offWhiteClarity",
+        "S05-SH03": "env.offWhiteClarity"
+      }
+    },
+    "S06": {
+      "title": "SAP BRIM Knowledge Domains",
+      "environment": "offWhiteClarity",
+      "domainColors": {
+        "SOM": "#C4B5FD",
+        "CC": "#C9E96D",
+        "CI": "#FFC9A1",
+        "FI-CA": "#A9D4F5"
+      },
+      "shotBackgrounds": {
+        "S06-SH01": "env.offWhiteClarity",
+        "S06-SH02": "env.offWhiteClarity",
+        "S06-SH03": "env.offWhiteClarity -> env.graphiteCinematic"
+      }
+    },
+    "S07": {
+      "title": "Behind the Intelligence",
+      "environment": "graphiteCinematic",
+      "accents": [
+        "peach",
+        "lime",
+        "sky pathways on light studio"
+      ],
+      "mandatoryQualifications": [
+        "Preliminary Keyword Topic Evidence"
+      ],
+      "shotBackgrounds": {
+        "S07-SH01": "env.graphiteCinematic",
+        "S07-SH02": "env.graphiteCinematic",
+        "S07-SH03": "env.graphiteCinematic",
+        "S07-SH04": "env.graphiteCinematic"
+      }
+    },
+    "S08": {
+      "title": "Knowledge, Connected",
+      "environment": "apricotCollab",
+      "accents": [
+        "apricot",
+        "white"
+      ],
+      "mandatoryQualifications": [
+        "Separate Team Action"
+      ],
+      "shotBackgrounds": {
+        "S08-SH01": "env.apricotCollab",
+        "S08-SH02": "env.apricotCollab",
+        "S08-SH03": "env.apricotCollab"
+      }
+    },
+    "S09": {
+      "title": "Collective Understanding",
+      "environment": "spectrumConvergence",
+      "accents": [
+        "full signature multicolor"
+      ],
+      "shotBackgrounds": {
+        "S09-SH01": "env.spectrumConvergence",
+        "S09-SH02": "env.spectrumConvergence",
+        "S09-SH03": "env.spectrumConvergence -> env.offWhiteClarity"
+      }
+    },
+    "S10": {
+      "title": "The Clarity Moment",
+      "environment": "offWhiteClarity",
+      "accents": [
+        "controlled multicolor"
+      ],
+      "logoRule": "Official RevClyra logo, unchanged original colors.",
+      "finalHold": "f3450-3599 static (0% motion)",
+      "shotBackgrounds": {
+        "S10-SH01": "env.offWhiteClarity",
+        "S10-SH02": "env.offWhiteClarity",
+        "S10-SH03": "env.offWhiteClarity"
+      }
+    }
+  },
+  "brimDomains": {
+    "status": "RevClyra film convention, not an SAP standard.",
+    "SOM": {
+      "fill": "#C4B5FD",
+      "tint": "#EDE9FE",
+      "foreground": "#0F172A",
+      "deep": "#6D28D9"
+    },
+    "CC": {
+      "fill": "#C9E96D",
+      "tint": "#ECF6D0",
+      "foreground": "#0F172A",
+      "deep": "#4D6418"
+    },
+    "CI": {
+      "fill": "#FFC9A1",
+      "tint": "#FFE6D1",
+      "foreground": "#0F172A",
+      "deep": "#B34700"
+    },
+    "FI-CA": {
+      "fill": "#A9D4F5",
+      "tint": "#E0EFFE",
+      "foreground": "#0F172A",
+      "deep": "#1D5F96"
+    }
+  },
+  "ui": {
+    "status": "Cinematic reconstruction styling matched to the audited frontend; never used to recolor mockups or captures.",
+    "userMessageBg": "#FFF4EB",
+    "userMessageFg": "#0F172A",
+    "assistantResponseBg": "#FFFFFF",
+    "assistantResponseFg": "#0F172A",
+    "aiAvatarAccent": "#FF6600",
+    "referenceCardBg": "#F7FBEA",
+    "referenceCardFg": "#4D6418",
+    "informationCardBg": "#F0F7FF",
+    "informationCardFg": "#1D5F96",
+    "suggestedPromptBg": "#F8FAFC",
+    "importantHighlightBg": "#FFF4EB",
+    "composerBg": "#FFFFFF",
+    "composerBorder": "#CBD5E1",
+    "sendButtonBg": "#FF6600",
+    "sendButtonFg": "#0F172A",
+    "cursor": "#0F172A",
+    "cursorClickPulse": "#FF6600",
+    "qualificationBadges": {
+      "modelOnlyUnverified": {
+        "bg": "#F1F5F9",
+        "fg": "#334155",
+        "border": "#CBD5E1",
+        "note": "Neutral slate by design (DEC-15)."
+      },
+      "preliminaryKeywordTopicEvidence": {
+        "bg": "#F0F7FF",
+        "fg": "#1D5F96",
+        "border": "#A9D4F5",
+        "darkBg": "#F0F7FF",
+        "darkFg": "#1D5F96"
+      },
+      "separateTeamAction": {
+        "bg": "#FFF4EB",
+        "fg": "#B34700",
+        "border": "#FFC9A1"
+      }
+    },
+    "placeholderFrame": {
+      "bg": "#FFFFFF",
+      "stripe": "#0F172A",
+      "fg": "#0F172A"
+    }
+  },
+  "shadows": {
+    "lightCardElevated": "0 16px 40px rgba(15, 23, 42, 0.07)",
+    "lightCardHero": "0 24px 64px rgba(179, 71, 0, 0.10)",
+    "darkStudioRim": "0 0 0 1px #E2E8F0, 0 24px 60px rgba(15, 23, 42, 0.10)"
+  },
+  "legacyMigration": {
+    "rule": "Semantic mapping only. No blind global HEX replacement. Logo, authentic captures and historical documents keep original values.",
+    "map": {
+      "#F7F6F2 warmPearl (light canvas)": "neutral.offWhite #FCFCFD (env.offWhiteClarity.canvas)",
+      "#FFFFFF pureWhite (elevated)": "neutral.white #FFFFFF (unchanged)",
+      "#073B3A deepTeal (light-mode primary text)": "core.signatureInk #232323",
+      "#073B3A deepTeal (hub/anchor fill, e.g. obj.deepTealAnchor)": "core.signatureInk #232323",
+      "#2D5453 / #54706E teal secondary/muted text": "neutral.graphite #48484E / neutral.muted #66666D",
+      "#092426 cinematicTeal (dark canvas)": "dark.mainCanvas #19191D (S07 only); all other former dark scenes move to light environments per sceneColorMapping",
+      "#0E3235 / #123C3F dark elevated / card": "dark.secondarySurface #232328 / dark.raisedSurface #29292F",
+      "#1E4D50 / #2E6D6F dark borders": "dark.border #414149",
+      "#041617 dark deep": "dark.mainCanvas #19191D",
+      "#FF6238 vibrantOrange (signal / active callout / send button)": "Context-dependent: send button -> ink #232323; AI signal/cursor pulse -> lavender500 #A18AE8; warm/collaboration signal -> apricot500 #F28E55",
+      "#B8320E accessible orange text": "apricot700 #A84920",
+      "#9AC8B2 softMint (frame/rim accent)": "Context-dependent: knowledge/evidence lines -> sky300/sky500; AI rim -> lavender300",
+      "#5B967B grounded source match": "lime700 #526A1C (on lime50 reference card)",
+      "#EEF6F2 grounded surface light": "lime50 #F7FBEA",
+      "#CBE5D8 preliminary evidence bg (with #073B3A text)": "sky50 #F0F8FF with sky700 text",
+      "#ECEBE4 / #54706E unverified badge": "softGray #F5F5F7 / graphite #48484E",
+      "#D8DBD5 / #B8C2BD light borders": "neutral.border #DADAE0 / neutral.pearlGray #E7E7EB",
+      "Module tints #EFE9FE #F0F9D2 #FFEADA #E5F3FE": "lavender100 #E9DFFF, lime100 #E7F5C4, apricot100 #FFE3CF, sky100 #DCEEFF",
+      "Module foreground #073B3A": "ink #232323"
+    },
+    "environmentNames": {
+      "Light Clarity": "env.offWhiteClarity",
+      "Dark Intelligence": "env.lavenderReveal (S02) / env.lavenderSoft (S03) / env.graphiteCinematic (S07)",
+      "Dark Intelligence + Light Card": "env.productNeutral (S04)",
+      "Light Clarity + Multicolor": "env.offWhiteClarity (S05)",
+      "Multicolor Knowledge": "env.offWhiteClarity + brimDomains (S06)",
+      "Light Clarity + Mint & Multicolor": "env.apricotCollab (S08)",
+      "Light Clarity (S09)": "env.spectrumConvergence (S09)",
+      "Cinematic Teal -> Approved Brand Finale": "env.offWhiteClarity (S10)"
+    },
+    "stableObjectIdsKept": {
+      "obj.s01.bgPearl": "ID retained for continuity; now renders env.offWhiteClarity.canvas.",
+      "obj.deepTealAnchor": "ID retained for continuity; now renders core.signatureInk."
+    }
+  },
+  "contrastRules": {
+    "standard": "WCAG 2.x; body/UI text >= 4.5:1, display text (>= 36px bold) >= 3:1, caption lane >= 7:1 preferred.",
+    "prohibited": [
+      "White text on #FF6600 (2.9:1) - use #0F172A (6.1:1).",
+      "White text on any 300/500 fill.",
+      "Peach 300 as text on white."
+    ]
+  }
+}

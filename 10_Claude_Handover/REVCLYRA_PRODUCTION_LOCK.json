@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "1.1.0",
+  "documentTitle": "RevClyra Production Lock Configuration (Pre-Production Consolidation)",
+  "productName": "RevClyra",
+  "tagline": "Revenue intelligence, made clear.",
+  "creativeConcept": "From Complexity to Clarity",
+  "productCategory": "Specialized AI knowledge assistant for SAP BRIM",
+  "approvalStatus": "PROPOSED_PENDING_OWNER_APPROVAL",
+  "preProductionPhaseStatus": "PHASE_10_COMPLETE_PENDING_REVIEW_PHASE_8_PARTIAL_SIGNATURE_MULTICOLOR_OVERRIDE_APPLIED",
+  "colorIdentity": {
+    "status": "OWNER_CONFIRMED_2026-11-25",
+    "identity": "Signature Multicolor",
+    "core": { "signatureLavender": "#C9B8FA", "citrusLime": "#C9E96D", "sunsetApricot": "#FFB88B", "clearSkyBlue": "#A9D7FA", "pureWhite": "#FFFFFF", "signatureInk": "#232323" },
+    "darkEnvironment": "Graphite #19191D — selective cinematic contrast, S07 only",
+    "supersedes": "Deep Teal / Vibrant Orange / Soft Mint / Warm Pearl dominant film direction (Phase 3 proposal)",
+    "tokens": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json",
+    "spec": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_VIDEO_OVERRIDE.md",
+    "logoPolicy": "Official RevClyra logo artwork and colors unchanged; never recolored.",
+    "sceneEnvironments": { "S01": "env.offWhiteClarity", "S02": "env.lavenderReveal", "S03": "env.lavenderSoft", "S04": "env.productNeutral", "S05": "env.offWhiteClarity", "S06": "env.offWhiteClarity", "S07": "env.graphiteCinematic", "S08": "env.apricotCollab", "S09": "env.spectrumConvergence", "S10": "env.offWhiteClarity" },
+    "timingImpact": "NONE — scenes, shots, frames, narration and audio cues unchanged"
+  },
+  "videoSpec": {
+    "resolution": {
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": "16:9"
+    },
+    "fps": 30,
+    "durationSeconds": 120.0,
+    "totalFrames": 3600,
+    "masterFrameRange": "0-3599",
+    "finalBrandHoldFrames": {
+      "startFrame": 3450,
+      "endFrame": 3599,
+      "durationFrames": 150,
+      "durationSeconds": 5.0
+    },
+    "readingHoldFrames": {
+      "holdId": "HOLD-01",
+      "scene": "S04",
+      "startFrame": 1090,
+      "endFrame": 1209,
+      "durationFrames": 120,
+      "durationSeconds": 4.0
+    }
+  },
+  "structureCounts": {
+    "acts": 6,
+    "narrativeBeats": 18,
+    "scenes": 10,
+    "shots": 32,
+    "transitions": 9,
+    "stableObjectIds": 55,
+    "animationPrimitives": 26,
+    "visualAudioCues": 32,
+    "sfxLibraryDefinitions": 16,
+    "spokenNarrationWordsV2": 153
+  },
+  "authoritativeReferences": {
+    "governanceRules": "AGENTS.md",
+    "productionStatus": "PRODUCTION_STATUS.md",
+    "productClaimsRegister": "01_Product_Research/REVCLYRA_PRODUCT_CLAIMS_REGISTER.md",
+    "designTokensJson": "02_Brand_Identity/REVCLYRA_DESIGN_TOKENS.json",
+    "designTokensJsonScope": "Typography, spacing, radii and motion principles only; color sections superseded by signatureMulticolorTokensJson",
+    "signatureMulticolorTokensJson": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json",
+    "signatureMulticolorOverrideSpec": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_VIDEO_OVERRIDE.md",
+    "masterTimelineJson": "06_Storyboard/REVCLYRA_MASTER_TIMELINE.json",
+    "scriptRefinementV2": "06_Storyboard/REVCLYRA_SCRIPT_REFINEMENT_V2_PROPOSED.md",
+    "silentStoryboard": "06_Storyboard/REVCLYRA_SILENT_STORYBOARD.md",
+    "animationBlueprintJson": "07_Animation_Specifications/REVCLYRA_ANIMATION_BLUEPRINT.json",
+    "animationPrimitivesDoc": "07_Animation_Specifications/REVCLYRA_ANIMATION_PRIMITIVES.md",
+    "audioCueMapJson": "07_Animation_Specifications/REVCLYRA_AUDIO_CUE_MAP_PROPOSED.json",
+    "assetManifestJson": "08_Assets/REVCLYRA_ASSET_MANIFEST.json",
+    "sceneAssetMapping": "08_Assets/REVCLYRA_SCENE_ASSET_MAPPING.md",
+    "audioTimelineJson": "09_Audio/REVCLYRA_MASTER_AUDIO_TIMELINE.json",
+    "audioMixingSpec": "09_Audio/REVCLYRA_AUDIO_MIXING_SPEC.md",
+    "releaseChecklist": "13_Quality_Assurance/REVCLYRA_RELEASE_CHECKLIST.md"
+  },
+  "scenes": [
+    {
+      "sceneId": "S01",
+      "title": "The Complexity",
+      "actId": "Act I",
+      "masterStart": 0,
+      "masterEnd": 359,
+      "durationFrames": 360,
+      "durationSeconds": 12.0,
+      "shotIds": ["S01-SH01", "S01-SH02", "S01-SH03"],
+      "specDoc": "07_Animation_Specifications/REVCLYRA_SCENE_ANIMATION_SPECS/S01_COMPLEXITY.md",
+      "promptFile": "10_Claude_Handover/Claude_Prompts/02_SCENE_01.md"
+    },
+    {
+      "sceneId": "S02",
+      "title": "Introducing RevClyra",
+      "actId": "Act II",
+      "masterStart": 360,
+      "masterEnd": 749,
+      "durationFrames": 390,
+      "durationSeconds": 13.0,
+      "shotIds": ["S02-SH01", "S02-SH02", "S02-SH03"],
+      "specDoc": "07_Animation_Specifications/REVCLYRA_SCENE_ANIMATION_SPECS/S02_INTRODUCTION.md",
+      "promptFile": "10_Claude_Handover/Claude_Prompts/03_SCENE_02.md"
+    },
+    {
+      "sceneId": "S03",
+      "title": "The Question",
+      "actId": "Act III",
+      "masterStart": 750,
+      "masterEnd": 989,
+      "durationFrames": 240,
+      "durationSeconds": 8.0,
+      "shotIds": ["S03-SH01", "S03-SH02", "S03-SH03"],
+      "specDoc": "07_Animation_Specifications/REVCLYRA_SCENE_ANIMATION_SPECS/S03_QUESTION.md",
+      "promptFile": "10_Claude_Handover/Claude_Prompts/04_SCENE_03.md"
+    },
+    {
+      "sceneId": "S04",
+      "title": "Intelligence in Action",
+      "actId": "Act III",
+      "masterStart": 990,
+      "masterEnd": 1439,
+      "durationFrames": 450,
+      "durationSeconds": 15.0,
+      "shotIds": ["S04-SH01", "S04-SH02", "S04-SH03", "S04-SH04"],
+      "specDoc": "07_Animation_Specifications/REVCLYRA_SCENE_ANIMATION_SPECS/S04_INTELLIGENCE.md",
+      "promptFile": "10_Claude_Handover/Claude_Prompts/05_SCENE_04.md"
+    },
+    {
+      "sceneId": "S05",
+      "title": "Scholar and Sprint",
+      "actId": "Act III",
+      "masterStart": 1440,
+      "masterEnd": 1709,
+      "durationFrames": 270,
+      "durationSeconds": 9.0,
+      "shotIds": ["S05-SH01", "S05-SH02", "S05-SH03"],
+      "specDoc": "07_Animation_Specifications/REVCLYRA_SCENE_ANIMATION_SPECS/S05_MODES.md",
+      "promptFile": "10_Claude_Handover/Claude_Prompts/06_SCENE_05.md"
+    },
+    {
+      "sceneId": "S06",
+      "title": "SAP BRIM Knowledge Domains",
+      "actId": "Act IV",
+      "masterStart": 1710,
+      "masterEnd": 2009,
+      "durationFrames": 300,
+      "durationSeconds": 10.0,
+      "shotIds": ["S06-SH01", "S06-SH02", "S06-SH03"],
+      "specDoc": "07_Animation_Specifications/REVCLYRA_SCENE_ANIMATION_SPECS/S06_BRIM_DOMAINS.md",
+      "promptFile": "10_Claude_Handover/Claude_Prompts/07_SCENE_06.md"
+    },
+    {
+      "sceneId": "S07",
+      "title": "Behind the Intelligence",
+      "actId": "Act IV",
+      "masterStart": 2010,
+      "masterEnd": 2459,
+      "durationFrames": 450,
+      "durationSeconds": 15.0,
+      "shotIds": ["S07-SH01", "S07-SH02", "S07-SH03", "S07-SH04"],
+      "specDoc": "07_Animation_Specifications/REVCLYRA_SCENE_ANIMATION_SPECS/S07_ARCHITECTURE.md",
+      "promptFile": "10_Claude_Handover/Claude_Prompts/08_SCENE_07.md"
+    },
+    {
+      "sceneId": "S08",
+      "title": "Knowledge, Connected",
+      "actId": "Act V",
+      "masterStart": 2460,
+      "masterEnd": 2909,
+      "durationFrames": 450,
+      "durationSeconds": 15.0,
+      "shotIds": ["S08-SH01", "S08-SH02", "S08-SH03"],
+      "specDoc": "07_Animation_Specifications/REVCLYRA_SCENE_ANIMATION_SPECS/S08_KNOWLEDGE_HUB.md",
+      "promptFile": "10_Claude_Handover/Claude_Prompts/09_SCENE_08.md"
+    },
+    {
+      "sceneId": "S09",
+      "title": "Collective Understanding",
+      "actId": "Act V",
+      "masterStart": 2910,
+      "masterEnd": 3149,
+      "durationFrames": 240,
+      "durationSeconds": 8.0,
+      "shotIds": ["S09-SH01", "S09-SH02", "S09-SH03"],
+      "specDoc": "07_Animation_Specifications/REVCLYRA_SCENE_ANIMATION_SPECS/S09_UNDERSTANDING.md",
+      "promptFile": "10_Claude_Handover/Claude_Prompts/10_SCENE_09.md"
+    },
+    {
+      "sceneId": "S10",
+      "title": "The Clarity Moment",
+      "actId": "Act VI",
+      "masterStart": 3150,
+      "masterEnd": 3599,
+      "durationFrames": 450,
+      "durationSeconds": 15.0,
+      "shotIds": ["S10-SH01", "S10-SH02", "S10-SH03"],
+      "specDoc": "07_Animation_Specifications/REVCLYRA_SCENE_ANIMATION_SPECS/S10_BRAND_FINALE.md",
+      "promptFile": "10_Claude_Handover/Claude_Prompts/11_SCENE_10.md"
+    }
+  ],
+  "outstandingDecisions": [
+    "DEC-01: RESOLVED 2026-11-25 — Signature Multicolor confirmed as primary film color identity (owner override)",
+    "DEC-02: Typography Selection & Commercial Embedding Approval (Manrope/DM Sans/JetBrains Mono)",
+    "DEC-03: Creative Concept Approval (From Complexity to Clarity)",
+    "DEC-04: Script V2 Revision (153 Words) & V2-VO-08a/08b Split Approval",
+    "DEC-05: RevClyra Spoken Pronunciation Confirmation (Proposed: REV-kly-rah)",
+    "DEC-06: 120-Second / 3,600-Frame Duration Confirmation",
+    "DEC-07: Ten-Scene Architecture Confirmation",
+    "DEC-08: Live Demonstration Question (Q-01), Answer (A-01) & Citations (CITE-01/02) Selection",
+    "DEC-09: Sprint Mode Inclusion & Mandatory Unverified Disclosure Approval",
+    "DEC-10: RESOLVED 2026-11-25 — S10 bright off-white finale with unchanged official logo",
+    "DEC-11: Official Vector Logo Variants Delivery & Clearance",
+    "DEC-12: Isolated Demo Environment & 6 Runtime Captures Verification",
+    "DEC-13: Music, VO Talent, SFX & SAP Mark Rights Clearances",
+    "DEC-14: Optional typography additions (Instrument Serif / Geist) — recommendation only, separate decision",
+    "DEC-15: Acknowledge lime Sprint card vs. lime evidence-highlight overlap (neutral Model-Only (Unverified) badge mitigation)"
+  ],
+  "missingAssets": [
+    "AST-MIS-LOGO-01 (RevClyra Vector Full Lockup Light BG — satisfies S02 and S10)",
+    "AST-MIS-LOGO-03 (Transparent PNGs & Isolated RC/Wordmark — optional when full lockup AST-MIS-LOGO-01 is supplied)",
+    "AST-MIS-UI-CHAT (Live Chat Composer & Q-01 Capture)",
+    "AST-MIS-UI-SCHOLAR (Live Scholar Stream A-01 & CITE-01/02)",
+    "AST-MIS-UI-MODES (Live Mode Toggle Scholar vs. Sprint)",
+    "AST-MIS-UI-ADMIN (Synthetic Admin Upload SSE & BRIM Folders)",
+    "AST-MIS-UI-HUB (Two-User ShareModal & Org Knowledge Hub)",
+    "AUDIO-VO-STEMS (Recorded Narration V2-VO-01..22)",
+    "AUDIO-MUSIC-STEM (Licensed/Original 120s Soundtrack)",
+    "AUDIO-SFX-STEMS (Licensed/Original SFX-01..16)"
+  ],
+  "obsoleteAssetDependencies": [
+    "AST-MIS-LOGO-02 (RevClyra Vector Full Lockup Dark BG — removed from active requirements because S02 and S10 are light-canvas scenes under DEC-10 and S07 displays no logo)"
+  ],
+  "readinessGates": {
+    "GATE_A_FOUNDATION_IMPLEMENTATION": {
+      "status": "READY_CONDITIONALLY_WITH_OWNER_AUTHORIZATION",
+      "scope": "Phase 11 (11_Remotion scaffold, tokens, primitives, labeled placeholders)",
+      "conditions": "Explicit owner authorization required; zero missing assets disguised as final. All color values load from 02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json."
+    },
+    "GATE_B_FINAL_SCENE_IMPLEMENTATION": {
+      "status": "BLOCKED",
+      "unblockedConceptualPreviewOnly": ["S01", "S06", "S09"],
+      "blockedOnLogos": ["S02", "S10"],
+      "blockedOnLiveUiEvidence": ["S02", "S03", "S04", "S05", "S07", "S08"],
+      "blockedOnAudio": "All final mixed audio timelines (Phase 15)"
+    },
+    "GATE_C_PUBLIC_RELEASE": {
+      "status": "BLOCKED",
+      "blockers": [
+        "Missing official RevClyra vector logos",
+        "0 / 6 live isolated demo workflows verified/captured",
+        "0 audio media recordings or commercial music/SFX/VO licenses acquired",
+        "Pending owner approvals (DEC-01..DEC-13) and SAP mark/corpus clearance",
+        "Full Release Checklist sign-off (13_Quality_Assurance/REVCLYRA_RELEASE_CHECKLIST.md)"
+      ]
+    }
+  }
+}

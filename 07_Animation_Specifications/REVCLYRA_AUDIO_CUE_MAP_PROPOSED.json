@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "status": "PROPOSED_PRELIMINARY_VISUAL_SYNC_OPPORTUNITIES",
+    "fps": 30,
+    "totalFrames": 3600,
+    "note": "Visual sync opportunities only. Phase 9 will establish the final audio production plan."
+  },
+  "cues": [
+    {
+      "cueId": "CUE-01",
+      "frame": 0,
+      "time": "00:00.00",
+      "scene": "S01",
+      "category": "Music Opening",
+      "description": "Minimalist electronic pulse opens softly on Warm Pearl stage."
+    },
+    {
+      "cueId": "CUE-02",
+      "frame": 12,
+      "time": "00:00.40",
+      "scene": "S01",
+      "category": "Typography Impact",
+      "description": "Subtle low-mid lift on opening hero headline arrival."
+    },
+    {
+      "cueId": "CUE-03",
+      "frame": 130,
+      "time": "00:04.33",
+      "scene": "S01",
+      "category": "Object Stagger",
+      "description": "Soft tactile ticks as technical manual cards layer in."
+    },
+    {
+      "cueId": "CUE-04",
+      "frame": 336,
+      "time": "00:11.20",
+      "scene": "S01->S02",
+      "category": "Diagonal Transition",
+      "description": "Filtered diagonal whoosh across T-01 polarity cut + 0.8s vocal breath."
+    },
+    {
+      "cueId": "CUE-05",
+      "frame": 384,
+      "time": "00:12.80",
+      "scene": "S02",
+      "category": "Product Introduction",
+      "description": "Warm harmonic chord lift on 'Meet RevClyra' brand reveal."
+    },
+    {
+      "cueId": "CUE-06",
+      "frame": 495,
+      "time": "00:16.50",
+      "scene": "S02",
+      "category": "Workspace Establish",
+      "description": "Gentle ambient pad sustain behind category subhead."
+    },
+    {
+      "cueId": "CUE-07",
+      "frame": 660,
+      "time": "00:22.00",
+      "scene": "S02",
+      "category": "UI Focus",
+      "description": "Soft UI focus chime as Chat Composer locks centered."
+    },
+    {
+      "cueId": "CUE-08",
+      "frame": 780,
+      "time": "00:26.00",
+      "scene": "S03",
+      "category": "Mode Selection",
+      "description": "Crisp tactile click confirming Scholar mode pill."
+    },
+    {
+      "cueId": "CUE-09",
+      "frame": 836,
+      "time": "00:27.87",
+      "scene": "S03",
+      "category": "Typing",
+      "description": "Subtle deterministic keystroke cadence across Q-01 typing (f836..920)."
+    },
+    {
+      "cueId": "CUE-10",
+      "frame": 950,
+      "time": "00:31.67",
+      "scene": "S03",
+      "category": "Submit Action",
+      "description": "Crisp submit confirmation chime on #FF6238 Send click."
+    },
+    {
+      "cueId": "CUE-11",
+      "frame": 990,
+      "time": "00:33.00",
+      "scene": "S04",
+      "category": "Answer Reveal",
+      "description": "Soft digital stream texture as Scholar answer renders."
+    },
+    {
+      "cueId": "CUE-12",
+      "frame": 1090,
+      "time": "00:36.33",
+      "scene": "S04",
+      "category": "Reading Hold Silence",
+      "description": "Quiet 4.0s ambient music drop (no VO clash) during A-01 reading hold."
+    },
+    {
+      "cueId": "CUE-13",
+      "frame": 1215,
+      "time": "00:40.50",
+      "scene": "S04",
+      "category": "Citation Reveal",
+      "description": "Tactile drawer click + clean tonal chime on CITE-01/02 arrival."
+    },
+    {
+      "cueId": "CUE-14",
+      "frame": 1345,
+      "time": "00:44.83",
+      "scene": "S04",
+      "category": "Evidence Focus",
+      "description": "Soft confirmation accent on grounding verification label."
+    },
+    {
+      "cueId": "CUE-15",
+      "frame": 1440,
+      "time": "00:48.00",
+      "scene": "S05",
+      "category": "Polarity Shift",
+      "description": "Bright harmonic lift into Light Clarity mode comparison."
+    },
+    {
+      "cueId": "CUE-16",
+      "frame": 1528,
+      "time": "00:50.93",
+      "scene": "S05",
+      "category": "Mode Contrast",
+      "description": "Contrasting soft synth pluck highlighting Scholar vs Sprint split."
+    },
+    {
+      "cueId": "CUE-17",
+      "frame": 1695,
+      "time": "00:56.50",
+      "scene": "S05->S06",
+      "category": "Dock Resolve",
+      "description": "Clean resolve chime as modes unify into Deep Teal anchor."
+    },
+    {
+      "cueId": "CUE-18",
+      "frame": 1716,
+      "time": "00:57.20",
+      "scene": "S06",
+      "category": "Domain Intro",
+      "description": "Warm low-end build opening SAP BRIM domain chapter."
+    },
+    {
+      "cueId": "CUE-19",
+      "frame": 1804,
+      "time": "01:00.13",
+      "scene": "S06",
+      "category": "Module Entrances",
+      "description": "Four gentle ascending tones synchronized to SOM/CC/CI/FI-CA staggers (f1804..1822)."
+    },
+    {
+      "cueId": "CUE-20",
+      "frame": 1985,
+      "time": "01:06.17",
+      "scene": "S06->S07",
+      "category": "Architecture Shift",
+      "description": "Smooth downward sweep carrying module paths into dark pipeline."
+    },
+    {
+      "cueId": "CUE-21",
+      "frame": 2016,
+      "time": "01:07.20",
+      "scene": "S07",
+      "category": "Corpus Layer",
+      "description": "Deep crisp layer lock on Indexed Documents plane."
+    },
+    {
+      "cueId": "CUE-22",
+      "frame": 2125,
+      "time": "01:10.83",
+      "scene": "S07",
+      "category": "Architecture Transform",
+      "description": "Soft rhythmic pulse accents on Retrieval (f2125) and Grounding (f2155)."
+    },
+    {
+      "cueId": "CUE-23",
+      "frame": 2272,
+      "time": "01:15.73",
+      "scene": "S07",
+      "category": "Citation Node",
+      "description": "Subtle confirmation chime on Supporting Citation node."
+    },
+    {
+      "cueId": "CUE-24",
+      "frame": 2410,
+      "time": "01:20.33",
+      "scene": "S07",
+      "category": "Admin SSE Ping",
+      "description": "Gentle completion ping on synthetic document upload bar."
+    },
+    {
+      "cueId": "CUE-25",
+      "frame": 2514,
+      "time": "01:23.80",
+      "scene": "S08",
+      "category": "Sharing Action",
+      "description": "Crisp Share button click + ascending air lift."
+    },
+    {
+      "cueId": "CUE-26",
+      "frame": 2624,
+      "time": "01:27.47",
+      "scene": "S08",
+      "category": "Hub Dock",
+      "description": "Warm harmonic lift as shared card lands in Knowledge Hub."
+    },
+    {
+      "cueId": "CUE-27",
+      "frame": 2822,
+      "time": "01:34.07",
+      "scene": "S08",
+      "category": "Teammate Collaboration",
+      "description": "Subtle reaction/comment chime on colleague discovery."
+    },
+    {
+      "cueId": "CUE-28",
+      "frame": 2910,
+      "time": "01:37.00",
+      "scene": "S09",
+      "category": "Synthesis Swell",
+      "description": "Narration-free musical swell across triad convergence."
+    },
+    {
+      "cueId": "CUE-29",
+      "frame": 3120,
+      "time": "01:44.00",
+      "scene": "S09->S10",
+      "category": "Horizon Wipe",
+      "description": "Soft ascending whoosh on horizon-arc transition into finale."
+    },
+    {
+      "cueId": "CUE-30",
+      "frame": 3168,
+      "time": "01:45.60",
+      "scene": "S10",
+      "category": "Finale Pulse",
+      "description": "Music thins to clean sparse pulse behind closing brand statements."
+    },
+    {
+      "cueId": "CUE-31",
+      "frame": 3376,
+      "time": "01:52.53",
+      "scene": "S10",
+      "category": "Final Logo Reveal",
+      "description": "Signature crisp tonal chime as RevClyra lockup settles."
+    },
+    {
+      "cueId": "CUE-32",
+      "frame": 3450,
+      "time": "01:55.00",
+      "scene": "S10",
+      "category": "Final Audio Resolve",
+      "description": "Clean harmonic decay to silence across f3450..3599 finale hold."
+    }
+  ]
+}

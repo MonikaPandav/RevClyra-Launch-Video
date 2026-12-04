@@ -1,0 +1,1698 @@
+{
+ "title": "RevClyra master assembly validation (Phase 13)",
+ "generated": "2026-11-27",
+ "classification": "INTERNAL PREVIEW QA - not final, not release-ready",
+ "gates": {
+  "phase8": "PARTIAL_COMPLETION",
+  "gateB": "BLOCKED",
+  "gateC": "BLOCKED"
+ },
+ "video_lock": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 3600,
+  "seconds": 120.0
+ },
+ "static_timeline_checks": [
+  {
+   "check": "every master frame 0-3599 is owned by exactly one scene (no gaps, no overlaps)",
+   "pass": true
+  },
+  {
+   "check": "ten scenes in canonical order S01..S10",
+   "pass": true
+  },
+  {
+   "check": "scene ranges match the owner brief",
+   "pass": true
+  },
+  {
+   "check": "shots tile each scene exactly; local = master - sceneStart",
+   "pass": true
+  },
+  {
+   "check": "32 canonical shots (found 32)",
+   "pass": true
+  },
+  {
+   "check": "all ten scenes registered IMPLEMENTED_INTERNAL with a real scene component (no scaffold)",
+   "pass": true
+  },
+  {
+   "check": "registry no longer imports SceneScaffold",
+   "pass": true
+  },
+  {
+   "check": "six acts tile 0-3599 on scene boundaries",
+   "pass": true
+  },
+  {
+   "check": "blueprint shot ids and ranges identical to the master timeline",
+   "pass": true
+  },
+  {
+   "check": "nine transitions match the brief, join adjacent scenes and straddle their boundary",
+   "pass": true
+  }
+ ],
+ "scenes": [
+  {
+   "scene": "S01",
+   "title": "The Complexity",
+   "title_matches_brief": true,
+   "range": [
+    0,
+    359
+   ],
+   "frames": 360,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S01-SH01",
+     0,
+     119
+    ],
+    [
+     "S01-SH02",
+     120,
+     239
+    ],
+    [
+     "S01-SH03",
+     240,
+     359
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene01Complexity",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S02",
+   "title": "Introducing RevClyra",
+   "title_matches_brief": true,
+   "range": [
+    360,
+    749
+   ],
+   "frames": 390,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S02-SH01",
+     360,
+     479
+    ],
+    [
+     "S02-SH02",
+     480,
+     599
+    ],
+    [
+     "S02-SH03",
+     600,
+     749
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene02Introduction",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S03",
+   "title": "The Question",
+   "title_matches_brief": true,
+   "range": [
+    750,
+    989
+   ],
+   "frames": 240,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S03-SH01",
+     750,
+     829
+    ],
+    [
+     "S03-SH02",
+     830,
+     929
+    ],
+    [
+     "S03-SH03",
+     930,
+     989
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene03Question",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S04",
+   "title": "Intelligence in Action",
+   "title_matches_brief": true,
+   "range": [
+    990,
+    1439
+   ],
+   "frames": 450,
+   "shots": 4,
+   "shot_ranges": [
+    [
+     "S04-SH01",
+     990,
+     1089
+    ],
+    [
+     "S04-SH02",
+     1090,
+     1209
+    ],
+    [
+     "S04-SH03",
+     1210,
+     1329
+    ],
+    [
+     "S04-SH04",
+     1330,
+     1439
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene04Intelligence",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S05",
+   "title": "Scholar and Sprint",
+   "title_matches_brief": true,
+   "range": [
+    1440,
+    1709
+   ],
+   "frames": 270,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S05-SH01",
+     1440,
+     1519
+    ],
+    [
+     "S05-SH02",
+     1520,
+     1629
+    ],
+    [
+     "S05-SH03",
+     1630,
+     1709
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene05Modes",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S06",
+   "title": "SAP BRIM Knowledge Domains",
+   "title_matches_brief": true,
+   "range": [
+    1710,
+    2009
+   ],
+   "frames": 300,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S06-SH01",
+     1710,
+     1799
+    ],
+    [
+     "S06-SH02",
+     1800,
+     1919
+    ],
+    [
+     "S06-SH03",
+     1920,
+     2009
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene06BrimDomains",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S07",
+   "title": "Behind the Intelligence",
+   "title_matches_brief": true,
+   "range": [
+    2010,
+    2459
+   ],
+   "frames": 450,
+   "shots": 4,
+   "shot_ranges": [
+    [
+     "S07-SH01",
+     2010,
+     2119
+    ],
+    [
+     "S07-SH02",
+     2120,
+     2239
+    ],
+    [
+     "S07-SH03",
+     2240,
+     2349
+    ],
+    [
+     "S07-SH04",
+     2350,
+     2459
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene07Architecture",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S08",
+   "title": "Knowledge, Connected",
+   "title_matches_brief": true,
+   "range": [
+    2460,
+    2909
+   ],
+   "frames": 450,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S08-SH01",
+     2460,
+     2589
+    ],
+    [
+     "S08-SH02",
+     2590,
+     2749
+    ],
+    [
+     "S08-SH03",
+     2750,
+     2909
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene08KnowledgeHub",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S09",
+   "title": "Collective Understanding",
+   "title_matches_brief": true,
+   "range": [
+    2910,
+    3149
+   ],
+   "frames": 240,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S09-SH01",
+     2910,
+     2989
+    ],
+    [
+     "S09-SH02",
+     2990,
+     3079
+    ],
+    [
+     "S09-SH03",
+     3080,
+     3149
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene09Understanding",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S10",
+   "title": "The Clarity Moment",
+   "title_matches_brief": true,
+   "range": [
+    3150,
+    3599
+   ],
+   "frames": 450,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S10-SH01",
+     3150,
+     3299
+    ],
+    [
+     "S10-SH02",
+     3300,
+     3449
+    ],
+    [
+     "S10-SH03",
+     3450,
+     3599
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene10BrandFinale",
+   "status": "IMPLEMENTED_INTERNAL"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Act I",
+   "title": "The Complexity",
+   "range": [
+    0,
+    359
+   ],
+   "scenes": [
+    "S01"
+   ],
+   "scene_bounds_match": true
+  },
+  {
+   "act": "Act II",
+   "title": "Introducing RevClyra",
+   "range": [
+    360,
+    749
+   ],
+   "scenes": [
+    "S02"
+   ],
+   "scene_bounds_match": true
+  },
+  {
+   "act": "Act III",
+   "title": "Intelligence in Action",
+   "range": [
+    750,
+    1709
+   ],
+   "scenes": [
+    "S03",
+    "S04",
+    "S05"
+   ],
+   "scene_bounds_match": true
+  },
+  {
+   "act": "Act IV",
+   "title": "Built Around Knowledge",
+   "range": [
+    1710,
+    2459
+   ],
+   "scenes": [
+    "S06",
+    "S07"
+   ],
+   "scene_bounds_match": true
+  },
+  {
+   "act": "Act V",
+   "title": "Knowledge, Connected",
+   "range": [
+    2460,
+    3149
+   ],
+   "scenes": [
+    "S08",
+    "S09"
+   ],
+   "scene_bounds_match": true
+  },
+  {
+   "act": "Act VI",
+   "title": "The Clarity Moment",
+   "range": [
+    3150,
+    3599
+   ],
+   "scenes": [
+    "S10"
+   ],
+   "scene_bounds_match": true
+  }
+ ],
+ "shot_count": 32,
+ "transitions": [
+  {
+   "id": "T-01",
+   "from": "S01",
+   "to": "S02",
+   "range": [
+    336,
+    383
+   ],
+   "type": "diagonalWipe45",
+   "sharedAnchor": "diagonalSeam",
+   "boundary_pair": [
+    359,
+    360
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 24,
+   "incoming_scene_frames": 24,
+   "seam": [
+    359,
+    360
+   ],
+   "seam_delta": 1.402,
+   "pre_seam_delta": 1.708,
+   "post_seam_delta": 2.221,
+   "window_peak_delta": 6.814,
+   "window_peak_frame": 351,
+   "window_mean_delta": 2.096,
+   "seam_is_window_peak": false,
+   "seam_ratio_to_neighbours": 0.71,
+   "uniform_frames_in_window": [],
+   "lum_jumps_in_window": [],
+   "classification": "PASS - continuous diagonal wipe; lavender field on both sides of the seam"
+  },
+  {
+   "id": "T-02",
+   "from": "S02",
+   "to": "S03",
+   "range": [
+    720,
+    765
+   ],
+   "type": "axialPush",
+   "sharedAnchor": "obj.chatComposer",
+   "boundary_pair": [
+    749,
+    750
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 30,
+   "incoming_scene_frames": 16,
+   "seam": [
+    749,
+    750
+   ],
+   "seam_delta": 0.158,
+   "pre_seam_delta": 0.225,
+   "post_seam_delta": 0.495,
+   "window_peak_delta": 2.152,
+   "window_peak_frame": 730,
+   "window_mean_delta": 0.713,
+   "seam_is_window_peak": false,
+   "seam_ratio_to_neighbours": 0.44,
+   "uniform_frames_in_window": [],
+   "lum_jumps_in_window": [],
+   "classification": "PASS - shared composer continuity (obj.chatComposer)"
+  },
+  {
+   "id": "T-03",
+   "from": "S03",
+   "to": "S04",
+   "range": [
+    960,
+    1005
+   ],
+   "type": "cardExpand",
+   "sharedAnchor": "obj.chatComposer",
+   "boundary_pair": [
+    989,
+    990
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 30,
+   "incoming_scene_frames": 16,
+   "seam": [
+    989,
+    990
+   ],
+   "seam_delta": 0.016,
+   "pre_seam_delta": 0.01,
+   "post_seam_delta": 4.332,
+   "window_peak_delta": 7.614,
+   "window_peak_frame": 995,
+   "window_mean_delta": 3.361,
+   "seam_is_window_peak": false,
+   "seam_ratio_to_neighbours": 0.01,
+   "uniform_frames_in_window": [],
+   "lum_jumps_in_window": [],
+   "classification": "PASS - composer -> conversation card expand; motion peaks just after the seam (f995), by design"
+  },
+  {
+   "id": "T-04",
+   "from": "S04",
+   "to": "S05",
+   "range": [
+    1415,
+    1460
+   ],
+   "type": "modeToggleMorph",
+   "sharedAnchor": "obj.modeToggle",
+   "boundary_pair": [
+    1439,
+    1440
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 25,
+   "incoming_scene_frames": 21,
+   "seam": [
+    1439,
+    1440
+   ],
+   "seam_delta": 0.037,
+   "pre_seam_delta": 0.433,
+   "post_seam_delta": 0.267,
+   "window_peak_delta": 1.768,
+   "window_peak_frame": 1458,
+   "window_mean_delta": 0.628,
+   "seam_is_window_peak": false,
+   "seam_ratio_to_neighbours": 0.11,
+   "uniform_frames_in_window": [],
+   "lum_jumps_in_window": [],
+   "classification": "PASS - low-contrast handover (S04 dims, S05 toggle emerges); intentionally quiet"
+  },
+  {
+   "id": "T-05",
+   "from": "S05",
+   "to": "S06",
+   "range": [
+    1685,
+    1730
+   ],
+   "type": "cardContractAnchor",
+   "sharedAnchor": "obj.deepTealAnchor",
+   "boundary_pair": [
+    1709,
+    1710
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 25,
+   "incoming_scene_frames": 21,
+   "seam": [
+    1709,
+    1710
+   ],
+   "seam_delta": 0.003,
+   "pre_seam_delta": 0.179,
+   "post_seam_delta": 0.204,
+   "window_peak_delta": 4.283,
+   "window_peak_frame": 1705,
+   "window_mean_delta": 0.883,
+   "seam_is_window_peak": false,
+   "seam_ratio_to_neighbours": 0.02,
+   "uniform_frames_in_window": [],
+   "lum_jumps_in_window": [],
+   "classification": "PASS - ink anchor carried across; quiet, small anchor on an open frame (P2 note)"
+  },
+  {
+   "id": "T-06",
+   "from": "S06",
+   "to": "S07",
+   "range": [
+    1985,
+    2030
+   ],
+   "type": "pathConvergence",
+   "sharedAnchor": "obj.modulePaths",
+   "boundary_pair": [
+    2009,
+    2010
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 25,
+   "incoming_scene_frames": 21,
+   "seam": [
+    2009,
+    2010
+   ],
+   "seam_delta": 3.416,
+   "pre_seam_delta": 4.692,
+   "post_seam_delta": 4.05,
+   "window_peak_delta": 10.906,
+   "window_peak_frame": 2000,
+   "window_mean_delta": 6.485,
+   "seam_is_window_peak": false,
+   "seam_ratio_to_neighbours": 0.78,
+   "uniform_frames_in_window": [],
+   "lum_jumps_in_window": [
+    [
+     1996,
+     -8.13
+    ],
+    [
+     1997,
+     -9.44
+    ],
+    [
+     1998,
+     -10.15
+    ],
+    [
+     1999,
+     -10.05
+    ],
+    [
+     2000,
+     -10.79
+    ],
+    [
+     2001,
+     -9.38
+    ],
+    [
+     2002,
+     -8.87
+    ],
+    [
+     2003,
+     -8.03
+    ]
+   ],
+   "classification": "PASS - S06 held layer pixel-identical at f2009; white -> graphite polarity flip (strongest luminance ramp of the film, intended)"
+  },
+  {
+   "id": "T-07",
+   "from": "S07",
+   "to": "S08",
+   "range": [
+    2435,
+    2480
+   ],
+   "type": "upwardCardReveal",
+   "sharedAnchor": "roundedCardFrame",
+   "boundary_pair": [
+    2459,
+    2460
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 25,
+   "incoming_scene_frames": 21,
+   "seam": [
+    2459,
+    2460
+   ],
+   "seam_delta": 4.598,
+   "pre_seam_delta": 8.199,
+   "post_seam_delta": 4.19,
+   "window_peak_delta": 13.392,
+   "window_peak_frame": 2446,
+   "window_mean_delta": 6.262,
+   "seam_is_window_peak": false,
+   "seam_ratio_to_neighbours": 0.74,
+   "uniform_frames_in_window": [],
+   "lum_jumps_in_window": [
+    [
+     2446,
+     8.82
+    ],
+    [
+     2447,
+     8.1
+    ],
+    [
+     2452,
+     8.21
+    ],
+    [
+     2453,
+     8.58
+    ],
+    [
+     2454,
+     9.8
+    ],
+    [
+     2455,
+     9.94
+    ],
+    [
+     2456,
+     9.3
+    ],
+    [
+     2457,
+     8.94
+    ],
+    [
+     2458,
+     8.29
+    ],
+    [
+     2459,
+     8.14
+    ]
+   ],
+   "classification": "PASS with note - upward apricot reveal; about 6 near-empty apricot frames (f2455-2461) between S07 clearing and the S08 card (P2)"
+  },
+  {
+   "id": "T-08",
+   "from": "S08",
+   "to": "S09",
+   "range": [
+    2885,
+    2930
+   ],
+   "type": "objectDockPull",
+   "sharedAnchor": "obj.hubSharedCard",
+   "boundary_pair": [
+    2909,
+    2910
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 25,
+   "incoming_scene_frames": 21,
+   "seam": [
+    2909,
+    2910
+   ],
+   "seam_delta": 0.539,
+   "pre_seam_delta": 0.767,
+   "post_seam_delta": 0.877,
+   "window_peak_delta": 3.506,
+   "window_peak_frame": 2897,
+   "window_mean_delta": 1.833,
+   "seam_is_window_peak": false,
+   "seam_ratio_to_neighbours": 0.66,
+   "uniform_frames_in_window": [],
+   "lum_jumps_in_window": [],
+   "classification": "PASS - shared card continues unchanged (card region max 2/255 across the seam)"
+  },
+  {
+   "id": "T-09",
+   "from": "S09",
+   "to": "S10",
+   "range": [
+    3120,
+    3165
+   ],
+   "type": "horizonArcWipe",
+   "sharedAnchor": "obj.horizonArc",
+   "boundary_pair": [
+    3149,
+    3150
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 30,
+   "incoming_scene_frames": 16,
+   "seam": [
+    3149,
+    3150
+   ],
+   "seam_delta": 0.0,
+   "pre_seam_delta": 0.0,
+   "post_seam_delta": 0.0,
+   "window_peak_delta": 2.87,
+   "window_peak_frame": 3120,
+   "window_mean_delta": 0.232,
+   "seam_is_window_peak": false,
+   "seam_ratio_to_neighbours": 0.0,
+   "uniform_frames_in_window": [
+    3132,
+    3133,
+    3134,
+    3135,
+    3136,
+    3137,
+    3138,
+    3139,
+    3140,
+    3141,
+    3142,
+    3143,
+    3144,
+    3145,
+    3146,
+    3147,
+    3148,
+    3149,
+    3150,
+    3151,
+    3152,
+    3153,
+    3154,
+    3155,
+    3156,
+    3157,
+    3158,
+    3159,
+    3160,
+    3161,
+    3162,
+    3163,
+    3164,
+    3165
+   ],
+   "lum_jumps_in_window": [],
+   "classification": "PASS (seam) with pacing note - zero-difference seam; sits inside a 37-frame uniform off-white stretch f3132-3168 (P2)"
+  }
+ ],
+ "compositions": {
+  "RevClyraMainFilm": {
+   "source_png_frames": {
+    "count": 3600,
+    "first": 0,
+    "last": 3599,
+    "missing": []
+   },
+   "mp4": "_INTERNAL_PREVIEW_RevClyra_MainFilm_Assembly_v1.mp4",
+   "ffprobe": {
+    "streams": 1,
+    "codec": "h264 High",
+    "pix_fmt": "yuvj420p",
+    "size": "1920x1080",
+    "fps": "30/1",
+    "frames_counted": 3600,
+    "duration_s": 120.0,
+    "audio_stream": false
+   }
+  },
+  "RevClyraSilentExhibition": {
+   "source_png_frames": {
+    "count": 3600,
+    "first": 0,
+    "last": 3599,
+    "missing": []
+   },
+   "mp4": "_INTERNAL_PREVIEW_RevClyra_SilentExhibition_Assembly_v1.mp4",
+   "ffprobe": {
+    "streams": 1,
+    "codec": "h264 High",
+    "pix_fmt": "yuvj420p",
+    "size": "1920x1080",
+    "fps": "30/1",
+    "frames_counted": 3600,
+    "duration_s": 120.0,
+    "audio_stream": false
+   }
+  }
+ },
+ "final_hold": {
+  "range": [
+   3450,
+   3599
+  ],
+  "main_source": {
+   "frames": 150,
+   "identical_to_f3450": 150,
+   "unique_png_hashes": 1
+  },
+  "silent_source": {
+   "frames": 150,
+   "identical_to_f3450": 150,
+   "unique_png_hashes": 1
+  },
+  "main_equals_silent": true,
+  "last_changing_frame_before_hold": 3428,
+  "compressed_preview": {
+   "tool": "Remotion 4.0.547 renderMedia",
+   "codec": "h264 (libx264, High profile)",
+   "rate_control": "Remotion default CRF",
+   "pix_fmt": "yuvj420p (full range)",
+   "audio": "none (--muted; no audio stream)",
+   "hold_decoded_identical_to_first": "1/150 (both masters)",
+   "hold_max_abs": 8,
+   "hold_max_mean_consecutive_delta": 0.003
+  },
+  "encoding_tests": [
+   {
+    "settings": "-crf 18 -bf 0, keyframe at f3450",
+    "hold_identical": "1/150",
+    "max_abs": 55
+   },
+   {
+    "settings": "-crf 18 (B-frames default), keyframe at f3450",
+    "hold_identical": "1/150",
+    "max_abs": 54
+   },
+   {
+    "settings": "-crf 18 -bf 0 mbtree=0",
+    "identical_to_last": "68/150",
+    "max_abs": 56
+   },
+   {
+    "settings": "-crf 18 -tune stillimage -bf 0",
+    "hold_identical": "1/150",
+    "max_abs": 13
+   },
+   {
+    "settings": "-crf 18 -bf 0 mbtree=0 aq-mode=0",
+    "identical_to_last": "137/150",
+    "max_abs": 5
+   },
+   {
+    "settings": "-qp 18 -bf 0, keyframe at f3450",
+    "identical_to_last": "148/150 (stable from 2nd hold frame)",
+    "max_abs": 4
+   },
+   {
+    "settings": "-qp 18 -bf 0, keyframe at f3429 (start of the static settle)",
+    "hold_identical": "150/150",
+    "max_abs_vs_lossless_source": 108,
+    "note": "difference to source = normal 4:2:0 chroma subsampling at coloured edges, identical on every hold frame",
+    "size_KB_171_frames": 69
+   },
+   {
+    "settings": "Remotion --crf=1 (S10 MP4, Phase 12)",
+    "hold_identical": "34/150",
+    "max_abs": 2
+   }
+  ],
+  "encoding_conclusion": "A lossy H.264 delivery encode CAN reproduce a bit-identical decoded hold: constant QP, no B-frames, keyframe at f3429. Lossless is not required for delivery; it remains the archival recommendation."
+ },
+ "silent_captions": {
+  "genuine_caption_intervals": [
+   {
+    "start": 131,
+    "end": 229,
+    "rows": [
+     25,
+     1055
+    ],
+    "max_px": 71748,
+    "above_lane_px_gt2": 23,
+    "frames": 99,
+    "scene": "S01",
+    "within_scene": true,
+    "confined_to_caption_lane": false
+   },
+   {
+    "start": 633,
+    "end": 715,
+    "rows": [
+     994,
+     1055
+    ],
+    "max_px": 46078,
+    "above_lane_px_gt2": 0,
+    "frames": 83,
+    "scene": "S02",
+    "within_scene": true,
+    "confined_to_caption_lane": true
+   },
+   {
+    "start": 791,
+    "end": 825,
+    "rows": [
+     1011,
+     1055
+    ],
+    "max_px": 29400,
+    "above_lane_px_gt2": 0,
+    "frames": 35,
+    "scene": "S03",
+    "within_scene": true,
+    "confined_to_caption_lane": true
+   },
+   {
+    "start": 1251,
+    "end": 1317,
+    "rows": [
+     103,
+     1079
+    ],
+    "max_px": 107805,
+    "above_lane_px_gt2": 1507,
+    "frames": 67,
+    "scene": "S04",
+    "within_scene": true,
+    "confined_to_caption_lane": false
+   },
+   {
+    "start": 1561,
+    "end": 1619,
+    "rows": [
+     976,
+     1079
+    ],
+    "max_px": 106840,
+    "above_lane_px_gt2": 0,
+    "frames": 59,
+    "scene": "S05",
+    "within_scene": true,
+    "confined_to_caption_lane": true
+   },
+   {
+    "start": 1847,
+    "end": 1906,
+    "rows": [
+     976,
+     1079
+    ],
+    "max_px": 124171,
+    "above_lane_px_gt2": 0,
+    "frames": 60,
+    "scene": "S06",
+    "within_scene": true,
+    "confined_to_caption_lane": true
+   },
+   {
+    "start": 2365,
+    "end": 2453,
+    "rows": [
+     372,
+     1055
+    ],
+    "max_px": 68917,
+    "above_lane_px_gt2": 5,
+    "frames": 89,
+    "scene": "S07",
+    "within_scene": true,
+    "confined_to_caption_lane": false
+   },
+   {
+    "start": 2641,
+    "end": 2746,
+    "rows": [
+     976,
+     1079
+    ],
+    "max_px": 129096,
+    "above_lane_px_gt2": 0,
+    "frames": 106,
+    "scene": "S08",
+    "within_scene": true,
+    "confined_to_caption_lane": true
+   },
+   {
+    "start": 2961,
+    "end": 3015,
+    "rows": [
+     976,
+     1079
+    ],
+    "max_px": 102888,
+    "above_lane_px_gt2": 0,
+    "frames": 55,
+    "scene": "S09",
+    "within_scene": true,
+    "confined_to_caption_lane": true
+   }
+  ],
+  "all_within_scene": true,
+  "S10_caption": "none (silent storyboard: none needed)",
+  "render_variance_outside_lane": {
+   "frames": 170,
+   "max_abs": 110,
+   "diagnosis": "single-frame renders of Main and Silent at f1005 and f1237 are byte-identical; the differences come from multi-tab sequence rasterisation, not from mode-dependent picture content"
+  }
+ },
+ "pacing": {
+  "static_runs_ge20f": [
+   [
+    58,
+    102,
+    45
+   ],
+   [
+    518,
+    584,
+    67
+   ],
+   [
+    1094,
+    1210,
+    117
+   ],
+   [
+    1554,
+    1629,
+    76
+   ],
+   [
+    1781,
+    1804,
+    24
+   ],
+   [
+    1837,
+    1920,
+    84
+   ],
+   [
+    2060,
+    2112,
+    53
+   ],
+   [
+    2178,
+    2236,
+    59
+   ],
+   [
+    2272,
+    2346,
+    75
+   ],
+   [
+    2384,
+    2435,
+    52
+   ],
+   [
+    2536,
+    2586,
+    51
+   ],
+   [
+    2642,
+    2746,
+    105
+   ],
+   [
+    2802,
+    2885,
+    84
+   ],
+   [
+    2950,
+    2990,
+    41
+   ],
+   [
+    3016,
+    3084,
+    69
+   ],
+   [
+    3136,
+    3168,
+    33
+   ],
+   [
+    3183,
+    3210,
+    28
+   ],
+   [
+    3225,
+    3284,
+    60
+   ],
+   [
+    3428,
+    3599,
+    172
+   ]
+  ],
+  "uniform_frames": [
+   3132,
+   3168,
+   37
+  ],
+  "luminance_ramps_gt8_per_frame": [
+   [
+    1996,
+    -8.13
+   ],
+   [
+    1997,
+    -9.44
+   ],
+   [
+    1998,
+    -10.15
+   ],
+   [
+    1999,
+    -10.05
+   ],
+   [
+    2000,
+    -10.79
+   ],
+   [
+    2001,
+    -9.38
+   ],
+   [
+    2002,
+    -8.87
+   ],
+   [
+    2003,
+    -8.03
+   ],
+   [
+    2446,
+    8.82
+   ],
+   [
+    2447,
+    8.1
+   ],
+   [
+    2452,
+    8.21
+   ],
+   [
+    2453,
+    8.58
+   ],
+   [
+    2454,
+    9.8
+   ],
+   [
+    2455,
+    9.94
+   ],
+   [
+    2456,
+    9.3
+   ],
+   [
+    2457,
+    8.94
+   ],
+   [
+    2458,
+    8.29
+   ],
+   [
+    2459,
+    8.14
+   ]
+  ],
+  "top_motion_frames": [
+   [
+    2446,
+    13.39
+   ],
+   [
+    2445,
+    12.34
+   ],
+   [
+    2447,
+    12.21
+   ],
+   [
+    2454,
+    11.61
+   ],
+   [
+    2455,
+    11.53
+   ],
+   [
+    2452,
+    11.0
+   ],
+   [
+    2000,
+    10.91
+   ],
+   [
+    2030,
+    10.9
+   ],
+   [
+    2451,
+    10.87
+   ],
+   [
+    2449,
+    10.86
+   ],
+   [
+    2450,
+    10.8
+   ],
+   [
+    2453,
+    10.75
+   ]
+  ]
+ },
+ "preservation_vs_scene_references": [
+  {
+   "scene": "S01",
+   "master_frame": 60,
+   "reference": "Phase12_S07/Preservation/_INTERNAL_PREVIEW_recheck_S01v2_f060.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S01",
+   "master_frame": 295,
+   "reference": "Phase12_S07/Preservation/_INTERNAL_PREVIEW_recheck_S01v2_f295.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S02",
+   "master_frame": 432,
+   "reference": "Phase12_S07/Preservation/_INTERNAL_PREVIEW_recheck_S02_local072.png",
+   "pixel_identical": false,
+   "max_abs": 1,
+   "pixels": 285,
+   "bbox": [
+    1779,
+    1919,
+    9,
+    749
+   ]
+  },
+  {
+   "scene": "S03",
+   "master_frame": 870,
+   "reference": "Phase12_S07/Preservation/_INTERNAL_PREVIEW_recheck_S03_local120.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S04",
+   "master_frame": 1050,
+   "reference": "Phase12_S07/Preservation/_INTERNAL_PREVIEW_recheck_S04_local060.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S04",
+   "master_frame": 1270,
+   "reference": "Phase12_S07/Preservation/_INTERNAL_PREVIEW_recheck_S04_local280.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S05",
+   "master_frame": 1580,
+   "reference": "Phase12_S07/Preservation/_INTERNAL_PREVIEW_recheck_S05_local140.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S06",
+   "master_frame": 1860,
+   "reference": "Phase12_S07/Preservation/_INTERNAL_PREVIEW_recheck_S06_local150.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S06",
+   "master_frame": 2009,
+   "reference": "Phase12_S07/Preservation/_INTERNAL_PREVIEW_recheck_S06_local299.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S07",
+   "master_frame": 2010,
+   "reference": "Phase12_S07/Determinism/_INTERNAL_PREVIEW_S07_local000_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S07",
+   "master_frame": 2150,
+   "reference": "Phase12_S07/Determinism/_INTERNAL_PREVIEW_S07_local140_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S07",
+   "master_frame": 2270,
+   "reference": "Phase12_S07/Determinism/_INTERNAL_PREVIEW_S07_local260_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S07",
+   "master_frame": 2395,
+   "reference": "Phase12_S07/Determinism/_INTERNAL_PREVIEW_S07_local385_runA.png",
+   "pixel_identical": false,
+   "max_abs": 5,
+   "pixels": 15,
+   "bbox": [
+    350,
+    355,
+    372,
+    406
+   ]
+  },
+  {
+   "scene": "S07",
+   "master_frame": 2459,
+   "reference": "Phase12_S07/Determinism/_INTERNAL_PREVIEW_S07_local449_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S08",
+   "master_frame": 2460,
+   "reference": "Phase12_S08/Determinism/_INTERNAL_PREVIEW_S08_local000_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S08",
+   "master_frame": 2515,
+   "reference": "Phase12_S08/Determinism/_INTERNAL_PREVIEW_S08_local055_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S08",
+   "master_frame": 2650,
+   "reference": "Phase12_S08/Determinism/_INTERNAL_PREVIEW_S08_local190_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S08",
+   "master_frame": 2820,
+   "reference": "Phase12_S08/Determinism/_INTERNAL_PREVIEW_S08_local360_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S08",
+   "master_frame": 2909,
+   "reference": "Phase12_S08/Determinism/_INTERNAL_PREVIEW_S08_local449_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S09",
+   "master_frame": 2910,
+   "reference": "Phase12_S09/Determinism/_INTERNAL_PREVIEW_S09_local000_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S09",
+   "master_frame": 2970,
+   "reference": "Phase12_S09/Determinism/_INTERNAL_PREVIEW_S09_local060_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S09",
+   "master_frame": 3035,
+   "reference": "Phase12_S09/Determinism/_INTERNAL_PREVIEW_S09_local125_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S09",
+   "master_frame": 3115,
+   "reference": "Phase12_S09/Determinism/_INTERNAL_PREVIEW_S09_local205_runA.png",
+   "pixel_identical": false,
+   "max_abs": 12,
+   "pixels": 298,
+   "bbox": [
+    1780,
+    1919,
+    186,
+    252
+   ]
+  },
+  {
+   "scene": "S09",
+   "master_frame": 3149,
+   "reference": "Phase12_S09/Determinism/_INTERNAL_PREVIEW_S09_local239_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S10",
+   "master_frame": 3150,
+   "reference": "Phase12_S10/Determinism/_INTERNAL_PREVIEW_S10_local000_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S10",
+   "master_frame": 3240,
+   "reference": "Phase12_S10/Determinism/_INTERNAL_PREVIEW_S10_local090_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S10",
+   "master_frame": 3390,
+   "reference": "Phase12_S10/Determinism/_INTERNAL_PREVIEW_S10_local240_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S10",
+   "master_frame": 3450,
+   "reference": "Phase12_S10/Determinism/_INTERNAL_PREVIEW_S10_local300_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  },
+  {
+   "scene": "S10",
+   "master_frame": 3599,
+   "reference": "Phase12_S10/Determinism/_INTERNAL_PREVIEW_S10_local449_runA.png",
+   "pixel_identical": true,
+   "max_abs": 0,
+   "pixels": 0,
+   "bbox": null
+  }
+ ],
+ "determinism": {
+  "pairs": 7,
+  "byte_identical": 7,
+  "frames": {
+   "RevClyraMainFilm": [
+    0,
+    900,
+    1800,
+    2700,
+    3599
+   ],
+   "RevClyraSilentExhibition": [
+    1000,
+    3000
+   ]
+  },
+  "all_match_sequence": true
+ },
+ "prior_exports": {
+  "pre_S08_baseline": "431/431 unchanged",
+  "Phase12_S08": "93 unchanged",
+  "Phase12_S09": "90 unchanged",
+  "Phase12_S10": "100 unchanged"
+ },
+ "source_changes_in_phase13": "none",
+ "app_repositories": "untouched (0 working files newer than 2026-11-24 in either checkout)",
+ "playback": "NOT performed in a video player; all perceptual findings come from lossless frame analysis and rendered stills"
+}

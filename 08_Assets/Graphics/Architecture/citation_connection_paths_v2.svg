@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180">
+  <!-- v2.0.0 Signature Multicolor override (2026-11-25). Geometry unchanged from v1. Legible on env.productNeutral (S04) and env.graphiteCinematic (S07). -->
+  <path d="M 20 90 L 220 90 Q 280 90 310 45 L 580 45" fill="none" stroke="#6DB7F0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 20 90 L 220 90 Q 280 90 310 135 L 580 135" fill="none" stroke="#A8CB42" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="20" cy="90" r="7" fill="#A18AE8"/>
+  <circle cx="580" cy="45" r="7" fill="#6DB7F0"/>
+  <circle cx="580" cy="135" r="7" fill="#A8CB42"/>
+</svg>

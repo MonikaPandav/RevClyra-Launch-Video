@@ -1,0 +1,16 @@
+{
+ "classification": "INTERNAL PREVIEW QA",
+ "source": "S10 lossless PNG frames f3429-3599 (settled + final hold); every source frame f3429-3599 is bit-identical",
+ "assembly_preview_encode": {"tool": "Remotion 4.0.547 renderMedia", "codec": "h264 (libx264, High profile)", "rate_control": "Remotion default CRF", "pix_fmt": "yuvj420p (full range)", "audio": "none (--muted; no audio stream)", "hold_decoded_identical_to_first": "1/150 (both masters)", "hold_max_abs": 8, "hold_max_mean_consecutive_delta": 0.003},
+ "tests": [
+  {"settings": "-crf 18 -bf 0, keyframe at f3450", "hold_identical": "1/150", "max_abs": 55},
+  {"settings": "-crf 18 (B-frames default), keyframe at f3450", "hold_identical": "1/150", "max_abs": 54},
+  {"settings": "-crf 18 -bf 0 mbtree=0", "identical_to_last": "68/150", "max_abs": 56},
+  {"settings": "-crf 18 -tune stillimage -bf 0", "hold_identical": "1/150", "max_abs": 13},
+  {"settings": "-crf 18 -bf 0 mbtree=0 aq-mode=0", "identical_to_last": "137/150", "max_abs": 5},
+  {"settings": "-qp 18 -bf 0, keyframe at f3450", "identical_to_last": "148/150 (stable from 2nd hold frame)", "max_abs": 4},
+  {"settings": "-qp 18 -bf 0, keyframe at f3429 (start of the static settle)", "hold_identical": "150/150", "max_abs_vs_lossless_source": 108, "note": "difference to source = normal 4:2:0 chroma subsampling at coloured edges, identical on every hold frame", "size_KB_171_frames": 69},
+  {"settings": "Remotion --crf=1 (S10 MP4, Phase 12)", "hold_identical": "34/150", "max_abs": 2}
+ ],
+ "conclusion": "A lossy H.264 delivery encode CAN reproduce a bit-identical decoded hold: constant QP, no B-frames, keyframe at f3429. Lossless is not required for delivery; it remains the archival recommendation."
+}

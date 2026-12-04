@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!-- v2.0.0 Signature Multicolor override (2026-11-25). T-01 wipe into lavender S02; controlled S10 accent. -->
+  <polygon points="1080,0 1920,0 1920,1080 680,1080" fill="#C9B8FA"/>
+  <line x1="1080" y1="0" x2="680" y2="1080" stroke="#A18AE8" stroke-width="4"/>
+</svg>

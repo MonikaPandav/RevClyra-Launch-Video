@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="studio" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#144649"/>
+      <stop offset="60%" stop-color="#092426"/>
+      <stop offset="100%" stop-color="#041617"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#studio)"/>
+</svg>

@@ -1,0 +1,119 @@
+{
+  "metadata": {
+    "product": "RevClyra",
+    "tagline": "Revenue intelligence, made clear.",
+    "category": "Specialized AI knowledge assistant for SAP BRIM",
+    "creativeDirection": "From Complexity to Clarity",
+    "version": "2.1.0-phase6-signature-multicolor-override", "colorTokensRef": "02_Brand_Identity/REVCLYRA_SIGNATURE_MULTICOLOR_TOKENS.json",
+    "approvalStatus": "PROPOSED_PENDING_OWNER_APPROVAL",
+    "resolution": { "width": 1920, "height": 1080 },
+    "fps": 30,
+    "durationSeconds": 120.0,
+    "totalFrames": 3600,
+    "masterFrameRange": { "start": 0, "end": 3599, "inclusive": true },
+    "narrationScriptRef": "06_Storyboard/REVCLYRA_SCRIPT_REFINEMENT_V2_PROPOSED.md",
+    "note": "Planning specification only. Do NOT integrate into Remotion before Phase 10 handover approval."
+  },
+  "acts": [
+    { "actId": "Act I",   "title": "The Complexity",          "masterStart": 0,    "masterEnd": 359,  "durationFrames": 360, "durationSec": 12.0, "scenes": ["S01"] },
+    { "actId": "Act II",  "title": "Introducing RevClyra",    "masterStart": 360,  "masterEnd": 749,  "durationFrames": 390, "durationSec": 13.0, "scenes": ["S02"] },
+    { "actId": "Act III", "title": "Intelligence in Action",  "masterStart": 750,  "masterEnd": 1709, "durationFrames": 960, "durationSec": 32.0, "scenes": ["S03", "S04", "S05"] },
+    { "actId": "Act IV",  "title": "Built Around Knowledge",  "masterStart": 1710, "masterEnd": 2459, "durationFrames": 750, "durationSec": 25.0, "scenes": ["S06", "S07"] },
+    { "actId": "Act V",   "title": "Knowledge, Connected",    "masterStart": 2460, "masterEnd": 3149, "durationFrames": 690, "durationSec": 23.0, "scenes": ["S08", "S09"] },
+    { "actId": "Act VI",  "title": "The Clarity Moment",      "masterStart": 3150, "masterEnd": 3599, "durationFrames": 450, "durationSec": 15.0, "scenes": ["S10"] }
+  ],
+  "scenes": [
+    {
+      "sceneId": "S01", "title": "The Complexity", "actId": "Act I", "environment": "Off-White Clarity (env.offWhiteClarity)",
+      "masterStart": 0, "masterEnd": 359, "localStart": 0, "localEnd": 359, "durationFrames": 360, "durationSec": 12.0,
+      "shots": [
+        { "shotId": "S01-SH01", "beatRef": "B-01", "masterStart": 0,   "masterEnd": 119, "localStart": 0,   "localEnd": 119, "durationFrames": 120, "narrationRefs": ["V2-VO-01"], "onScreenCopy": "Complex billing. Fragmented knowledge.", "placeholders": [] },
+        { "shotId": "S01-SH02", "beatRef": "B-02", "masterStart": 120, "masterEnd": 239, "localStart": 120, "localEnd": 239, "durationFrames": 120, "narrationRefs": ["V2-VO-02"], "onScreenCopy": "Scattered SAP BRIM docs.", "placeholders": [] },
+        { "shotId": "S01-SH03", "beatRef": "B-03", "masterStart": 240, "masterEnd": 359, "localStart": 240, "localEnd": 359, "durationFrames": 120, "narrationRefs": ["V2-VO-03"], "onScreenCopy": "Teams need specialist clarity.", "placeholders": [] }
+      ]
+    },
+    {
+      "sceneId": "S02", "title": "Introducing RevClyra", "actId": "Act II", "environment": "Lavender Cinematic Reveal (env.lavenderReveal)",
+      "masterStart": 360, "masterEnd": 749, "localStart": 0, "localEnd": 389, "durationFrames": 390, "durationSec": 13.0,
+      "shots": [
+        { "shotId": "S02-SH01", "beatRef": "B-04", "masterStart": 360, "masterEnd": 479, "localStart": 0,   "localEnd": 119, "durationFrames": 120, "narrationRefs": ["V2-VO-04"], "onScreenCopy": "Meet RevClyra", "placeholders": ["LOGO_VECTOR_MASTER"] },
+        { "shotId": "S02-SH02", "beatRef": "B-04", "masterStart": 480, "masterEnd": 599, "localStart": 120, "localEnd": 239, "durationFrames": 120, "narrationRefs": ["V2-VO-05"], "onScreenCopy": "SAP BRIM AI Knowledge Assistant", "placeholders": ["UI_WORKSPACE_SILHOUETTE"] },
+        { "shotId": "S02-SH03", "beatRef": "B-05", "masterStart": 600, "masterEnd": 749, "localStart": 240, "localEnd": 389, "durationFrames": 150, "narrationRefs": ["V2-VO-06"], "onScreenCopy": "One focused conversation.", "placeholders": ["UI_COMPOSER_CAPTURE"] }
+      ]
+    },
+    {
+      "sceneId": "S03", "title": "The Question", "actId": "Act III", "environment": "Soft Lavender Question Stage (env.lavenderSoft)",
+      "masterStart": 750, "masterEnd": 989, "localStart": 0, "localEnd": 239, "durationFrames": 240, "durationSec": 8.0,
+      "shots": [
+        { "shotId": "S03-SH01", "beatRef": "B-06", "masterStart": 750, "masterEnd": 829, "localStart": 0,   "localEnd": 79,  "durationFrames": 80,  "narrationRefs": ["V2-VO-07"], "onScreenCopy": "Scholar • Knowledge-Grounded AI", "placeholders": ["UI_COMPOSER_CAPTURE"] },
+        { "shotId": "S03-SH02", "beatRef": "B-06", "masterStart": 830, "masterEnd": 929, "localStart": 80,  "localEnd": 179, "durationFrames": 100, "narrationRefs": ["V2-VO-07"], "onScreenCopy": "[DEMO PLACEHOLDER: Q-01]", "placeholders": ["DEMO_Q01_APPROVED"] },
+        { "shotId": "S03-SH03", "beatRef": "B-06", "masterStart": 930, "masterEnd": 989, "localStart": 180, "localEnd": 239, "durationFrames": 60,  "narrationRefs": [],          "onScreenCopy": "Ask across SAP BRIM.", "placeholders": ["UI_SUBMIT_CAPTURE"] }
+      ]
+    },
+    {
+      "sceneId": "S04", "title": "Intelligence in Action", "actId": "Act III", "environment": "White Product Surface (env.productNeutral)",
+      "masterStart": 990, "masterEnd": 1439, "localStart": 0, "localEnd": 449, "durationFrames": 450, "durationSec": 15.0,
+      "shots": [
+        { "shotId": "S04-SH01", "beatRef": "B-07", "masterStart": 990,  "masterEnd": 1089, "localStart": 0,   "localEnd": 99,  "durationFrames": 100, "narrationRefs": ["V2-VO-08"], "onScreenCopy": "Streamed from indexed docs.", "placeholders": ["DEMO_A01_STREAM"] },
+        { "shotId": "S04-SH02", "beatRef": "B-07", "masterStart": 1090, "masterEnd": 1209, "localStart": 100, "localEnd": 219, "durationFrames": 120, "narrationRefs": [],          "onScreenCopy": "[DEMO PLACEHOLDER: A-01]", "placeholders": ["DEMO_A01_EXCERPT"] },
+        { "shotId": "S04-SH03", "beatRef": "B-08", "masterStart": 1210, "masterEnd": 1329, "localStart": 220, "localEnd": 339, "durationFrames": 120, "narrationRefs": ["V2-VO-08"], "onScreenCopy": "[DEMO PLACEHOLDER: CITE-01/02]", "placeholders": ["DEMO_CITE_CARDS"] },
+        { "shotId": "S04-SH04", "beatRef": "B-08", "masterStart": 1330, "masterEnd": 1439, "localStart": 340, "localEnd": 449, "durationFrames": 110, "narrationRefs": [],          "onScreenCopy": "Grounding check aids verification", "placeholders": ["DEMO_CITE_CARDS"] }
+      ]
+    },
+    {
+      "sceneId": "S05", "title": "Scholar and Sprint", "actId": "Act III", "environment": "Off-White Clarity + Scholar/Sprint Cards (env.offWhiteClarity)",
+      "masterStart": 1440, "masterEnd": 1709, "localStart": 0, "localEnd": 269, "durationFrames": 270, "durationSec": 9.0,
+      "shots": [
+        { "shotId": "S05-SH01", "beatRef": "B-09", "masterStart": 1440, "masterEnd": 1519, "localStart": 0,   "localEnd": 79,  "durationFrames": 80,  "narrationRefs": ["V2-VO-09"], "onScreenCopy": "Scholar | Sprint", "placeholders": ["UI_MODE_TOGGLE"] },
+        { "shotId": "S05-SH02", "beatRef": "B-09", "masterStart": 1520, "masterEnd": 1629, "localStart": 80,  "localEnd": 189, "durationFrames": 110, "narrationRefs": ["V2-VO-09"], "onScreenCopy": "Scholar • Knowledge-Grounded AI | Sprint • Direct AI Exploration", "placeholders": ["SPRINT_OWNER_APPROVAL"] },
+        { "shotId": "S05-SH03", "beatRef": "B-09", "masterStart": 1630, "masterEnd": 1709, "localStart": 190, "localEnd": 269, "durationFrames": 80,  "narrationRefs": ["V2-VO-10"], "onScreenCopy": "Different approaches. One conversational experience.", "placeholders": [] }
+      ]
+    },
+    {
+      "sceneId": "S06", "title": "SAP BRIM Knowledge Domains", "actId": "Act IV", "environment": "Off-White Clarity + BRIM Domain Colors (env.offWhiteClarity)",
+      "masterStart": 1710, "masterEnd": 2009, "localStart": 0, "localEnd": 299, "durationFrames": 300, "durationSec": 10.0,
+      "shots": [
+        { "shotId": "S06-SH01", "beatRef": "B-10", "masterStart": 1710, "masterEnd": 1799, "localStart": 0,   "localEnd": 89,  "durationFrames": 90,  "narrationRefs": ["V2-VO-11"], "onScreenCopy": "Built for SAP BRIM.", "placeholders": [] },
+        { "shotId": "S06-SH02", "beatRef": "B-10", "masterStart": 1800, "masterEnd": 1919, "localStart": 90,  "localEnd": 209, "durationFrames": 120, "narrationRefs": ["V2-VO-11"], "onScreenCopy": "SOM (Lavender) • CC (Lime) • CI (Apricot) • FI-CA (Sky Blue)", "placeholders": ["MODULE_COLOR_APPROVAL"] },
+        { "shotId": "S06-SH03", "beatRef": "B-10", "masterStart": 1920, "masterEnd": 2009, "localStart": 210, "localEnd": 299, "durationFrames": 90,  "narrationRefs": ["V2-VO-12"], "onScreenCopy": "Focused conversational workspace.", "placeholders": [] }
+      ]
+    },
+    {
+      "sceneId": "S07", "title": "Behind the Intelligence", "actId": "Act IV", "environment": "Graphite Cinematic (env.graphiteCinematic)",
+      "masterStart": 2010, "masterEnd": 2459, "localStart": 0, "localEnd": 449, "durationFrames": 450, "durationSec": 15.0,
+      "shots": [
+        { "shotId": "S07-SH01", "beatRef": "B-11", "masterStart": 2010, "masterEnd": 2119, "localStart": 0,   "localEnd": 109, "durationFrames": 110, "narrationRefs": ["V2-VO-13"], "onScreenCopy": "Indexed Knowledge Documents", "placeholders": ["CLEARED_CORPUS_NAMES"] },
+        { "shotId": "S07-SH02", "beatRef": "B-11", "masterStart": 2120, "masterEnd": 2239, "localStart": 110, "localEnd": 229, "durationFrames": 120, "narrationRefs": ["V2-VO-13"], "onScreenCopy": "Hybrid Retrieval -> Answer Grounding Checks", "placeholders": [] },
+        { "shotId": "S07-SH03", "beatRef": "B-11", "masterStart": 2240, "masterEnd": 2349, "localStart": 230, "localEnd": 339, "durationFrames": 110, "narrationRefs": [],          "onScreenCopy": "Supporting Citation Evidence", "placeholders": [] },
+        { "shotId": "S07-SH04", "beatRef": "B-12", "masterStart": 2350, "masterEnd": 2459, "localStart": 340, "localEnd": 449, "durationFrames": 110, "narrationRefs": ["V2-VO-14"], "onScreenCopy": "Structured BRIM Folders • Preliminary Keyword Topic Evidence", "placeholders": ["DEMO_ADMIN01_CAPTURE"] }
+      ]
+    },
+    {
+      "sceneId": "S08", "title": "Knowledge, Connected", "actId": "Act V", "environment": "Warm Apricot Collaboration (env.apricotCollab)",
+      "masterStart": 2460, "masterEnd": 2909, "localStart": 0, "localEnd": 449, "durationFrames": 450, "durationSec": 15.0,
+      "shots": [
+        { "shotId": "S08-SH01", "beatRef": "B-13", "masterStart": 2460, "masterEnd": 2589, "localStart": 0,   "localEnd": 129, "durationFrames": 130, "narrationRefs": ["V2-VO-15", "V2-VO-16"], "onScreenCopy": "Separate Team Action: Share to Organisation Hub", "placeholders": ["DEMO_SHARE_MODAL"] },
+        { "shotId": "S08-SH02", "beatRef": "B-14", "masterStart": 2590, "masterEnd": 2749, "localStart": 130, "localEnd": 289, "durationFrames": 160, "narrationRefs": ["V2-VO-16"], "onScreenCopy": "Organisation Knowledge Hub", "placeholders": ["DEMO_HUB01_CAPTURE"] },
+        { "shotId": "S08-SH03", "beatRef": "B-14", "masterStart": 2750, "masterEnd": 2909, "localStart": 290, "localEnd": 449, "durationFrames": 160, "narrationRefs": ["V2-VO-17"], "onScreenCopy": "Search • Review • Collaborate", "placeholders": ["DEMO_HUB_TWO_USER"] }
+      ]
+    },
+    {
+      "sceneId": "S09", "title": "Collective Understanding", "actId": "Act V", "environment": "Signature Spectrum Convergence (env.spectrumConvergence)",
+      "masterStart": 2910, "masterEnd": 3149, "localStart": 0, "localEnd": 239, "durationFrames": 240, "durationSec": 8.0,
+      "shots": [
+        { "shotId": "S09-SH01", "beatRef": "B-15", "masterStart": 2910, "masterEnd": 2989, "localStart": 0,   "localEnd": 79,  "durationFrames": 80,  "narrationRefs": [],          "onScreenCopy": "Question -> Evidence -> Team Hub", "placeholders": [] },
+        { "shotId": "S09-SH02", "beatRef": "B-15", "masterStart": 2990, "masterEnd": 3079, "localStart": 80,  "localEnd": 169, "durationFrames": 90,  "narrationRefs": ["V2-VO-18"], "onScreenCopy": "From individual questions to collective understanding.", "placeholders": [] },
+        { "shotId": "S09-SH03", "beatRef": "B-15", "masterStart": 3080, "masterEnd": 3149, "localStart": 170, "localEnd": 239, "durationFrames": 70,  "narrationRefs": [],          "onScreenCopy": "", "placeholders": [] }
+      ]
+    },
+    {
+      "sceneId": "S10", "title": "The Clarity Moment", "actId": "Act VI", "environment": "Off-White Clarity Brand Finale (env.offWhiteClarity)",
+      "masterStart": 3150, "masterEnd": 3599, "localStart": 0, "localEnd": 449, "durationFrames": 450, "durationSec": 15.0,
+      "shots": [
+        { "shotId": "S10-SH01", "beatRef": "B-16", "masterStart": 3150, "masterEnd": 3299, "localStart": 0,   "localEnd": 149, "durationFrames": 150, "narrationRefs": ["V2-VO-19", "V2-VO-20"], "onScreenCopy": "Complex knowledge. A clearer perspective.", "placeholders": [] },
+        { "shotId": "S10-SH02", "beatRef": "B-17", "masterStart": 3300, "masterEnd": 3449, "localStart": 150, "localEnd": 299, "durationFrames": 150, "narrationRefs": ["V2-VO-21", "V2-VO-22"], "onScreenCopy": "RevClyra — Revenue intelligence, made clear.", "placeholders": ["LOGO_VECTOR_MASTER"] },
+        { "shotId": "S10-SH03", "beatRef": "B-18", "masterStart": 3450, "masterEnd": 3599, "localStart": 300, "localEnd": 449, "durationFrames": 150, "narrationRefs": [], "onScreenCopy": "RevClyra — Revenue intelligence, made clear.", "placeholders": ["LOGO_VECTOR_MASTER"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <polygon points="1080,0 1920,0 1920,1080 680,1080" fill="#092426"/>
+  <line x1="1080" y1="0" x2="680" y2="1080" stroke="#9AC8B2" stroke-width="4"/>
+</svg>

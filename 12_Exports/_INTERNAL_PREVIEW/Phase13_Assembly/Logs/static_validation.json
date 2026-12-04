@@ -1,0 +1,665 @@
+{
+ "generated": "2026-11-27",
+ "classification": "INTERNAL PREVIEW QA - not a release artifact",
+ "video": {
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 3600,
+  "seconds": 120.0
+ },
+ "static_checks": [
+  {
+   "check": "every master frame 0-3599 is owned by exactly one scene (no gaps, no overlaps)",
+   "pass": true
+  },
+  {
+   "check": "ten scenes in canonical order S01..S10",
+   "pass": true
+  },
+  {
+   "check": "scene ranges match the owner brief",
+   "pass": true
+  },
+  {
+   "check": "shots tile each scene exactly; local = master - sceneStart",
+   "pass": true
+  },
+  {
+   "check": "32 canonical shots (found 32)",
+   "pass": true
+  },
+  {
+   "check": "all ten scenes registered IMPLEMENTED_INTERNAL with a real scene component (no scaffold)",
+   "pass": true
+  },
+  {
+   "check": "registry no longer imports SceneScaffold",
+   "pass": true
+  },
+  {
+   "check": "six acts tile 0-3599 on scene boundaries",
+   "pass": true
+  },
+  {
+   "check": "blueprint shot ids and ranges identical to the master timeline",
+   "pass": true
+  },
+  {
+   "check": "nine transitions match the brief, join adjacent scenes and straddle their boundary",
+   "pass": true
+  }
+ ],
+ "scenes": [
+  {
+   "scene": "S01",
+   "title": "The Complexity",
+   "title_matches_brief": true,
+   "range": [
+    0,
+    359
+   ],
+   "frames": 360,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S01-SH01",
+     0,
+     119
+    ],
+    [
+     "S01-SH02",
+     120,
+     239
+    ],
+    [
+     "S01-SH03",
+     240,
+     359
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene01Complexity",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S02",
+   "title": "Introducing RevClyra",
+   "title_matches_brief": true,
+   "range": [
+    360,
+    749
+   ],
+   "frames": 390,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S02-SH01",
+     360,
+     479
+    ],
+    [
+     "S02-SH02",
+     480,
+     599
+    ],
+    [
+     "S02-SH03",
+     600,
+     749
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene02Introduction",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S03",
+   "title": "The Question",
+   "title_matches_brief": true,
+   "range": [
+    750,
+    989
+   ],
+   "frames": 240,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S03-SH01",
+     750,
+     829
+    ],
+    [
+     "S03-SH02",
+     830,
+     929
+    ],
+    [
+     "S03-SH03",
+     930,
+     989
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene03Question",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S04",
+   "title": "Intelligence in Action",
+   "title_matches_brief": true,
+   "range": [
+    990,
+    1439
+   ],
+   "frames": 450,
+   "shots": 4,
+   "shot_ranges": [
+    [
+     "S04-SH01",
+     990,
+     1089
+    ],
+    [
+     "S04-SH02",
+     1090,
+     1209
+    ],
+    [
+     "S04-SH03",
+     1210,
+     1329
+    ],
+    [
+     "S04-SH04",
+     1330,
+     1439
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene04Intelligence",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S05",
+   "title": "Scholar and Sprint",
+   "title_matches_brief": true,
+   "range": [
+    1440,
+    1709
+   ],
+   "frames": 270,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S05-SH01",
+     1440,
+     1519
+    ],
+    [
+     "S05-SH02",
+     1520,
+     1629
+    ],
+    [
+     "S05-SH03",
+     1630,
+     1709
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene05Modes",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S06",
+   "title": "SAP BRIM Knowledge Domains",
+   "title_matches_brief": true,
+   "range": [
+    1710,
+    2009
+   ],
+   "frames": 300,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S06-SH01",
+     1710,
+     1799
+    ],
+    [
+     "S06-SH02",
+     1800,
+     1919
+    ],
+    [
+     "S06-SH03",
+     1920,
+     2009
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene06BrimDomains",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S07",
+   "title": "Behind the Intelligence",
+   "title_matches_brief": true,
+   "range": [
+    2010,
+    2459
+   ],
+   "frames": 450,
+   "shots": 4,
+   "shot_ranges": [
+    [
+     "S07-SH01",
+     2010,
+     2119
+    ],
+    [
+     "S07-SH02",
+     2120,
+     2239
+    ],
+    [
+     "S07-SH03",
+     2240,
+     2349
+    ],
+    [
+     "S07-SH04",
+     2350,
+     2459
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene07Architecture",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S08",
+   "title": "Knowledge, Connected",
+   "title_matches_brief": true,
+   "range": [
+    2460,
+    2909
+   ],
+   "frames": 450,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S08-SH01",
+     2460,
+     2589
+    ],
+    [
+     "S08-SH02",
+     2590,
+     2749
+    ],
+    [
+     "S08-SH03",
+     2750,
+     2909
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene08KnowledgeHub",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S09",
+   "title": "Collective Understanding",
+   "title_matches_brief": true,
+   "range": [
+    2910,
+    3149
+   ],
+   "frames": 240,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S09-SH01",
+     2910,
+     2989
+    ],
+    [
+     "S09-SH02",
+     2990,
+     3079
+    ],
+    [
+     "S09-SH03",
+     3080,
+     3149
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene09Understanding",
+   "status": "IMPLEMENTED_INTERNAL"
+  },
+  {
+   "scene": "S10",
+   "title": "The Clarity Moment",
+   "title_matches_brief": true,
+   "range": [
+    3150,
+    3599
+   ],
+   "frames": 450,
+   "shots": 3,
+   "shot_ranges": [
+    [
+     "S10-SH01",
+     3150,
+     3299
+    ],
+    [
+     "S10-SH02",
+     3300,
+     3449
+    ],
+    [
+     "S10-SH03",
+     3450,
+     3599
+    ]
+   ],
+   "expected_range_ok": true,
+   "shots_contiguous": true,
+   "global_local_mapping_ok": true,
+   "component": "Scene10BrandFinale",
+   "status": "IMPLEMENTED_INTERNAL"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Act I",
+   "title": "The Complexity",
+   "range": [
+    0,
+    359
+   ],
+   "scenes": [
+    "S01"
+   ],
+   "scene_bounds_match": true
+  },
+  {
+   "act": "Act II",
+   "title": "Introducing RevClyra",
+   "range": [
+    360,
+    749
+   ],
+   "scenes": [
+    "S02"
+   ],
+   "scene_bounds_match": true
+  },
+  {
+   "act": "Act III",
+   "title": "Intelligence in Action",
+   "range": [
+    750,
+    1709
+   ],
+   "scenes": [
+    "S03",
+    "S04",
+    "S05"
+   ],
+   "scene_bounds_match": true
+  },
+  {
+   "act": "Act IV",
+   "title": "Built Around Knowledge",
+   "range": [
+    1710,
+    2459
+   ],
+   "scenes": [
+    "S06",
+    "S07"
+   ],
+   "scene_bounds_match": true
+  },
+  {
+   "act": "Act V",
+   "title": "Knowledge, Connected",
+   "range": [
+    2460,
+    3149
+   ],
+   "scenes": [
+    "S08",
+    "S09"
+   ],
+   "scene_bounds_match": true
+  },
+  {
+   "act": "Act VI",
+   "title": "The Clarity Moment",
+   "range": [
+    3150,
+    3599
+   ],
+   "scenes": [
+    "S10"
+   ],
+   "scene_bounds_match": true
+  }
+ ],
+ "transitions": [
+  {
+   "id": "T-01",
+   "from": "S01",
+   "to": "S02",
+   "range": [
+    336,
+    383
+   ],
+   "type": "diagonalWipe45",
+   "sharedAnchor": "diagonalSeam",
+   "boundary_pair": [
+    359,
+    360
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 24,
+   "incoming_scene_frames": 24
+  },
+  {
+   "id": "T-02",
+   "from": "S02",
+   "to": "S03",
+   "range": [
+    720,
+    765
+   ],
+   "type": "axialPush",
+   "sharedAnchor": "obj.chatComposer",
+   "boundary_pair": [
+    749,
+    750
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 30,
+   "incoming_scene_frames": 16
+  },
+  {
+   "id": "T-03",
+   "from": "S03",
+   "to": "S04",
+   "range": [
+    960,
+    1005
+   ],
+   "type": "cardExpand",
+   "sharedAnchor": "obj.chatComposer",
+   "boundary_pair": [
+    989,
+    990
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 30,
+   "incoming_scene_frames": 16
+  },
+  {
+   "id": "T-04",
+   "from": "S04",
+   "to": "S05",
+   "range": [
+    1415,
+    1460
+   ],
+   "type": "modeToggleMorph",
+   "sharedAnchor": "obj.modeToggle",
+   "boundary_pair": [
+    1439,
+    1440
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 25,
+   "incoming_scene_frames": 21
+  },
+  {
+   "id": "T-05",
+   "from": "S05",
+   "to": "S06",
+   "range": [
+    1685,
+    1730
+   ],
+   "type": "cardContractAnchor",
+   "sharedAnchor": "obj.deepTealAnchor",
+   "boundary_pair": [
+    1709,
+    1710
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 25,
+   "incoming_scene_frames": 21
+  },
+  {
+   "id": "T-06",
+   "from": "S06",
+   "to": "S07",
+   "range": [
+    1985,
+    2030
+   ],
+   "type": "pathConvergence",
+   "sharedAnchor": "obj.modulePaths",
+   "boundary_pair": [
+    2009,
+    2010
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 25,
+   "incoming_scene_frames": 21
+  },
+  {
+   "id": "T-07",
+   "from": "S07",
+   "to": "S08",
+   "range": [
+    2435,
+    2480
+   ],
+   "type": "upwardCardReveal",
+   "sharedAnchor": "roundedCardFrame",
+   "boundary_pair": [
+    2459,
+    2460
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 25,
+   "incoming_scene_frames": 21
+  },
+  {
+   "id": "T-08",
+   "from": "S08",
+   "to": "S09",
+   "range": [
+    2885,
+    2930
+   ],
+   "type": "objectDockPull",
+   "sharedAnchor": "obj.hubSharedCard",
+   "boundary_pair": [
+    2909,
+    2910
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 25,
+   "incoming_scene_frames": 21
+  },
+  {
+   "id": "T-09",
+   "from": "S09",
+   "to": "S10",
+   "range": [
+    3120,
+    3165
+   ],
+   "type": "horizonArcWipe",
+   "sharedAnchor": "obj.horizonArc",
+   "boundary_pair": [
+    3149,
+    3150
+   ],
+   "matches_brief": true,
+   "adjacent_scenes": true,
+   "straddles_boundary": true,
+   "dur_ok": true,
+   "outgoing_scene_frames": 30,
+   "incoming_scene_frames": 16
+  }
+ ],
+ "shot_count": 32
+}

@@ -1,0 +1,209 @@
+diff -ru 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/components/CursorLayer.tsx 11_Remotion/src/components/CursorLayer.tsx
+--- 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/components/CursorLayer.tsx	2026-11-27 21:29:50.533188200 +0530
++++ 11_Remotion/src/components/CursorLayer.tsx	2026-11-27 22:41:03.670600100 +0530
+@@ -2,13 +2,16 @@
+ import { CORE, UI } from '../data/theme';
+ import { Layer } from './SceneContainer';
+ 
+-/** 28x32 px high-contrast cursor (ink fill, white border) with an optional lavender click pulse. */
+-export const CursorLayer: React.FC<{ x: number; y: number; pressScale?: number; ringRadius?: number; ringOpacity?: number }> = ({ x, y, pressScale = 1, ringRadius = 0, ringOpacity = 0 }) => (
++/**
++ * 28x32 px high-contrast cursor (ink fill, white border) with an optional lavender click pulse.
++ * `opacity` (Phase 14, RC-P1-04) fades the pointer itself; at the default 1 no style is emitted, so existing uses render identically.
++ */
++export const CursorLayer: React.FC<{ x: number; y: number; pressScale?: number; ringRadius?: number; ringOpacity?: number; opacity?: number }> = ({ x, y, pressScale = 1, ringRadius = 0, ringOpacity = 0, opacity = 1 }) => (
+   <Layer id="L09_Cursor">
+     {ringOpacity > 0 ? (
+       <div style={{ position: 'absolute', left: x - ringRadius, top: y - ringRadius, width: ringRadius * 2, height: ringRadius * 2, borderRadius: '50%', border: `3px solid ${UI.cursorClickPulse}`, opacity: ringOpacity }} />
+     ) : null}
+-    <svg width={28} height={32} viewBox="0 0 28 32" style={{ position: 'absolute', left: x, top: y, transform: `scale(${pressScale})`, transformOrigin: '0 0', overflow: 'visible' }}>
++    <svg width={28} height={32} viewBox="0 0 28 32" style={{ position: 'absolute', left: x, top: y, transform: `scale(${pressScale})`, transformOrigin: '0 0', overflow: 'visible', ...(opacity < 1 ? { opacity } : null) }}>
+       <path d="M2 2 L2 26 L8.5 20 L13 30 L17.5 28 L13 18.5 L22 18.5 Z" fill={UI.cursor} stroke={CORE.pureWhite} strokeWidth={2.5} strokeLinejoin="round" />
+     </svg>
+   </Layer>
+diff -ru 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene02Introduction.tsx 11_Remotion/src/scenes/Scene02Introduction.tsx
+--- 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene02Introduction.tsx	2026-11-27 21:29:50.482951500 +0530
++++ 11_Remotion/src/scenes/Scene02Introduction.tsx	2026-11-27 22:41:03.672748100 +0530
+@@ -110,9 +110,13 @@
+ const win = (f: number, w: Win, ease: EaseName = 'ease.entrance') => progress(f, w[0], w[1], ease);
+ const polygon = (pts: Array<[number, number]>) => `polygon(${pts.map(([x, y]) => `${x}px ${y}px`).join(', ')})`;
+ 
++// Phase 14 RC-P1-01..03: px clip padding. em padding resolved against the wrapper's inherited 16 px and clipped
++// descenders of 60-150 px display type; the negative margins keep layout identical.
++const MASK_PAD_TOP = 12;
++const MASK_PAD_BOTTOM = 40;
+ /** Masked line/word: rises from behind its own baseline and exits upward. */
+ const Masked: React.FC<{ inT: number; outT?: number; children: React.ReactNode; style?: React.CSSProperties }> = ({ inT, outT = 0, children, style }) => (
+-  <div style={{ overflow: 'hidden', paddingTop: '0.08em', paddingBottom: '0.24em', marginTop: '-0.08em', marginBottom: '-0.24em', ...style }}>
++  <div style={{ overflow: 'hidden', paddingTop: MASK_PAD_TOP, paddingBottom: MASK_PAD_BOTTOM, marginTop: -MASK_PAD_TOP, marginBottom: -MASK_PAD_BOTTOM, ...style }}>
+     <div style={{ transform: `translateY(${(1 - inT) * 100 - outT * 100}%)`, opacity: Math.min(inT, 1 - outT) }}>{children}</div>
+   </div>
+ );
+diff -ru 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene03Question.tsx 11_Remotion/src/scenes/Scene03Question.tsx
+--- 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene03Question.tsx	2026-11-27 21:29:50.492957600 +0530
++++ 11_Remotion/src/scenes/Scene03Question.tsx	2026-11-27 22:41:03.676242400 +0530
+@@ -135,8 +135,12 @@
+ const MODE_PX = 76;
+ const ASK_PX = 88;
+ const win = (f: number, w: Win, e: EaseName = 'ease.entrance') => progress(f, w[0], w[1], e);
++// Phase 14 RC-P1-01..03: px clip padding. em padding resolved against the wrapper's inherited 16 px and clipped
++// descenders of 60-150 px display type; the negative margins keep layout identical.
++const MASK_PAD_TOP = 12;
++const MASK_PAD_BOTTOM = 40;
+ const Masked: React.FC<{ inT: number; outT?: number; children: React.ReactNode }> = ({ inT, outT = 0, children }) => (
+-  <div style={{ overflow: 'hidden', paddingTop: '0.08em', paddingBottom: '0.24em', marginTop: '-0.08em', marginBottom: '-0.24em' }}>
++  <div style={{ overflow: 'hidden', paddingTop: MASK_PAD_TOP, paddingBottom: MASK_PAD_BOTTOM, marginTop: -MASK_PAD_TOP, marginBottom: -MASK_PAD_BOTTOM }}>
+     <div style={{ transform: `translateY(${(1 - inT) * 100 - outT * 100}%)`, opacity: Math.min(inT, 1 - outT) }}>{children}</div>
+   </div>
+ );
+diff -ru 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene04Intelligence.tsx 11_Remotion/src/scenes/Scene04Intelligence.tsx
+--- 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene04Intelligence.tsx	2026-11-27 21:29:50.499457500 +0530
++++ 11_Remotion/src/scenes/Scene04Intelligence.tsx	2026-11-27 22:41:03.676242400 +0530
+@@ -178,8 +178,12 @@
+ // ---------- Helpers ----------
+ const win = (f: number, w: Win, e: EaseName = 'ease.entrance') => progress(f, w[0], w[1], e);
+ const lerpBox = (a: { x: number; y: number; w: number; h: number }, b: { x: number; y: number; w: number; h: number }, t: number) => ({ x: mix(a.x, b.x, t), y: mix(a.y, b.y, t), w: mix(a.w, b.w, t), h: mix(a.h, b.h, t) });
++// Phase 14 RC-P1-01..03: px clip padding. em padding resolved against the wrapper's inherited 16 px and clipped
++// descenders of 60-150 px display type; the negative margins keep layout identical.
++const MASK_PAD_TOP = 12;
++const MASK_PAD_BOTTOM = 40;
+ const Masked: React.FC<{ inT: number; outT?: number; children: React.ReactNode }> = ({ inT, outT = 0, children }) => (
+-  <div style={{ overflow: 'hidden', paddingTop: '0.08em', paddingBottom: '0.24em', marginTop: '-0.08em', marginBottom: '-0.24em' }}>
++  <div style={{ overflow: 'hidden', paddingTop: MASK_PAD_TOP, paddingBottom: MASK_PAD_BOTTOM, marginTop: -MASK_PAD_TOP, marginBottom: -MASK_PAD_BOTTOM }}>
+     <div style={{ transform: `translateY(${(1 - inT) * 100 - outT * 100}%)`, opacity: Math.min(inT, 1 - outT) }}>{children}</div>
+   </div>
+ );
+diff -ru 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene05Modes.tsx 11_Remotion/src/scenes/Scene05Modes.tsx
+--- 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene05Modes.tsx	2026-11-27 21:29:50.492957600 +0530
++++ 11_Remotion/src/scenes/Scene05Modes.tsx	2026-11-27 22:41:03.681320600 +0530
+@@ -153,8 +153,12 @@
+ const win = (f: number, w: Win, e: EaseName = 'ease.entrance') => progress(f, w[0], w[1], e);
+ type Box = { x: number; y: number; w: number; h: number };
+ const lerpBox = (a: Box, b: Box, t: number): Box => ({ x: mix(a.x, b.x, t), y: mix(a.y, b.y, t), w: mix(a.w, b.w, t), h: mix(a.h, b.h, t) });
++// Phase 14 RC-P1-01..03: px clip padding. em padding resolved against the wrapper's inherited 16 px and clipped
++// descenders of 60-150 px display type; the negative margins keep layout identical.
++const MASK_PAD_TOP = 12;
++const MASK_PAD_BOTTOM = 40;
+ const Masked: React.FC<{ inT: number; outT?: number; children: React.ReactNode }> = ({ inT, outT = 0, children }) => (
+-  <div style={{ overflow: 'hidden', paddingTop: '0.08em', paddingBottom: '0.24em', marginTop: '-0.08em', marginBottom: '-0.24em' }}>
++  <div style={{ overflow: 'hidden', paddingTop: MASK_PAD_TOP, paddingBottom: MASK_PAD_BOTTOM, marginTop: -MASK_PAD_TOP, marginBottom: -MASK_PAD_BOTTOM }}>
+     <div style={{ transform: `translateY(${(1 - inT) * 100 - outT * 100}%)`, opacity: Math.min(inT, 1 - outT) }}>{children}</div>
+   </div>
+ );
+diff -ru 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene06BrimDomains.tsx 11_Remotion/src/scenes/Scene06BrimDomains.tsx
+--- 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene06BrimDomains.tsx	2026-11-27 21:29:50.482951500 +0530
++++ 11_Remotion/src/scenes/Scene06BrimDomains.tsx	2026-11-27 22:41:03.682348900 +0530
+@@ -115,8 +115,12 @@
+ 
+ // ---------- Helpers ----------
+ const win = (f: number, w: Win, e: EaseName = 'ease.entrance') => progress(f, w[0], w[1], e);
++// Phase 14 RC-P1-01..03: px clip padding. em padding resolved against the wrapper's inherited 16 px and clipped
++// descenders of 60-150 px display type; the negative margins keep layout identical.
++const MASK_PAD_TOP = 12;
++const MASK_PAD_BOTTOM = 40;
+ const Masked: React.FC<{ inT: number; outT?: number; children: React.ReactNode }> = ({ inT, outT = 0, children }) => (
+-  <div style={{ overflow: 'hidden', paddingTop: '0.08em', paddingBottom: '0.24em', marginTop: '-0.08em', marginBottom: '-0.24em' }}>
++  <div style={{ overflow: 'hidden', paddingTop: MASK_PAD_TOP, paddingBottom: MASK_PAD_BOTTOM, marginTop: -MASK_PAD_TOP, marginBottom: -MASK_PAD_BOTTOM }}>
+     <div style={{ transform: `translateY(${(1 - inT) * 100 - outT * 100}%)`, opacity: Math.min(inT, 1 - outT) }}>{children}</div>
+   </div>
+ );
+diff -ru 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene07Architecture.tsx 11_Remotion/src/scenes/Scene07Architecture.tsx
+--- 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene07Architecture.tsx	2026-11-27 21:29:50.492957600 +0530
++++ 11_Remotion/src/scenes/Scene07Architecture.tsx	2026-11-27 22:41:03.682348900 +0530
+@@ -177,8 +177,12 @@
+ 
+ // ---------- Helpers ----------
+ const win = (f: number, w: Win, e: EaseName = 'ease.entrance') => progress(f, w[0], w[1], e);
++// Phase 14 RC-P1-01..03: px clip padding. em padding resolved against the wrapper's inherited 16 px and clipped
++// descenders of 60-150 px display type; the negative margins keep layout identical.
++const MASK_PAD_TOP = 12;
++const MASK_PAD_BOTTOM = 40;
+ const Masked: React.FC<{ inT: number; outT?: number; children: React.ReactNode }> = ({ inT, outT = 0, children }) => (
+-  <div style={{ overflow: 'hidden', paddingTop: '0.08em', paddingBottom: '0.24em', marginTop: '-0.08em', marginBottom: '-0.24em' }}>
++  <div style={{ overflow: 'hidden', paddingTop: MASK_PAD_TOP, paddingBottom: MASK_PAD_BOTTOM, marginTop: -MASK_PAD_TOP, marginBottom: -MASK_PAD_BOTTOM }}>
+     <div style={{ transform: `translateY(${(1 - inT) * 100 - outT * 100}%)`, opacity: Math.min(inT, 1 - outT) }}>{children}</div>
+   </div>
+ );
+@@ -380,7 +384,7 @@
+                 <div style={{ position: 'absolute', inset: 0, borderRadius: PLANE_R, background: DARK.raisedSurface, border: `2.5px solid ${SCALES.sky['300']}` }} />
+                 {/* empty, disclosed source slots (CITE-01 / CITE-02 unresolved) */}
+                 {[DEMO_EVIDENCE.cite01, DEMO_EVIDENCE.cite02].map((slot, i) => (
+-                  <div key={slot.id} style={{ position: 'absolute', left: 22, top: CITE_SLOT_Y[i] - (PLANE_CY - CH / 2) - 30, width: CW - 44, height: 60, borderRadius: 14, border: `2px dashed ${DARK.border}`, background: DARK.secondarySurface, display: 'flex', alignItems: 'center', paddingLeft: 16, boxSizing: 'border-box' }} data-evidence={slot.id}>
++                  <div key={slot.id} style={{ position: 'absolute', left: 22, top: CITE_SLOT_Y[i] - (PLANE_CY - CH / 2) - 30, width: CW - 44, height: 60, borderRadius: 14, border: `2px dashed ${DARK.border}`, background: DARK.secondarySurface, display: 'flex', alignItems: 'center', justifyContent: 'center', boxSizing: 'border-box' }} data-evidence={slot.id}>{/* Phase 14 RC-P3-01: centred (equal inner margins) instead of 16 px left / ~12 px right */}
+                     <Text role="technicalBadge" env={ENV} surface={DARK.secondarySurface} tone="secondary" style={{ fontSize: 19, letterSpacing: '0.01em', whiteSpace: 'nowrap' }}>{`${slot.id} · ${slot.note}`}</Text>
+                   </div>
+                 ))}
+diff -ru 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene08KnowledgeHub.tsx 11_Remotion/src/scenes/Scene08KnowledgeHub.tsx
+--- 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene08KnowledgeHub.tsx	2026-11-27 21:29:50.499457500 +0530
++++ 11_Remotion/src/scenes/Scene08KnowledgeHub.tsx	2026-11-27 22:41:03.682348900 +0530
+@@ -95,7 +95,7 @@
+   cursorIn: [CURSOR_OBJ.kf[0][0] - 4, CURSOR_OBJ.kf[0][0]],
+   glide: [CURSOR_OBJ.kf[0][0], CURSOR_OBJ.kf[1][0]],
+   click: [CLICK, RELEASE + 2],
+-  cursorOut: [RELEASE + 8, RELEASE + 14],
++  cursorOut: [RELEASE + 2, RELEASE + 10], // Phase 14 RC-P1-04: the pointer now fades (was a one-frame pop at f2536) and is gone by f2532
+   modal: [RELEASE, RELEASE + 12], // conceptual share dialog opens after the click
+   h1In: [SH1.masterStart + 6, SH1.masterStart + 24],
+   h1Out: [SH1.masterEnd - 3, SH1.masterEnd + 5],
+@@ -120,6 +120,8 @@
+   settle8: [T08.masterRange[0], SH3.masterEnd], // the shared card + camera settle to S09 entry geometry
+ } as const;
+ if (SH1.masterEnd - W.modal[1] < 54) throw new Error('S08-SH01 hold shorter than 54 f');
++// Phase 14 RC-P1-04: the measured static read runs from the last moving element to the headline exit.
++if (W.h1Out[0] - Math.max(W.cursorOut[1], W.modal[1] - 2) < 54) throw new Error('S08-SH01 static share-dialog read shorter than 54 f');
+ if (W.h2Out[0] - Math.max(W.pull2[1], SHELL_OBJ.kf[1][0], W.sub2[1]) < 75) throw new Error('S08-SH02 Hub scan shorter than 75 f');
+ if (W.out8[0] - Math.max(W.push3[1], W.members[1] + 2 * 4, W.sub3[1]) < 75) throw new Error('S08-SH03 hold shorter than 75 f');
+ 
+@@ -403,7 +405,7 @@
+         </Layer>
+       ) : null}
+ 
+-      {cursorOp > 0 ? <CursorLayer x={cur.x} y={cur.y} pressScale={clk.scale} ringRadius={clk.ringRadius} ringOpacity={clk.ringOpacity * cursorOp} /> : null}
++      {cursorOp > 0 ? <CursorLayer x={cur.x} y={cur.y} pressScale={clk.scale} ringRadius={clk.ringRadius} ringOpacity={clk.ringOpacity * cursorOp} opacity={cursorOp} /> : null}
+       {captionOpacity > 0 ? <ExhibitionCaption env={ENV} text={SILENT_CAPTION} opacity={captionOpacity} separated /> : null}
+     </AbsoluteFill>
+   );
+diff -ru 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene09Understanding.tsx 11_Remotion/src/scenes/Scene09Understanding.tsx
+--- 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene09Understanding.tsx	2026-11-27 21:29:50.498447600 +0530
++++ 11_Remotion/src/scenes/Scene09Understanding.tsx	2026-11-27 22:41:03.682348900 +0530
+@@ -127,13 +127,16 @@
+   strands: [SH2.masterStart + 10, TITLE_OBJ.kf[1][0] - 2], // after the fan has mostly formed
+   arc2: [SH2.masterStart + 2, TITLE_OBJ.kf[1][0]],
+   silentIn: [SH1.masterStart + 50, SH1.masterStart + 58], // local 50 (Phase 9 recommendation)
+-  silentOut: [TITLE_OBJ.kf[1][0] - 8, TITLE_OBJ.kf[1][0]], // hands over to the headline as it lands
++  // Phase 14 RC-P1-05: the strip is fully gone on the frame the headline starts to reveal (f2996), so the identical
++  // sentence is never on screen twice (was 3008 -> 3016, overlapping the reveal by ~10 f). Silent master only.
++  silentOut: [TITLE_OBJ.kf[0][0] - 8, TITLE_OBJ.kf[0][0]],
+   arcDraw: [ARC_OBJ.kf[0][0], ARC_OBJ.kf[0][0] + 28], // prim.horizonArc
+   lift: [SH3.masterStart + 16, T09.masterRange[0] + 2], // triad + headline lift away as the arc passes
+   cam3: [SH3.masterStart + 15, SH3.masterEnd],
+ } as const;
+ if (SH1.masterEnd - W.cam1[1] < 36) throw new Error('S09-SH01 static hold shorter than 36 f');
+ if (SH2.masterEnd - W.conv[1] < 60) throw new Error('S09-SH02 headline read shorter than 60 f');
++if (W.silentOut[1] > TITLE_OBJ.kf[0][0]) throw new Error('S09 silent caption overlaps the headline reveal');
+ if (W.lift[0] - SH3.masterStart < 15) throw new Error('S09-SH03 hold shorter than 15 f');
+ 
+ const win = (f: number, w: Win, e: EaseName = 'ease.entrance') => progress(f, w[0], w[1], e);
+diff -ru 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene10BrandFinale.tsx 11_Remotion/src/scenes/Scene10BrandFinale.tsx
+--- 13_Quality_Assurance/Phase14_Baseline/source_pre_polish/src/scenes/Scene10BrandFinale.tsx	2026-11-27 21:29:50.482951500 +0530
++++ 11_Remotion/src/scenes/Scene10BrandFinale.tsx	2026-11-27 22:41:03.689660000 +0530
+@@ -65,13 +65,18 @@
+ // ---------- Choreography windows (master frames) ----------
+ type Win = readonly [number, number];
+ const W = {
+-  hair: [LINE2.kf[0][0] + 2, LINE2.kf[1][0]], // spectrum hairline draws with line 2, static by the paired read
++  // Phase 14 RC-P2-01: the spectrum hairline (the horizon arc's continuation) now draws outward from the centre from
++  // f3152 over 30 f (prim.pathReveal spec 20-30 f; the previous 18 f was below it), settled before line 1 lands
++  // (f3188), so the S09->S10 clearing keeps a quiet horizon instead of ~1.2 s of uniform off-white. Zero length at
++  // f3150, so the T-09 seam stays pixel-identical. Was [3212, 3230].
++  hair: [SH1.masterStart + 2, SH1.masterStart + 32],
+   bend: [SH2.masterStart, MONO.kf[1][0] - 8], // hairline descends and bends into the horizon arc
+   tracking: [WORD.kf[0][0], WORD.kf[1][0]],
+   lockScale: [MONO.kf[0][0], TAG.kf[1][0]], // controlled 0.97 -> 1 settle of the whole lockup
+ } as const;
+ const SETTLED = TAG.kf[1][0]; // 3428: last keyframe of any S10 animation
+ if (SETTLED >= HOLD.start) throw new Error('S10 animation must settle before the final hold');
++if (W.hair[1] > LINE2.kf[0][0]) throw new Error('S10 hairline must be static before line 2 reveals');
+ if (LINE1.kf[2][0] - LINE2.kf[1][0] < 54) throw new Error('S10-SH01 paired read shorter than 54 f');
+ const win = (f: number, w: Win, e: EaseName = 'ease.entrance') => progress(f, w[0], w[1], e);
+ 

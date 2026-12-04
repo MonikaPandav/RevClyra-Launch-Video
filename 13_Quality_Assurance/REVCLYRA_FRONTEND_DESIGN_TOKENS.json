@@ -1,0 +1,192 @@
+{
+  "metadata": {
+    "auditId": "REVCLYRA-FE-TOKENS-2026-11-28",
+    "repositoryPath": "D:\\Clyptus\\BRIM_Deployment-",
+    "gitBranch": "main",
+    "gitCommit": "6a6c48b",
+    "mergeDescription": "Merge pull request #6 from SAP-BRIM/feature/new-updates",
+    "auditScope": "Read-only extraction from D:\\Clyptus\\BRIM_Deployment-\\frontend",
+    "runtimeStatus": {
+      "frontendDevServer": "RUNNING (http://localhost:5173, Vite PID 26504)",
+      "backendApi": "OFFLINE (port 8000 not listening; /api/health returns HTTP 502 Bad Gateway)"
+    }
+  },
+  "colors": {
+    "brandOrangeRamp": {
+      "50": { "hex": "#FFF4EB", "cssVar": "--orange-soft", "source": "tailwind.config.js:4, index.css:11", "purpose": "Soft peach highlight, active filter pill bg, user bubble tint base" },
+      "100": { "hex": "#FFE6D1", "source": "tailwind.config.js:5", "purpose": "Subtle warm peach surface / hover highlight" },
+      "200": { "hex": "#FFC9A1", "source": "tailwind.config.js:6, index.css:19,957", "purpose": "Selection highlight, inline code border, workflow boundary node border" },
+      "300": { "hex": "#FFA766", "source": "tailwind.config.js:7, index.css:422", "purpose": "Selected appearance option border, input focus border" },
+      "400": { "hex": "#FF8A38", "source": "tailwind.config.js:8, index.css:37, admin-shell.css:214", "purpose": "Primary button hover bg, dark-mode orange text/accents" },
+      "500": { "hex": "#FF6600", "cssVar": "--orange", "source": "tailwind.config.js:9, index.css:11", "purpose": "Primary brand orange, primary buttons, active focus rings, active nav icons" },
+      "600": { "hex": "#D95700", "cssVar": "--orange-dark", "source": "tailwind.config.js:10, index.css:11", "purpose": "Avatar gradient end, hover link dark orange" },
+      "700": { "hex": "#B34700", "cssVar": "--orange-text", "source": "tailwind.config.js:11, index.css:11", "purpose": "Small orange text on white/light surfaces (>= 4.5:1 WCAG AA)" },
+      "800": { "hex": "#8C3800", "source": "tailwind.config.js:12, index.css:19", "purpose": "Selection foreground text" },
+      "900": { "hex": "#662900", "source": "tailwind.config.js:13", "purpose": "Deep orange text" },
+      "950": { "hex": "#3D1900", "source": "tailwind.config.js:14", "purpose": "Darkest orange ink" }
+    },
+    "globalLightTokens": {
+      "appBackground": { "hex": "#F8FAFC", "cssVar": "--paper", "source": "index.css:9,307", "purpose": "App shell backdrop behind workspace and portal" },
+      "mainContentBgChat": { "hex": "#FFFFFF", "source": "ChatPage.tsx:579,583, ChatMessage.tsx:222", "purpose": "Pure white chat conversation scroll container and assistant row bg" },
+      "mainContentBgAdmin": { "hex": "#FFFFFF", "cssVar": "--paper (in .adm-shell)", "source": "admin-shell.css:19", "purpose": "Flat white main workspace in Super Admin and Org Console" },
+      "sidebarBg": { "hex": "#F9F9F9", "cssVar": "--adm-sidebar-bg", "source": "index.css:308, admin-shell.css:12", "purpose": "Light grey sidebar for ChatGPT-style workspace and Super Admin" },
+      "sidebarBorder": { "hex": "#E5E5E5", "cssVar": "--adm-sidebar-line", "source": "index.css:308, admin-shell.css:13", "purpose": "1px sidebar right divider and bottom section separator" },
+      "sidebarHoverBg": { "hex": "#ECECEC", "cssVar": "--adm-sidebar-hover", "source": "index.css:353,377, admin-shell.css:14", "purpose": "Sidebar navigation / chat row hover state" },
+      "sidebarActiveBg": { "hex": "#E2E8F0", "cssVar": "--adm-sidebar-active", "source": "index.css:355, admin-shell.css:15", "purpose": "Selected conversation row or active nav item background" },
+      "headerBgChat": { "value": "rgba(255, 255, 255, 0.7)", "source": "index.css:665", "purpose": "Translucent sticky chat topbar with backdrop-filter: blur(10px)" },
+      "headerBgAdmin": { "hex": "#FFFFFF", "cssVar": "--paper", "source": "admin-shell.css:101", "purpose": "55px sticky Super Admin header" },
+      "surface": { "hex": "#FFFFFF", "cssVar": "--surface", "source": "index.css:9, admin-shell.css:19", "purpose": "Cards, tables, modals, composer box, dropdown menus" },
+      "raisedSurface": { "hex": "#F1F5F9", "cssVar": "--raised", "source": "index.css:9", "purpose": "Raised neutral chips/table headers (general); #F8FAFC inside .adm-shell" },
+      "adminRaisedSurface": { "hex": "#F8FAFC", "cssVar": "--raised (in .adm-shell)", "source": "admin-shell.css:19", "purpose": "Admin table headers, tracks, hover rows, stat backgrounds" },
+      "primaryText": { "hex": "#0F172A", "cssVar": "--ink / --on-orange", "source": "index.css:10,11,35", "purpose": "Headlines, strong labels, and charcoal text on #FF6600 orange buttons (6.1:1 AA)" },
+      "secondaryText": { "hex": "#334155", "cssVar": "--text", "source": "index.css:10", "purpose": "Primary body copy, menu items, table cells" },
+      "sidebarText": { "hex": "#1E293B", "cssVar": "--adm-sidebar-text", "source": "index.css:357, admin-shell.css:16", "purpose": "Sidebar chat links and navigation items" },
+      "mutedText": { "hex": "#64748B", "cssVar": "--muted / --adm-sidebar-muted", "source": "index.css:10,342, admin-shell.css:17", "purpose": "Descriptions, group headers, secondary metadata" },
+      "faintTextAndIcons": { "hex": "#94A3B8", "cssVar": "--faint / --adm-sidebar-icon", "source": "index.css:10,361, admin-shell.css:18", "purpose": "Placeholders, inactive sidebar icons, chevrons" },
+      "activeNavIcon": { "hex": "#FF6600", "cssVar": "--orange", "source": "index.css:363, admin-shell.css:60", "purpose": "Active/hovered chat or admin nav icon" },
+      "border": { "hex": "#E2E8F0", "cssVar": "--line", "source": "index.css:10", "purpose": "Standard hairline borders" },
+      "adminLine": { "hex": "#E6EBF3", "cssVar": "--line (in .adm-shell)", "source": "admin-shell.css:19, index.css:394", "purpose": "Admin header/card hairline border" },
+      "adminLineStrong": { "hex": "#D6DDE8", "cssVar": "--line-strong", "source": "admin-shell.css:19", "purpose": "Admin secondary button borders and chips" },
+      "inputBorder": { "hex": "#CBD5E1", "tailwind": "border-slate-300", "source": "index.css:270, ChatInput.tsx:549, organisation.css:38", "purpose": "Default composer/form input border" },
+      "inputFocusGlow": { "value": "0 0 0 3px rgba(255, 102, 0, 0.18)", "source": "index.css:272, organisation.css:36", "purpose": "Focus ring with --orange (#FF6600) border" },
+      "userMessageRowBg": { "hex": "#FBFBF9", "borderHex": "#E8E8E3", "source": "ChatMessage.tsx:222", "purpose": "Subtle warm ivory full-width user prompt row" },
+      "userMessageBubbleBg": { "value": "rgba(255, 244, 235, 0.8)", "tailwind": "bg-orange-50/80 border-orange-200/70", "source": "ChatMessage.tsx:352", "purpose": "Soft peach user prompt bubble" },
+      "userAvatarBg": { "hex": "#F0F0EC", "borderHex": "#DCDCD6", "source": "ChatMessage.tsx:227", "purpose": "User avatar container" },
+      "assistantMessageRowBorder": { "hex": "#ECECE8", "source": "ChatMessage.tsx:222", "purpose": "Assistant row bottom divider" },
+      "assistantAvatarBg": { "value": "linear-gradient(to top right, #EA580C, #F97316, #FB923C)", "tailwind": "bg-gradient-to-tr from-orange-600 via-orange-500 to-orange-400", "source": "ChatMessage.tsx:231", "purpose": "Assistant icon badge container" },
+      "sidebarAvatarBg": { "value": "linear-gradient(135deg, #FF6600, #D95700)", "source": "index.css:383", "purpose": "Bottom sidebar profile avatar circle" }
+    },
+    "semanticStatusColors": {
+      "success": { "dot": "#059669", "badgeText": "#047857", "badgeBg": "rgba(16, 185, 129, 0.1)", "badgeBorder": "rgba(16, 185, 129, 0.35)", "source": "admin-shell.css:263, organisation.css:23" },
+      "warning": { "dot": "#D97706", "badgeText": "#B45309", "badgeBg": "rgba(245, 158, 11, 0.1)", "badgeBorder": "rgba(245, 158, 11, 0.4)", "source": "admin-shell.css:264, organisation.css:24" },
+      "error": { "dot": "#E11D48", "badgeText": "#BE123C", "badgeBg": "rgba(244, 63, 94, 0.08)", "badgeBorder": "rgba(244, 63, 94, 0.35)", "alertBg": "#FFF2EF", "alertBorder": "#F4C7BD", "alertText": "#A84637", "source": "admin-shell.css:266, organisation.css:25,30" },
+      "violet": { "dot": "#7C3AED", "badgeText": "#6D28D9", "badgeBg": "rgba(124, 58, 237, 0.08)", "badgeBorder": "rgba(124, 58, 237, 0.3)", "source": "admin-shell.css:249,265" }
+    },
+    "modeColors": {
+      "scholarDefault": {
+        "note": "RAG Pipeline is the default active backend path (ChatMode='scholar'); ModeToggle renders inactive pill state unless Direct LLM ('sprint'/'High') is toggled ON.",
+        "unselectedToggleBorder": "#E2E8F0",
+        "unselectedToggleBg": "#FFFFFF",
+        "unselectedToggleText": "#475569",
+        "scholarWelcomeCardAccent": "hover:border-orange-500/40",
+        "source": "ModeToggle.tsx:29, WelcomeScreen.tsx:54"
+      },
+      "highDirectLlmSprint": {
+        "uiLabel": "High",
+        "internalModeId": "sprint",
+        "selectedBorder": "#FF6600",
+        "selectedBg": "#FFF4EB (Tailwind bg-orange-50)",
+        "selectedText": "#B34700 / #C2410C (Tailwind text-orange-700)",
+        "zapIconColor": "#10B981 (Tailwind text-emerald-500)",
+        "sourceTypeBadgeBg": "rgba(249, 115, 22, 0.15)",
+        "source": "ModeToggle.tsx:28-36, SourceTypeBadge.tsx:48-51"
+      }
+    },
+    "citationAndGroundingColors": {
+      "grounding80Plus": { "classes": "bg-emerald-500/20 text-emerald-700 border-emerald-400/50", "source": "GroundingScoreBadge.tsx:26" },
+      "grounding65To79": { "classes": "bg-orange-500/15 text-orange-700 border-orange-500/35", "source": "GroundingScoreBadge.tsx:31" },
+      "grounding50To64": { "classes": "bg-amber-500/15 text-amber-700 border-amber-500/35", "source": "GroundingScoreBadge.tsx:36" },
+      "groundingBelow50": { "classes": "bg-red-50 text-red-700 border-red-200", "source": "GroundingScoreBadge.tsx:41" },
+      "sourcesButtonWithCitations": { "classes": "bg-orange-50/90 text-orange-950 border-orange-200", "source": "ChatMessage.tsx:543" },
+      "kbBadge": { "classes": "bg-orange-200/70 text-orange-800", "source": "ChatMessage.tsx:551" },
+      "webSourceBadge": { "classes": "bg-cyan-200/70 text-cyan-800", "source": "ChatMessage.tsx:556, CitationModal.tsx:293" },
+      "tokenMeterBadge": { "classes": "bg-emerald-50 text-emerald-800 border-emerald-200", "source": "TokenMeterBadge.tsx:17" }
+    },
+    "documentAndBrimColors": {
+      "docCompleted": { "classes": "bg-emerald-50 text-emerald-700 border-emerald-200", "source": "DocumentManagementPage.tsx:484" },
+      "docProcessing": { "classes": "bg-blue-50 text-blue-700 border-blue-200", "source": "DocumentManagementPage.tsx:492" },
+      "docPending": { "classes": "bg-amber-50 text-amber-700 border-amber-200", "source": "DocumentManagementPage.tsx:500" },
+      "docFailed": { "classes": "bg-rose-50 text-rose-700 border-rose-200", "source": "DocumentManagementPage.tsx:508" },
+      "brimFolderIcon": { "bg": "#FFF4EB (--orange-soft)", "fg": "#B34700 (--orange-text)", "source": "admin-shell.css:391" },
+      "brimCoverageMatching": { "hex": "#059669", "badge": "org-badge-active", "source": "admin-shell.css:401, brimFormat.ts:47" },
+      "brimCoverageRequiresVerification": { "hex": "#D97706", "badge": "org-badge-warn", "source": "admin-shell.css:402, brimFormat.ts:48" },
+      "brimCoverageLimited": { "hex": "#FBBF24", "badge": "org-badge-warn", "source": "admin-shell.css:403, brimFormat.ts:49" },
+      "brimCoverageNone": { "badge": "org-badge-danger", "source": "brimFormat.ts:50" },
+      "brimNote": "All 8 BRIM folders share unified orange-soft/orange-text icon chrome in the app (no separate per-module color coding in AdminBrimPage.tsx)."
+    },
+    "knowledgeHubColors": {
+      "workspaceHeaderGradient": "radial-gradient(60% 120% at 100% 0%, rgba(255,102,0,.12), transparent 60%), #FFFFFF",
+      "orgLogoSquare": { "bg": "#FF6600 (--orange)", "fg": "#0F172A (--on-orange)", "source": "organisation.css:247" },
+      "activeTopicNav": { "bg": "#FFF4EB (--orange-soft)", "fg": "#0F172A (--ink)", "leftIndicator": "inset 3px 0 0 #FF6600", "source": "organisation.css:259" },
+      "topicPill": { "bg": "#FFF4EB (--orange-soft)", "fg": "#B34700 (--orange-text)", "border": "rgba(255,102,0,.25)", "source": "organisation.css:21" },
+      "cardSurface": { "bg": "#FFFFFF", "border": "#E2E8F0", "hoverBorder": "rgba(255,102,0,.45)", "source": "organisation.css:274-275" }
+    },
+    "darkModeReference": {
+      "appCanvas": "#000000",
+      "chatSidebar": "#171717",
+      "adminSidebar": "#171717",
+      "chatMessageAssistantBg": "#000000",
+      "chatMessageUserBg": "#07070B",
+      "surface": "#0A0A0E",
+      "raised": "#12121A",
+      "ink": "#FCFCFC",
+      "orangeTextDark": "#FF8A38",
+      "source": "index.css:309,577-581, ChatMessage.tsx:222, admin-shell.css:22-28"
+    }
+  },
+  "typography": {
+    "primaryFontFamily": "\"DM Sans\", Inter, system-ui, sans-serif",
+    "headingFontFamily": "\"Manrope\", sans-serif",
+    "welcomeFontFamily": "\"SAP 72\", Arial, sans-serif",
+    "monospaceFontFamily": "\"JetBrains Mono\", ui-monospace, Menlo, Consolas, monospace",
+    "sizesAndWeights": {
+      "welcomeHeading": { "fontSize": "30px (sm:text-3xl) / 24px (text-2xl)", "fontWeight": 700, "tracking": "-0.025em", "fontFamily": "SAP 72", "source": "WelcomeScreen.tsx:30, index.css:400" },
+      "adminPageHeading": { "fontSize": "22px", "fontWeight": 750, "lineHeight": 1.25, "letterSpacing": "-0.02em", "fontFamily": "Manrope", "source": "admin-shell.css:199" },
+      "orgHeaderHeading": { "fontSize": "clamp(22px, 2.4vw, 28px)", "fontWeight": 750, "lineHeight": 1.2, "letterSpacing": "-0.04em", "fontFamily": "Manrope", "source": "organisation.css:248" },
+      "tileMetricValue": { "fontSize": "22px", "fontWeight": 750, "lineHeight": 1.2, "letterSpacing": "-0.02em", "fontFamily": "Manrope", "source": "admin-shell.css:258" },
+      "drawerQuestionTitle": { "fontSize": "22px", "fontWeight": 750, "lineHeight": 1.35, "letterSpacing": "-0.03em", "fontFamily": "Manrope", "source": "organisation.css:308" },
+      "cardQuestionTitle": { "fontSize": "17px", "fontWeight": 700, "lineHeight": 1.4, "letterSpacing": "-0.02em", "fontFamily": "Manrope", "source": "organisation.css:279" },
+      "bodyChatAndInput": { "fontSize": "14px (text-sm)", "lineHeight": 1.625, "fontFamily": "DM Sans", "source": "ChatInput.tsx:665, ChatMessage.tsx:352" },
+      "bodyAdminTable": { "fontSize": "13px", "lineHeight": 1.5, "fontFamily": "DM Sans", "source": "admin-shell.css:20,229" },
+      "sidebarNavLink": { "fontSize": "13px", "fontWeight": 600, "fontWeightActive": 700, "lineHeight": 1.3, "source": "index.css:357-358, admin-shell.css:54,58" },
+      "sidebarSectionHeading": { "fontSize": "11px", "fontWeight": 800, "letterSpacing": "0.05em", "textTransform": "uppercase", "source": "index.css:342, admin-shell.css:65" },
+      "topbarTitle": { "fontSize": "14px", "fontWeight": 700, "source": "AppLayout.tsx:709, admin-shell.css:104" },
+      "buttonAdmin": { "fontSize": "13px (sm: 12px)", "fontWeight": 600, "source": "admin-shell.css:209,215" },
+      "technicalEyebrowAndBadge": { "fontSize": "10px–11px", "fontWeight": 700, "letterSpacing": "0.12em–0.14em", "textTransform": "uppercase", "source": "WelcomeScreen.tsx:27,44, admin-shell.css:105" },
+      "inlineCodeAndHash": { "fontFamily": "JetBrains Mono / ui-monospace", "fontSize": "12px", "source": "AnswerMarkdown.tsx:46, admin-shell.css:306" }
+    }
+  },
+  "layout": {
+    "chatSidebarWidthPx": 260,
+    "chatSidebarCompactBreakpointWidthPx": 220,
+    "adminSidebarWidthPx": 260,
+    "adminSidebarCollapsedIconWidthPx": 64,
+    "chatTopbarHeightPx": 46,
+    "workspacePageTopbarHeightPx": 55,
+    "adminHeaderHeightPx": 55,
+    "adminContentPadding": "28px 40px 56px",
+    "adminContentMaxWidthPx": 1200,
+    "chatMessageColumnMaxWidth": "896px (max-w-4xl)",
+    "chatComposerMaxWidth": "896px (max-w-4xl) with px-4 (16px)",
+    "welcomeContainerMaxWidth": "672px (max-w-2xl); suggestions grid 576px (max-w-xl)",
+    "knowledgeHubContainerWidth": "min(1180px, calc(100% - 48px))",
+    "knowledgeHubGrid": "250px topic sidebar + 1fr list, gap 24px",
+    "knowledgeAnswerDrawerWidth": "min(720px, 100%)",
+    "shareModalWidth": "576px (max-w-xl)",
+    "citationModalWidth": "768px (max-w-3xl), max-height 88vh",
+    "composerMinTextareaHeightPx": 52,
+    "adminButtonHeightPx": { "default": 32, "small": 28 },
+    "orgButtonHeightPx": { "default": 36, "small": 30 },
+    "searchBarHeightPx": { "sidebar": 36, "orgHub": 40, "adminTable": 34 },
+    "borderRadii": {
+      "composerBox": "16px (rounded-2xl)",
+      "messageBubble": "16px top-left/bottom, 2px top-right (rounded-2xl rounded-tr-sm)",
+      "adminButtonsAndInputs": "8px (sm: 7px)",
+      "adminTablesAndPanels": "10px",
+      "orgCardsAndTopicNav": "14px",
+      "orgModals": "14px–16px",
+      "docModals": "24px (rounded-3xl)",
+      "pillsAndBadges": "999px / 9999px"
+    },
+    "shadows": {
+      "composerDefault": "0 1px 2px 0 rgb(0 0 0 / 0.05) (shadow-sm)",
+      "newChatBtn": "0 1px 3px rgba(0, 0, 0, 0.04)",
+      "profileMenu": "0 12px 30px rgba(0, 0, 0, 0.15)",
+      "citationAndShareModal": "0 25px 50px -12px rgb(0 0 0 / 0.25) (shadow-2xl)",
+      "knowledgeDrawer": "-20px 0 60px rgba(0, 0, 0, 0.3)",
+      "adminFlatCards": "none (hairline border 1px solid #E6EBF3)"
+    },
+    "responsiveBreakpointsPx": [1280, 1100, 1024, 900, 640],
+    "iconLibrary": "lucide-react ^1.52.0"
+  }
+}

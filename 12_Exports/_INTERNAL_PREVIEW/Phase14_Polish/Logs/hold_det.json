@@ -1,0 +1,72 @@
+{
+ "hold": {
+  "main": {
+   "decoded_frames": 150,
+   "identical_to_first": 1,
+   "max_abs_vs_first": 8,
+   "unique_hashes": 41,
+   "first_vs_lossless_source_max": 120,
+   "first_vs_lossless_source_mean": 0.633
+  },
+  "silent": {
+   "decoded_frames": 150,
+   "identical_to_first": 1,
+   "max_abs_vs_first": 8,
+   "unique_hashes": 41,
+   "first_vs_lossless_source_max": 120,
+   "first_vs_lossless_source_mean": 0.633
+  },
+  "trial": {
+   "decoded_frames": 150,
+   "identical_to_first": 150,
+   "max_abs_vs_first": 0,
+   "unique_hashes": 1,
+   "first_vs_lossless_source_max": 106,
+   "first_vs_lossless_source_mean": 1.073
+  }
+ },
+ "determinism": [
+  [
+   "Main_f0000",
+   true
+  ],
+  [
+   "Main_f0540",
+   true
+  ],
+  [
+   "Main_f1490",
+   true
+  ],
+  [
+   "Main_f2090",
+   true
+  ],
+  [
+   "Main_f2560",
+   true
+  ],
+  [
+   "Main_f3170",
+   true
+  ],
+  [
+   "Main_f3599",
+   true
+  ],
+  [
+   "Silent_f2980",
+   true
+  ],
+  [
+   "Silent_f3599",
+   true
+  ]
+ ],
+ "s04_f1094": {
+  "single_f1094_eq_single_f1095": true,
+  "single_f1094_eq_seq_f1095": false,
+  "seq_f1094_vs_single_f1094_max": 0,
+  "baseline_seq_f1094_eq_single_f1094": false
+ }
+}
